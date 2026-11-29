@@ -15,3 +15,13 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 
 ## Aviso
 A licença só é firme se estiver "verificada na fonte" (62 itens). Dados de 06/11/2026.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/): fontes abertas por tema, com licença
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+- [ID Polímero](https://projetoindustrial.github.io/id-polimero/): identificação de polímeros por FT-IR
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->

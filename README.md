@@ -32,3 +32,13 @@ Abra uma [issue](https://github.com/projetoindustrial/umi/issues) com o ID do it
 ## Sobre este repositório
 
 Contém só os arquivos do site (`index.html`, `data.json`, `chains.json`, `sw.js`, manifesto e ícones). A documentação de trabalho fica em outro repositório.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/): fontes abertas por tema, com licença
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+- [ID Polímero](https://projetoindustrial.github.io/id-polimero/): identificação de polímeros por FT-IR
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
