@@ -73,7 +73,7 @@ details.dn{margin:2px 0 6px}details.dn summary{min-height:44px;display:flex;alig
 #mp{min-height:70vh;display:flow-root}#stt{min-height:71px}@media(max-width:600px){#stt{min-height:90px}}@media(max-width:340px){#stt{min-height:109px}}
 @media(max-width:350px){.top .bar button{padding:5px 9px}.top h1{font-size:17px}}
 footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
-</style><link rel="canonical" href="https://projetoindustrial.github.io/umi/">
+.fch{border-left:3px solid var(--mut);padding:2px 0 2px 10px;margin:8px 0}.fch p{margin:4px 0}</style><link rel="canonical" href="https://projetoindustrial.github.io/umi/">
 <link rel="alternate" type="text/plain" href="https://projetoindustrial.github.io/umi/llms.txt" title="llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Bancada Industrial", "description": "Catálogo de ferramentas técnicas, bases de dados e normas de engenharia de processos, materiais e dados industriais. 569 itens em 20 eixos; licença verificada na fonte em 62. O app mostra ainda uma camada de 971 fontes de dados (inspeção heurística, não verificada), que não consta desta versão em texto.", "url": "https://projetoindustrial.github.io/umi/", "inLanguage": "pt-BR", "isAccessibleForFree": true, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://projetoindustrial.github.io/umi/dados/catalogo.csv"}, {"@type": "DataDownload", "encodingFormat": "application/x-ndjson", "contentUrl": "https://projetoindustrial.github.io/umi/dados/catalogo.jsonl"}]}</script>
 <noscript><style>#ld{display:none}</style></noscript>
@@ -99,7 +99,7 @@ const LC={verificada:['verificada na fonte','g','✓','Licença lida na fonte'],
  a_confirmar:['a confirmar','w','?','Licença ainda não confirmada; ler o LICENSE ao integrar.'],restrita:['restrita','b','✕','A planilha indica restrição ou licença comercial; não foi lida na fonte.'],
  sem_fonte:['sem fonte','b','✕','A fonte não abriu quando foi conferida; a licença não pôde ser lida.'],nao_localizada:['não localizada','w','?','Licença não localizada nas buscas anteriores.'],varia:['varia','w','?','A licença varia conforme o item ou o componente.']};
 const $=s=>document.querySelector(s),ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-let C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','map'),w:ls('umi_w',false)};
+let F={},C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','map'),w:ls('umi_w',false)};
 const pref=()=>{try{localStorage.setItem('umi_v',JSON.stringify(st.v));localStorage.setItem('umi_w',JSON.stringify(st.w))}catch(e){}};
 const auto=o=>o.i in ov?ov[o.i]:!!o.a,sv=()=>{try{localStorage.setItem('umi_m',JSON.stringify(marks));localStorage.setItem('umi_a',JSON.stringify(ov))}catch(e){}};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -178,7 +178,7 @@ function loadFontes(){return getj('fontes.json').then(f=>{if(!Array.isArray(f))t
 $('#feb').onclick=()=>{loadFontes()};
 function loadChains(){return getj('chains.json').then(c=>{C=c;cok=true}).catch(()=>{cok=false})}
 function load(){$('#mp').innerHTML='';$('#mp').append(e('p','empty','Carregando o catálogo…'));
- return Promise.all([getj('data.json'),loadChains()]).then(([d])=>{if(!Array.isArray(d))throw new Error('data.json inválido');D=d;B={};d.forEach(o=>B[o.i]=o);tabs();bar();draw();(window.requestIdleCallback?requestIdleCallback(loadFontes,{timeout:2500}):setTimeout(loadFontes,800))})
+ return Promise.all([getj('data.json'),loadChains(),getj('fichas.json').then(f=>{F=f}).catch(()=>{})]).then(([d])=>{if(!Array.isArray(d))throw new Error('data.json inválido');D=d;B={};d.forEach(o=>B[o.i]=o);tabs();bar();draw();(window.requestIdleCallback?requestIdleCallback(loadFontes,{timeout:2500}):setTimeout(loadFontes,800))})
  .catch(()=>falha('Não foi possível carregar os dados do catálogo (data.json). Verifique a conexão e tente de novo.',load))}
 function chains(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;
  if(!cok||!C.recipes.length){const d=e('div','err');d.setAttribute('role','alert');d.append(e('p','','Não foi possível carregar as cadeias (chains.json).'));const b=e('button','','Tentar de novo');b.type='button';b.onclick=()=>loadChains().then(chains);d.append(b);m.append(d);return}
@@ -268,12 +268,15 @@ function urlBlock(o){const w=e('div');
  if(o.u2){const a=e('a','',(o.u?'Outro endereço: ':'Endereço de apoio: ')+o.u2.replace(/^https?:\/\//,'').slice(0,40));a.href=o.u2;a.target='_blank';a.rel='noopener';a.className='lk';w.append(a)}
  if(o.un){const at=/ATEN[ÇC][ÃA]O/.test(o.un),d=e('details','dn');if(at)d.open=true;d.append(e('summary','','Nota sobre o endereço'),e('div','nt',o.un));w.append(d)}
  return w}
+function fichaBlock(o){const f=F[o.i],w=e('div','fch');const row=(l,t)=>{if(!t)return;const p=e('p','');p.append(e('strong','',l+' '),document.createTextNode(t));w.append(p)};row('Por quê / pra quê:',f.pq);row('Como:',f.co);row('Exemplo:',f.ex);row((f.rl||'Restrição')+':',f.rs);return w}
+const GL={'G-malhas-gimscop':'Mesma página de dados (GIMSCOP/UFRGS)','G-fichas-fabricantes':'Fichas técnicas de fabricantes'};
+function grupoBlock(o){const w=e('div');w.append(e('div','rl',GL[o.gp]||'Grupo relacionado'));D.filter(x=>x.gp===o.gp&&x.i!==o.i).forEach(x=>{const b=e('button','lk',x.n);b.type='button';b.onclick=()=>pick(x.i);w.append(b)});return w}
 function sheet(o,opt){opt=opt||{};fecharF();const s=$('#sb');s.innerHTML='';const sh=$('#sheet');
  const h=e('h3','',o.n);h.id='sht';
  s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'}[o.t])+(o.r?' · tipo por URL/grupo (proposta)':'')));
- s.append(e('p','',o.d||'Sem descrição.'));
+ s.append(e('p','',o.d||'Sem descrição.'));if(F[o.i])s.append(fichaBlock(o));
  if(o.g==='f')s.append(e('div','nt','Item da camada de fontes de dados (inspeção de 1.202 fontes). '+({CONHECIDO:'Descrição conhecida pelo modelo que fez a inspeção, sem abrir a página.',INFERIDO_TIPO:'Descrição inferida só pela categoria.',BUSCAR:'Fonte marcada para busca; descrição a confirmar.'}[o.bk]||'')+' Nada aqui foi lido na fonte.'));
- s.append(licBlock(o),urlBlock(o));
+ s.append(licBlock(o),urlBlock(o));if(o.gp)s.append(grupoBlock(o));
  const r=e('div','row');MK.forEach(([k,t,g])=>{const b=e('button','',g+' '+t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed',marks[o.i]===k);b.onclick=()=>{if(marks[o.i]===k)delete marks[o.i];else marks[o.i]=k;sv();draw();sheet(o,{k})};r.append(b)});s.append(r);
  const ob=C.out[o.i];if(ob){s.append(e('div','rl','Produz (objeto UMI, planilha): '+ob.join(', ')));const at=[...new Set(C.edges.filter(x=>ob.includes(x[0])).map(x=>x[1]))];
   at.forEach(y=>{const ps=(C.prod[y]||[]).filter(i=>i!==o.i&&B[i]).slice(0,4);s.append(e('div','nt','Esse objeto alimenta '+y+' (encaixe por objeto, proposta):'));ps.forEach(i=>{const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})})}
