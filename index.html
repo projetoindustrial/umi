@@ -83,7 +83,7 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 <input type="search" id="q" placeholder="Buscar por nome, ID, técnica, licença…" aria-label="Buscar">
 <div class="bar" id="bar" role="group" aria-label="Filtros de tipo"></div></header>
 <main id="map"><div class="stt" id="stt"><span id="stl" role="status"></span><button id="all" type="button">ver todas</button><div class="fc" id="fc"></div><div class="nt" id="stn"></div></div><div id="fe" class="err" role="alert" hidden><p>Não foi possível carregar as fontes de dados (fontes.json). O catálogo mostra só os itens do UMI.</p><button id="feb" type="button">Tentar de novo</button></div>
-<div id="mp" tabindex="-1"><div id="estatico"><h2>Bancada Industrial — 569 itens</h2><p>569 itens em 20 eixos; licença verificada na fonte em 103. Sem JavaScript, leia <a href="catalogo/">os itens por eixo</a>, <a href="cadeias.html">as cadeias</a> ou baixe <a href="dados/catalogo.csv">o CSV</a>. O app mostra ainda uma camada de 971 fontes de dados (inspeção heurística, não verificada), que não consta desta versão em texto.</p></div><noscript><p class="err">Este catálogo precisa de JavaScript ligado no navegador para funcionar.</p></noscript><p class="empty" id="ld">Carregando o catálogo…</p></div></main>
+<div id="mp" tabindex="-1"><div id="estatico"><h2>Bancada Industrial — 569 itens</h2><p>569 itens em 20 eixos; licença verificada na fonte em 103. Sem JavaScript, leia <a href="catalogo/">os itens por eixo</a>, <a href="cadeias.html">as cadeias</a>, <a href="cobertura.html">a cobertura</a> ou baixe <a href="dados/catalogo.csv">o CSV</a>. O app mostra ainda uma camada de 971 fontes de dados (inspeção heurística, não verificada), que não consta desta versão em texto.</p></div><noscript><p class="err">Este catálogo precisa de JavaScript ligado no navegador para funcionar.</p></noscript><p class="empty" id="ld">Carregando o catálogo…</p></div></main>
 <footer>Mapa de camadas: ordem e tipos são <b>proposta automática</b> (palavras-chave), não verificada.<br>Licença só é firme quando lida na fonte: <b>lic ✓</b> lida na fonte · <b>lic ?</b> não confirmada · <b>lic ✕</b> restrita ou sem fonte. Marcas ficam neste aparelho.</footer>
 <div id="nv" role="status" hidden><span>Nova versão disponível.</span><button id="nvb" type="button">Atualizar</button></div>
 <section id="fp" role="dialog" aria-modal="false" aria-labelledby="fpt" tabindex="-1"><button id="fx" type="button" aria-label="Fechar os filtros">×</button><div id="fb"></div></section>
@@ -268,6 +268,9 @@ function urlBlock(o){const w=e('div');
  if(o.u2){const a=e('a','',(o.u?'Outro endereço: ':'Endereço de apoio: ')+o.u2.replace(/^https?:\/\//,'').slice(0,40));a.href=o.u2;a.target='_blank';a.rel='noopener';a.className='lk';w.append(a)}
  if(o.un){const at=/ATEN[ÇC][ÃA]O/.test(o.un),d=e('details','dn');if(at)d.open=true;d.append(e('summary','','Nota sobre o endereço'),e('div','nt',o.un));w.append(d)}
  return w}
+const CV=['só nome e link','tem descrição ou ficha; licença não verificada','licença verificada na fonte','licença verificada e link conferido'];
+function cob(o){return o.lc==='verificada'?(o.us==='ok'?3:2):(((o.d||'').length>=40||F[o.i])?1:0)}
+function cobBlock(o){const n=cob(o);return e('p','nt','Cobertura '+n+'/3: '+CV[n]+'.')}
 function fichaBlock(o){const f=F[o.i],w=e('div','fch');const row=(l,t)=>{if(!t)return;const p=e('p','');p.append(e('strong','',l+' '),document.createTextNode(t));w.append(p)};row('Por quê / pra quê:',f.pq);row('Como:',f.co);row('Exemplo:',f.ex);row((f.rl||'Restrição')+':',f.rs);return w}
 const GL={'G-malhas-gimscop':'Mesma página de dados (GIMSCOP/UFRGS)','G-fichas-fabricantes':'Fichas técnicas de fabricantes'};
 function grupoBlock(o){const w=e('div');w.append(e('div','rl',GL[o.gp]||'Grupo relacionado'));D.filter(x=>x.gp===o.gp&&x.i!==o.i).forEach(x=>{const b=e('button','lk',x.n);b.type='button';b.onclick=()=>pick(x.i);w.append(b)});return w}
@@ -276,7 +279,7 @@ function sheet(o,opt){opt=opt||{};fecharF();const s=$('#sb');s.innerHTML='';cons
  s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'}[o.t])+(o.r?' · tipo por URL/grupo (proposta)':'')));
  s.append(e('p','',o.d||'Sem descrição.'));if(F[o.i])s.append(fichaBlock(o));
  if(o.g==='f')s.append(e('div','nt','Item da camada de fontes de dados (inspeção de 1.202 fontes). '+({CONHECIDO:'Descrição conhecida pelo modelo que fez a inspeção, sem abrir a página.',INFERIDO_TIPO:'Descrição inferida só pela categoria.',BUSCAR:'Fonte marcada para busca; descrição a confirmar.'}[o.bk]||'')+' Nada aqui foi lido na fonte.'));
- s.append(licBlock(o),urlBlock(o));if(o.gp)s.append(grupoBlock(o));
+ s.append(licBlock(o),urlBlock(o),cobBlock(o));if(o.gp)s.append(grupoBlock(o));
  const r=e('div','row');MK.forEach(([k,t,g])=>{const b=e('button','',g+' '+t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed',marks[o.i]===k);b.onclick=()=>{if(marks[o.i]===k)delete marks[o.i];else marks[o.i]=k;sv();draw();sheet(o,{k})};r.append(b)});s.append(r);
  const ob=C.out[o.i];if(ob){s.append(e('div','rl','Produz (objeto UMI, planilha): '+ob.join(', ')));const at=[...new Set(C.edges.filter(x=>ob.includes(x[0])).map(x=>x[1]))];
   at.forEach(y=>{const ps=(C.prod[y]||[]).filter(i=>i!==o.i&&B[i]).slice(0,4);s.append(e('div','nt','Esse objeto alimenta '+y+' (encaixe por objeto, proposta):'));ps.forEach(i=>{const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})})}
