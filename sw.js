@@ -1,6 +1,6 @@
 /* OTM-4 (v23: fontes.json deixa de ir no cache de instalação; entra no cache na 1ª abertura, pelo mesmo caminho dos demais dados): arquivos do app em cache-first (versionados); data.json e chains.json em "usa o cache e atualiza em segundo plano".
    A versão nova NÃO assume sozinha: fica em espera até o app pedir (botão "Atualizar"), para não misturar versões. */
-const V='umi-v23',SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'],DADOS=['data.json','chains.json','fontes.json','fichas.json'];
+const V='umi-v24',SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'],DADOS=['data.json','chains.json','fontes.json','fichas.json'];
 const off=()=>new Response('offline',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}});
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.concat(DADOS.filter(d=>d!=='fontes.json')))))});
 self.addEventListener('message',e=>{if(e.data==='SKIP_WAITING')self.skipWaiting()});
