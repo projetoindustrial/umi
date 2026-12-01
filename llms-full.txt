@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 62. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 569 itens em 20 eixos; licença verificada na fonte em 64. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (62 itens). Dados de 06/11/2026.
+A licença só é firme se estiver "verificada na fonte" (64 itens). Dados de 30/11/2026.
 
 
 # Todos os itens
@@ -1080,7 +1080,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Dados reais de destilação batch com anomalias controladas | Planta piloto de destilação batch (laboratório TU Munich) | Temperaturas (C001-C003, reboiler, condensador), pressão, vazão, nível, composição (NMR online),…
 
 ## UMI-266 · FCCU Dataset (ML-PSE)
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo (refino) | Licença: MIT License — confirmado por 2 fontes independentes lendo o LICENSE do repositório GitHub, [restrita] | Link: https://github.com/ML-PSE/Fluid-Catalytic-Cracking-Unit-Dataset-for-Process-Monitoring-Evaluation (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo (refino) | Licença: MIT (verificado: LICENSE lido via raw.githubusercontent.com em 30/11/2026) [verificada na fonte] | Link: https://github.com/ML-PSE/Fluid-Catalytic-Cracking-Unit-Dataset-for-Process-Monitoring-Evaluation (link conferido)
 Dataset de monitoramento de processo de uma unidade de craqueamento catalítico fluido (FCC) — dados de simulação pra avaliação de métodos de process monitoring/fault detection
 
 ## UMI-267 · OCx24
@@ -1108,7 +1108,7 @@ Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Open D
 Dados de envelhecimento de 8 células de íon-lítio (pouch cells), ciclagem em câmara térmica 40°C, perfil de carga CC-CV + descarga Artemis urbano
 
 ## UMI-273 · CELLO / Battery Manufacturing Datasets — NREL
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Licença padrão NREL/DOE — permissiva uso comercial permitido com atribuição [restrita] | Link: https://www.nrel.gov/energy-systems/battery-manufacturing-analysis.html (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Licença padrão NREL/DOE — permissiva uso comercial permitido com atribuição [a confirmar] | Link: https://www.nrel.gov/energy-systems/battery-manufacturing-analysis.html (link conferido)
 Modelos energéticos taxa defeitos tempo ciclo parâmetros processo por etapa; dados agregados linhas piloto públicas || Enriquecimento (PP-19, 2026-09-17): CELLO (NREL): modelos/código pra analisar fabricação de célula…
 
 ## UMI-274 · MIMII Dataset
@@ -1936,7 +1936,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Falha/degradação de equipamento (dados)
 
 ## UMI-480 · NAB — Numenta Anomaly Benchmark
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: MIT, confirmado literalmente em múltiplos arquivos-fonte do próprio repositório (headers d [restrita] | Link: https://github.com/numenta/NAB (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: MIT (verificado: LICENSE lido via raw.githubusercontent.com em 30/11/2026) [verificada na fonte] | Link: https://github.com/numenta/NAB (link conferido)
 Anomalia em série temporal
 
 ## UMI-481 · NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset (clássico / FD001-FD004)
