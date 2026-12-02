@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cobertura do catálogo — Bancada Industrial</title>
+<meta name="description" content="Quanto do catálogo tem descrição, licença verificada na fonte e link conferido, por eixo e por tipo de equipamento.">
+<link rel="canonical" href="https://projetoindustrial.github.io/umi/cobertura.html">
+<link rel="stylesheet" href="estatico.css">
+<style>
+.sc{overflow-x:auto}table.cv{border-collapse:collapse;width:100%;font-size:.92rem}.cv th,.cv td{padding:4px 8px;border-bottom:1px solid rgba(128,128,128,.3);text-align:right;white-space:nowrap}.cv th:first-child,.cv td:first-child{text-align:left;white-space:normal}
+.bar{display:flex;width:120px;height:10px;border-radius:2px;overflow:hidden;background:rgba(128,128,128,.25)}.bar i{display:block;height:100%}
+.l0{background:#b0b0b0}.l1{background:#79a9d6}.l2{background:#58a068}.l3{background:#2e7d46}
+.lg span{display:inline-block;margin-right:12px}.lg b{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:2px}
+</style>
+</head>
+<body>
+<header><nav class="mig" aria-label="Navegação"><a href="./">Catálogo interativo</a><a href="catalogo/">Itens por eixo</a><a href="cadeias.html">Cadeias e receitas</a><a href="cobertura.html">Cobertura</a><a href="dados/LEIAME-dados.md">Dados abertos</a><a href="https://projetoindustrial.github.io/">Projeto Industrial</a></nav></header>
+<main>
+<h1>Cobertura do catálogo</h1>
+<p class="mut" id="res">Carregando…</p>
+<p class="lg" aria-label="Legenda dos níveis"><span><b class="l0"></b>0: só nome e link</span><span><b class="l1"></b>1: tem descrição ou ficha, licença não verificada</span><span><b class="l2"></b>2: licença verificada na fonte</span><span><b class="l3"></b>3: licença verificada e link conferido</span></p>
+<h2>Níveis por eixo</h2>
+<div class="sc"><table class="cv" id="t1"></table></div>
+<h2>Equipamentos por tipo de item</h2>
+<div class="sc"><table class="cv" id="t2"></table></div>
+<p class="aviso mut">Cada célula mostra itens (entre parênteses, os com licença verificada na fonte). Os equipamentos são achados por palavra no nome, na descrição e na técnica; um item pode aparecer em mais de uma linha, e a busca por palavra pode deixar itens de fora. O nível 1 só diz que há descrição de 40 caracteres ou mais ou uma ficha, não que alguém a conferiu na fonte. Esta página cobre os itens do catálogo; a camada de fontes de dados do app (inspeção heurística) não entra.</p>
+</main>
+<script>
+(function(){
+var EQ=[['Compressor',/compressor/i],['Bomba',/bomba|\bpump/i],['Válvula',/v[áa]lvula|valve|stiction/i],['Trocador de calor',/trocador|heat exchanger/i],['Reator',/reator|reactor|cstr/i],['Rolamento',/rolamento|bearing/i],['Turbina',/turbina|turbine/i],['Coluna e destilação',/coluna|destila|column/i]];
+var TP=[['ferramenta','Ferramentas'],['base','Bases de dados'],['norma','Normas'],['outro','Outros']];
+var F={};function cob(o){return o.lc==='verificada'?(o.us==='ok'?3:2):(((o.d||'').length>=40||F[o.i])?1:0)}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function row(tb,cells,th){var tr=el('tr');cells.forEach(function(c,i){var td=el(th?'th':'td',null,c&&c.nodeType?null:c);if(c&&c.nodeType)td.appendChild(c);tr.appendChild(td)});tb.appendChild(tr)}
+function bar(n,t){var b=el('div','bar');b.setAttribute('role','img');b.setAttribute('aria-label','níveis 0 a 3: '+n.join(', '));n.forEach(function(v,i){if(!v)return;var s=el('i','l'+i);s.style.width=(100*v/t)+'%';b.appendChild(s)});return b}
+fetch('fichas.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(f){F=f;return fetch('data.json')}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(D){
+ var ax={};D.forEach(function(o){var a=ax[o.e]||(ax[o.e]={n:[0,0,0,0],t:0});a.n[cob(o)]++;a.t++});
+ var tot=[0,0,0,0];D.forEach(function(o){tot[cob(o)]++});
+ document.getElementById('res').textContent=D.length+' itens: nível 3 em '+tot[3]+', nível 2 em '+tot[2]+', nível 1 em '+tot[1]+', nível 0 em '+tot[0]+'. Licença verificada na fonte em '+(tot[2]+tot[3])+'.';
+ var t1=document.getElementById('t1');row(t1,['Eixo','Itens','0','1','2','3','Distribuição'],true);
+ Object.keys(ax).sort(function(a,b){return ax[b].t-ax[a].t}).forEach(function(k){var a=ax[k];row(t1,[k,a.t,a.n[0],a.n[1],a.n[2],a.n[3],bar(a.n,a.t)])});
+ var t2=document.getElementById('t2');row(t2,['Equipamento'].concat(TP.map(function(p){return p[1]}),['Total']),true);
+ EQ.forEach(function(q){var c={},tt=0,vv=0;D.forEach(function(o){if(!q[1].test(o.n+' '+(o.d||'')+' '+(o.tc||'')))return;var k=TP.some(function(p){return p[0]===o.t})?o.t:'outro';var s=c[k]||(c[k]=[0,0]);s[0]++;tt++;if(o.lc==='verificada'){s[1]++;vv++}});
+  row(t2,[q[0]].concat(TP.map(function(p){var s=c[p[0]];return s?s[0]+' ('+s[1]+')':'0'}),[tt+' ('+vv+')']))});
+}).catch(function(){document.getElementById('res').textContent='Não foi possível carregar data.json.'});
+})();
+</script>
+</body>
+</html>
