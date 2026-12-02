@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 64. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 569 itens em 20 eixos; licença verificada na fonte em 103. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (64 itens). Dados de 30/11/2026.
+A licença só é firme se estiver "verificada na fonte" (103 itens). Dados de 01/12/2026.
 
 
 # Todos os itens
@@ -1176,11 +1176,11 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação dinâmi
 Framework open-source para modelagem dinâmica de processos (bio)químicos.
 
 ## UMI-290 · thermo (CalebBell)
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/CalebBell/thermo (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/CalebBell/thermo (endereço proposto por busca externa, ainda não aberto)
 Biblioteca de termodinâmica e equilíbrio de fases (EoS, capacidade calorífica, solubilidade, tensão superficial, condutividade térmica); base termodinâmica do BioSTEAM.
 
 ## UMI-291 · chemicals (CalebBell)
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Base de componentes | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/CalebBell/chemicals (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Base de componentes | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/CalebBell/chemicals (endereço proposto por busca externa, ainda não aberto)
 Base de dados de componentes puros (pontos de ebulição e fusão, entalpia de formação, entropia, rotinas de flash).
 
 ## UMI-292 · ThermSolve
@@ -1196,7 +1196,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Motor diferenciável (JAX) com PC-SAFT e base de componentes curada.
 
 ## UMI-295 · ThermoFun
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Propriedades de substâncias e reações | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/thermohub/thermofun (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Propriedades de substâncias e reações | Licença: LGPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/thermohub/thermofun (endereço proposto por busca externa, ainda não aberto)
 Cálculo e recuperação de propriedades termodinâmicas padrão de substâncias e reações.
 
 ## UMI-296 · CFIHOS
@@ -1236,11 +1236,11 @@ Eixo: Economia | Tipo: ferramenta | Técnica: TEA e LCA | Licença: A confirmar 
 Toolbox Python do DLR para TEA e LCA automatizados de processos químicos.
 
 ## UMI-305 · BioProcessNexus
-Eixo: Economia | Tipo: ferramenta | Técnica: TEA/LCA com surrogate | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/mmedl94/bioprocessnexus (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: TEA/LCA com surrogate | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/mmedl94/bioprocessnexus (endereço proposto por busca externa, ainda não aberto)
 Plataforma open-source de surrogate models para TEA/LCA, treinados em dados de Monte Carlo de softwares proprietários.
 
 ## UMI-306 · Interface Aspen HYSYS → Python
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Integração com simulador | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/DanielVazVaz/PySIS (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Integração com simulador | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/DanielVazVaz/PySIS (endereço proposto por busca externa, ainda não aberto)
 Extrai resultados de flowsheet do Aspen HYSYS para heat integration, TEA e LCA em Python.
 
 ## UMI-307 · CloveCircle
@@ -1248,7 +1248,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: LCA/TEA | Licença: A confirmar (s
 Modelos de massa/energia, LCA e TEA com interface gráfica.
 
 ## UMI-308 · GasDispersion.jl
-Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Dispersão e QRA | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/aefarrell/GasDispersion.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Dispersão e QRA | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/aefarrell/GasDispersion.jl (endereço proposto por busca externa, ainda não aberto)
 Dispersão atmosférica de liberações gasosas; QRA.
 
 ## UMI-309 · process-risk-consequence-toolkit
@@ -1256,7 +1256,7 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Risco de processo |
 Toolkit com 23 cálculos de risco: source screening, dispersão passiva, fogo, explosão, exposição normalizada.
 
 ## UMI-310 · Hyram
-Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: QRA de hidrogênio | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/sandialabs/hyram (endereço proposto por busca externa, ainda não aberto)
+Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: QRA de hidrogênio | Licença: GPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/sandialabs/hyram (endereço proposto por busca externa, ainda não aberto)
 Segurança de hidrogênio com QRA (probits, posições, efeitos, fatalidades).
 
 ## UMI-311 · deepsafety
@@ -1264,15 +1264,15 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de proce
 Pacote Python alinhado a OpenAPI: materiais, source, dispersão, fogo, alívio e avaliação de hazard.
 
 ## UMI-312 · PRISM
-Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Risco de processo | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/lyullee/prism (endereço proposto por busca externa, ainda não aberto)
+Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Risco de processo | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/lyullee/prism (endereço proposto por busca externa, ainda não aberto)
 Framework de pesquisa em risco de processo, com HAZOP, dispersão de H2 e QRA.
 
 ## UMI-313 · JuDCB
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Adsorção dinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/von19990115/JuDCB (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Adsorção dinâmica | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/von19990115/JuDCB (endereço proposto por busca externa, ainda não aberto)
 Framework Julia para simulação de curvas de breakthrough em adsorção e fitting de parâmetros.
 
 ## UMI-314 · Langmuir.jl
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica de adsorção | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ClapeyronThermo/Langmuir.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica de adsorção | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/ClapeyronThermo/Langmuir.jl (endereço proposto por busca externa, ainda não aberto)
 Carregamento de dados, fitting de isotermas e derivadas automáticas.
 
 ## UMI-315 · Spectra.jl
@@ -1292,7 +1292,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: LCA/LCC dinâmica | Licença: A co
 LCA paramétrica e dinâmica e LCC.
 
 ## UMI-319 · Brightway2 + lca-algebraic
-Eixo: Economia | Tipo: ferramenta | Técnica: LCA | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/A-JMinor/Automated-Life-Cycle-Assessment-of-Aspen-Plus-Simulations-using-Python (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: LCA | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/A-JMinor/Automated-Life-Cycle-Assessment-of-Aspen-Plus-Simulations-using-Python (endereço proposto por busca externa, ainda não aberto)
 Framework de LCA com automação de Aspen Plus.
 
 ## UMI-320 · pypws
@@ -1308,15 +1308,15 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Quimiome
 Métodos quimiométricos (ASCA+/APCA+) para dados de monitoramento de processo.
 
 ## UMI-323 · NeqSim.NET
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Binding | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/equinor/neqsimNET (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Binding | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/equinor/neqsimNET (endereço proposto por busca externa, ainda não aberto)
 Binding oficial .NET do NeqSim.
 
 ## UMI-324 · DTL (DWSIM Thermodynamics Library)
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/DanWBR/DTL (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: LGPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/DanWBR/DTL (endereço proposto por busca externa, ainda não aberto)
 DLL .NET/COM que expõe o motor termodinâmico do DWSIM.
 
 ## UMI-325 · Chemical 2.0
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética e eletroquímica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/MarekMatejak/Chemical (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética e eletroquímica | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/MarekMatejak/Chemical (endereço proposto por busca externa, ainda não aberto)
 Biblioteca Modelica de processos químicos e eletroquímicos (release 2025-09-06 segundo o relatório).
 
 ## UMI-326 · OpenProc
@@ -1324,7 +1324,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação dinâmi
 Framework orientado a objetos para simulação dinâmica de processos químicos, com conectores semânticos e backend CoolProp.
 
 ## UMI-327 · FreeFluidsModelica
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Propriedades termofísicas | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/modelica-3rdparty/FreeFluidsModelica (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Propriedades termofísicas | Licença: GPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/modelica-3rdparty/FreeFluidsModelica (endereço proposto por busca externa, ainda não aberto)
 Pacote Modelica com mídias compatíveis com Modelica.Media e TMedia para cálculos bifásicos.
 
 ## UMI-328 · T-MATS
@@ -1352,7 +1352,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Plasmas e gas
 Biblioteca Fortran 2003/2008 para termodinâmica, transporte e cinética de gases e plasmas multicomponente.
 
 ## UMI-334 · Thermochimica
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Equilíbrio de fases | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ORNL-CEES/thermochimica (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Equilíbrio de fases | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/ORNL-CEES/thermochimica (endereço proposto por busca externa, ainda não aberto)
 Biblioteca Fortran para termodinâmica computacional e equilíbrio de fases.
 
 ## UMI-335 · Cminor
@@ -1360,11 +1360,11 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética multifás
 Ambiente Fortran para simulação de mecanismos químicos multifásicos (atmosférico e combustão).
 
 ## UMI-336 · tpt-thermodynamics
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/tpt-solutions/tpt-thermodynamics (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/tpt-solutions/tpt-thermodynamics (endereço proposto por busca externa, ainda não aberto)
 Workspace Rust para termodinâmica computacional (EoS cúbicas, SAFT, atividade, WASM).
 
 ## UMI-337 · tpt-process
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de processo | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/tpt-solutions/tpt-process (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de processo | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/tpt-solutions/tpt-process (endereço proposto por busca externa, ainda não aberto)
 Engine Rust para engenharia de processo (termodinâmica, fluidos, calor, separações, reatores, flowsheet).
 
 ## UMI-338 · ushma
@@ -1372,7 +1372,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Biblioteca Rust de termodinâmica e transferência de calor.
 
 ## UMI-339 · xraydb-rs
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Raios X | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/Ameyanagi/xraydb-rs (endereço proposto por busca externa, ainda não aberto)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Raios X | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/Ameyanagi/xraydb-rs (endereço proposto por busca externa, ainda não aberto)
 Porte Rust do XrayDB para espectroscopia de raios X.
 
 ## UMI-340 · refeff
@@ -1388,11 +1388,11 @@ Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Propriedades 
 Crate Rust que lê arquivos TOML de materiais e expõe propriedades (densidade, composição, dados ópticos).
 
 ## UMI-343 · refinery-planning-benchmark
-Eixo: Economia | Tipo: base | Técnica: Benchmark | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/EMRPS/refinery-planning-benchmark (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: base | Técnica: Benchmark | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/EMRPS/refinery-planning-benchmark (endereço proposto por busca externa, ainda não aberto)
 Benchmark industrial de planejamento de refino em GAMS 45.5.0 com ANTIGONE e BARON.
 
 ## UMI-344 · Production planning benchmark (complexos refinaria-petroquímica)
-Eixo: Economia | Tipo: base | Técnica: Benchmark | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/EMRPS/refinery-planning-benchmark (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: base | Técnica: Benchmark | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/EMRPS/refinery-planning-benchmark (endereço proposto por busca externa, ainda não aberto)
 Benchmark de planejamento de produção para complexos refinaria-petroquímica, em GAMS.
 
 ## UMI-345 · Modelo de turnaround planning (MILP)
@@ -1400,7 +1400,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Planejamento de manutenção | Lic
 Modelo GAMS para otimização de paradas de manutenção de refinaria.
 
 ## UMI-346 · FeOs
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Equações de estado | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/feos-org/feos (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Equações de estado | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/feos-org/feos (endereço proposto por busca externa, ainda não aberto)
 EoS e DFT clássica em Rust.
 
 ## UMI-347 · GEKKO / APMonitor
@@ -1412,7 +1412,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Otimização | Licença: Comercial
 Modelagem algébrica comercial (concorrente do GAMS), usada em planejamento de refino e supply chain.
 
 ## UMI-349 · Mosel / FICO Xpress
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Otimização | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/fico-xpress/mosel (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Otimização | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/fico-xpress/mosel (endereço proposto por busca externa, ainda não aberto)
 Linguagem de modelagem de otimização, concorrente do GAMS/AMPL.
 
 ## UMI-350 · MiniZinc
@@ -1432,11 +1432,11 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Citado na matriz de linguagens como Julia, cat. 2 (secundário): Toolkit abrangente de EoS e VLE.
 
 ## UMI-354 · StirredReactor.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/vinodjanardhanan/StirredReactor.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/vinodjanardhanan/StirredReactor.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 3 (secundário): Mecanismos grandes; pirólise, craqueamento, catálise.
 
 ## UMI-355 · BatchReactor.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/vinodjanardhanan/BatchReactor.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/vinodjanardhanan/BatchReactor.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 3 (secundário): Mecanismos grandes; pirólise, craqueamento, catálise.
 
 ## UMI-356 · Gurobi
@@ -1452,15 +1452,15 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle Preditivo 
 Citado na matriz de linguagens como Julia, cat. 5 (secundário): MPC não linear e MHE nativos.
 
 ## UMI-359 · JutulDarcy.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/sintefmath/JutulDarcy.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/sintefmath/JutulDarcy.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 6 (principal): Reservatórios, volumes finitos e transporte reativo.
 
 ## UMI-360 · Trixi.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/trixi-framework/Trixi.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/trixi-framework/Trixi.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 6 (secundário): Reservatórios, volumes finitos e transporte reativo.
 
 ## UMI-361 · VoronoiFVM.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/WIAS-PDELib/VoronoiFVM.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/WIAS-PDELib/VoronoiFVM.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 6 (secundário): Reservatórios, volumes finitos e transporte reativo.
 
 ## UMI-362 · Kinetica.jl
@@ -1472,7 +1472,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Tempor
 Citado na matriz de linguagens como Julia, cat. 8 (principal): Séries temporais e grafos computacionais.
 
 ## UMI-364 · TimeDag.jl
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/tpgillam/TimeDag.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/tpgillam/TimeDag.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 8 (secundário): Séries temporais e grafos computacionais.
 
 ## UMI-365 · STRE3AM
@@ -1480,15 +1480,15 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planeja
 Citado na matriz de linguagens como Julia, cat. 9 (principal): Rotas tecnológicas e descarbonização.
 
 ## UMI-366 · PlasmoData.jl
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/zavalab/PlasmoData.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/zavalab/PlasmoData.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 9 (secundário): Rotas tecnológicas e descarbonização.
 
 ## UMI-367 · H2gen.jl
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/sandialabs/H2Gen.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/sandialabs/H2Gen.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 11 (principal): Eletrolisadores, células a combustível e combustíveis sintéticos.
 
 ## UMI-368 · Dolphyn.jl
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/macroenergy/Dolphyn.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: GPL-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/macroenergy/Dolphyn.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 11 (secundário): Eletrolisadores, células a combustível e combustíveis sintéticos.
 
 ## UMI-369 · JuliaSim
@@ -1500,7 +1500,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (D
 Citado na matriz de linguagens como Julia, cat. 12 (secundário): SciML e MPC automatizado.
 
 ## UMI-371 · OMJulia
-Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interoperabilidade com Modelica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/OpenModelica/OMJulia.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interoperabilidade com Modelica | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/OpenModelica/OMJulia.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 13 (principal): Controle do OpenModelica a partir de Julia; Python, cat. 13 (principal): Integração menos padronizada que em Julia.
 
 ## UMI-372 · stoichcalc
@@ -1552,7 +1552,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Tempor
 Citado na matriz de linguagens como R, cat. 8 (secundário): Commodities, risco e previsão de preços.
 
 ## UMI-384 · useeior
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/USEPA/useeior (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/USEPA/useeior (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como R, cat. 9 (principal): Modelos econômicos e inventário de LCA.
 
 ## UMI-385 · MSMGOptimizer
@@ -1568,7 +1568,7 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Proce
 Citado na matriz de linguagens como R, cat. 10 (secundário): Dispersão gaussiana e poluentes.
 
 ## UMI-388 · OPEM
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ecsim/opem (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/ecsim/opem (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como R, cat. 11 (secundário): Ponto fraco; modelagem H2 mais comum em Python.
 
 ## UMI-389 · simmer
@@ -1576,7 +1576,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (D
 Citado na matriz de linguagens como R, cat. 12 (principal): Simulação de eventos discretos e interface.
 
 ## UMI-390 · ROpenModelica
-Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interoperabilidade com Modelica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/mclements/ROpenModelica (endereço proposto por busca externa, ainda não aberto)
+Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interoperabilidade com Modelica | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/mclements/ROpenModelica (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como R, cat. 13 (principal): Integração não oficial/limitada.
 
 ## UMI-391 · ProcessForge
@@ -1592,11 +1592,11 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Citado na matriz de linguagens como Python, cat. 2 (secundário): Base estabelecida para propriedades.
 
 ## UMI-394 · PyForFluids
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/fedebenelli/PyForFluids (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/fedebenelli/PyForFluids (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 2 (secundário): Base estabelecida para propriedades.
 
 ## UMI-395 · GlycoPy
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle Preditivo e Sistemas de Controle | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/eaglema/glycopy (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle Preditivo e Sistemas de Controle | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/eaglema/glycopy (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 5 (secundário): MPC, MHE e NMPC.
 
 ## UMI-396 · minires
@@ -1612,7 +1612,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Tempor
 Citado na matriz de linguagens como Python, cat. 8 (principal): Energia e commodities.
 
 ## UMI-399 · Lcpy
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/spirdgk/lcpy (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/spirdgk/lcpy (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 9 (secundário): TEA e LCA de processos químicos.
 
 ## UMI-400 · ALCHEMIA
@@ -1628,7 +1628,7 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Proce
 Citado na matriz de linguagens como Python, cat. 10 (secundário): Dispersão, fogo, explosão e QRA.
 
 ## UMI-403 · H2Integrate
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/NatLabRockies/H2Integrate (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/NatLabRockies/H2Integrate (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 11 (principal): Eletrolisadores PEM/AEM e células a combustível.
 
 ## UMI-404 · marapendi
@@ -1636,7 +1636,7 @@ Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transi�
 Citado na matriz de linguagens como Python, cat. 11 (secundário): Eletrolisadores PEM/AEM e células a combustível.
 
 ## UMI-405 · MiGUEL
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/pdb-94/miguel (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/pdb-94/miguel (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 11 (secundário): Eletrolisadores PEM/AEM e células a combustível.
 
 ## UMI-406 · digital_twinning
@@ -1644,11 +1644,11 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (D
 Citado na matriz de linguagens como Python, cat. 12 (principal): Gêmeos digitais orientados a dados e incerteza.
 
 ## UMI-407 · plugboard
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/plugboard-dev/plugboard (endereço proposto por busca externa, ainda não aberto)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/plugboard-dev/plugboard (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 12 (secundário): Gêmeos digitais orientados a dados e incerteza.
 
 ## UMI-408 · QUEENS
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/queens-py/queens (endereço proposto por busca externa, ainda não aberto)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: LGPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/queens-py/queens (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 12 (secundário): Gêmeos digitais orientados a dados e incerteza.
 
 ## UMI-409 · AmsterCHEM
@@ -1656,7 +1656,7 @@ Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interopera
 Citado na matriz de linguagens como Python, cat. 14 (principal): Forte suporte CAPE-OPEN; MATLAB/Simulink, cat. 14 (secundário): CAPE-OPEN e integração nativa.
 
 ## UMI-410 · MultiPhaseMixture
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/modelica-3rdparty/MultiPhaseMixtureMedia (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/modelica-3rdparty/MultiPhaseMixtureMedia (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Modelica, cat. 2 (principal): Fluidos multifásicos e multicomponentes; Modelica, cat. 14 (secundário): Integração com Aspen e propriedades.
 
 ## UMI-411 · eCherry
@@ -1672,7 +1672,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle Preditivo 
 Citado na matriz de linguagens como Modelica, cat. 5 (principal): Co-simulação para MPC.
 
 ## UMI-414 · ThermoSysPro
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ThermoSysPro/ThermoSysPro (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/ThermoSysPro/ThermoSysPro (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Modelica, cat. 6 (secundário): Termo-hidráulica de processos.
 
 ## UMI-415 · NGM
@@ -1708,15 +1708,15 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 1 (secundário): Camada de controle e análise sobre simuladores; MATLAB/Simulink, cat. 2 (principal): Blocos e funções termodinâmicas; MATLAB/Simulink, cat. 11 (secundário): Células a combustível e eletr
 
 ## UMI-423 · TILMedia
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ClaRaLibrary/TILMedia (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/ClaRaLibrary/TILMedia (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 2 (secundário): Blocos e funções termodinâmicas.
 
 ## UMI-424 · neqsim-matlab
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/equinor/neqsimmatlab (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/equinor/neqsimmatlab (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 2 (secundário): Blocos e funções termodinâmicas.
 
 ## UMI-425 · FlowMat
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/SKenb/FlowMat (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética Química e Reatores | Licença: AGPL-3.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/SKenb/FlowMat (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 3 (principal): Reatores ideais/não ideais e PINNs; MATLAB/Simulink, cat. 7 (secundário): Forte em ML e modelos híbridos.
 
 ## UMI-426 · MPC Toolbox
@@ -1724,7 +1724,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle Preditivo 
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 5 (principal): Referência industrial; oxidação de etileno e destilação.
 
 ## UMI-427 · SeReM
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/seismicreservoirmodeling/SeReM (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluidos e Reservatórios | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/seismicreservoirmodeling/SeReM (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 6 (secundário): Simulação black-oil e composicional.
 
 ## UMI-428 · Simscape
@@ -1776,7 +1776,7 @@ Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máqu
 Citado na matriz de linguagens como C++/Fortran, cat. 7 (principal): Surrogates e inferência embutida em HPC.
 
 ## UMI-440 · dalotia
-Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máquina e Modelagem Híbrida | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/RIKEN-RCCS/dalotia (endereço proposto por busca externa, ainda não aberto)
+Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máquina e Modelagem Híbrida | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/RIKEN-RCCS/dalotia (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como C++/Fortran, cat. 7 (secundário): Surrogates e inferência embutida em HPC.
 
 ## UMI-441 · G13
@@ -2096,7 +2096,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Índice/curadoria, não dataset próprio
 
 ## UMI-520 · XJTU-SY Bearing Datasets
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: não verificado [a confirmar] | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-521 · KAIST Bearing Datasets (Run-to-Failure)

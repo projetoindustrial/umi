@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 64. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 569 itens em 20 eixos; licença verificada na fonte em 103. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (64 itens). Dados de 30/11/2026.
+A licença só é firme se estiver "verificada na fonte" (103 itens). Dados de 01/12/2026.
 
 <!-- relacionados:inicio -->
 ## Relacionados
