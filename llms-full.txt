@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 103. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 569 itens em 20 eixos; licença verificada na fonte em 113. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (103 itens). Dados de 01/12/2026.
+A licença só é firme se estiver "verificada na fonte" (113 itens). Dados de 01/12/2026.
 
 
 # Todos os itens
@@ -1168,7 +1168,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Estado estacionári
 Simulador Python de estado estacionário com flowsheets .pfd editáveis, reciclos e relatórios de balanço.
 
 ## UMI-288 · BioSTEAM
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação, TEA e LCA | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/BioSTEAMDevelopmentGroup/biosteam (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação, TEA e LCA | Licença: NCSA (verificado: LICENSE lido via API do GitHub em 01/12/2026; University of Illinois/NCSA Open Source License (permissiva, parecida com a BSD)) [verificada na fonte] | Link: https://github.com/BioSTEAMDevelopmentGroup/biosteam (endereço proposto por busca externa, ainda não aberto)
 Simulação, TEA e LCA de processos químicos sob incerteza, acoplados ao flowsheet.
 
 ## UMI-289 · PyOMES
@@ -1276,7 +1276,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Carregamento de dados, fitting de isotermas e derivadas automáticas.
 
 ## UMI-315 · Spectra.jl
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Espectroscopia | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/charlesll/Spectra.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Espectroscopia | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/charlesll/Spectra.jl (endereço proposto por busca externa, ainda não aberto)
 Processamento de dados espectroscópicos (Raman, IR, XAS, NMR); versão 2.0.1 segundo o relatório.
 
 ## UMI-316 · OpticalSpectroscopy.jl
@@ -1368,7 +1368,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de proc
 Engine Rust para engenharia de processo (termodinâmica, fluidos, calor, separações, reatores, flowsheet).
 
 ## UMI-338 · ushma
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e calor | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/MacCracken/ushma (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e calor | Licença: GPL-3.0-or-later (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/MacCracken/ushma (endereço proposto por busca externa, ainda não aberto)
 Biblioteca Rust de termodinâmica e transferência de calor.
 
 ## UMI-339 · xraydb-rs
@@ -1376,7 +1376,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Raios X 
 Porte Rust do XrayDB para espectroscopia de raios X.
 
 ## UMI-340 · refeff
-Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: XAS/XANES | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/Ameyanagi/refeff (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: XAS/XANES | Licença: MIT ou Apache-2.0 nas contribuições do porte em Rust; derivado do FEFF10, que mantém avisos e restrições próprios (LICENSE lido via API do GitHub em 01/12/2026) [varia] | Link: https://github.com/Ameyanagi/refeff (endereço proposto por busca externa, ainda não aberto)
 Porte Rust do FEFF10 para espectroscopia de raios X.
 
 ## UMI-341 · rexafs
@@ -1428,7 +1428,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como Julia, cat. 1 (secundário): Framework acausal; caso CSTR comparado ao Aspen Plus.
 
 ## UMI-353 · CoolProp.jl
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/CoolProp/CoolProp.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/CoolProp/CoolProp.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 2 (secundário): Toolkit abrangente de EoS e VLE.
 
 ## UMI-354 · StirredReactor.jl
@@ -1464,11 +1464,11 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Dinâmica de Fluido
 Citado na matriz de linguagens como Julia, cat. 6 (secundário): Reservatórios, volumes finitos e transporte reativo.
 
 ## UMI-362 · Kinetica.jl
-Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máquina e Modelagem Híbrida | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/Kinetica-jl/Kinetica.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máquina e Modelagem Híbrida | Licença: CC-BY-NC-SA-4.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026; uso não comercial, com compartilhamento pela mesma licença) [verificada na fonte] | Link: https://github.com/Kinetica-jl/Kinetica.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 7 (principal): Redes de reação automatizadas com ML.
 
 ## UMI-363 · Temporal.jl
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/dysonance/Temporal.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/dysonance/Temporal.jl (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 8 (principal): Séries temporais e grafos computacionais.
 
 ## UMI-364 · TimeDag.jl
@@ -1476,7 +1476,7 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Tempor
 Citado na matriz de linguagens como Julia, cat. 8 (secundário): Séries temporais e grafos computacionais.
 
 ## UMI-365 · STRE3AM
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/ANL-CEEESA/STREAM (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise Econômica, LCA e Planejamento | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026; texto do Argonne, com as 3 condições padrão) [verificada na fonte] | Link: https://github.com/ANL-CEEESA/STREAM (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Julia, cat. 9 (principal): Rotas tecnológicas e descarbonização.
 
 ## UMI-366 · PlasmoData.jl
@@ -1684,7 +1684,7 @@ Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interopera
 Citado na matriz de linguagens como Modelica, cat. 14 (secundário): Integração com Aspen e propriedades.
 
 ## UMI-417 · ThermoFluid
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/modelica-3rdparty/ThermofluidStream (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/modelica-3rdparty/ThermofluidStream (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Modelica, cat. 1 (secundário): Simulação dinâmica rigorosa; Modelica, cat. 6 (principal): Termo-hidráulica de processos.
 
 ## UMI-418 · FMI
@@ -1788,11 +1788,11 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Proce
 Citado na matriz de linguagens como C++/Fortran, cat. 10 (principal): Análise 3D de consequências.
 
 ## UMI-443 · openFuelCell2
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/openFuelCell2/openFuelCell2 (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: GPL-3.0-or-later (verificado: LICENSE lido via API do GitHub em 01/12/2026; o arquivo traz também avisos de terceiros) [verificada na fonte] | Link: https://github.com/openFuelCell2/openFuelCell2 (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como C++/Fortran, cat. 11 (principal): Células a combustível e eletrolisadores.
 
 ## UMI-444 · OpenFOAM
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/OpenFOAM/OpenFOAM-dev (endereço proposto por busca externa, ainda não aberto)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Hidrogênio e Transição Energética | Licença: GPL-3.0-or-later (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/OpenFOAM/OpenFOAM-dev (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como C++/Fortran, cat. 11 (secundário): Células a combustível e eletrolisadores.
 
 ## UMI-445 · DHDT
