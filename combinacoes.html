@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combinações entre ferramentas — Bancada Industrial</title>
+<meta name="description" content="O que cada ferramenta do catálogo faz (simulação, dados, IA, otimização, gêmeo digital) e quão madura ela é.">
+<link rel="canonical" href="https://projetoindustrial.github.io/umi/combinacoes.html">
+<link rel="stylesheet" href="estatico.css">
+<style>
+.sc{overflow-x:auto}table.cv{border-collapse:collapse;width:100%;font-size:.92rem}.cv th,.cv td{padding:4px 8px;border-bottom:1px solid rgba(128,128,128,.3);text-align:center;white-space:nowrap}.cv th:first-child,.cv td:first-child,.cv th:last-child,.cv td:last-child{text-align:left;white-space:normal}
+</style>
+</head>
+<body>
+<header><nav class="mig" aria-label="Navegação"><a href="./">Catálogo interativo</a><a href="catalogo/">Itens por eixo</a><a href="cadeias.html">Cadeias e receitas</a><a href="cobertura.html">Cobertura</a><a href="combinacoes.html">Combinações</a><a href="dados/LEIAME-dados.md">Dados abertos</a><a href="https://projetoindustrial.github.io/">Projeto Industrial</a></nav></header>
+<main>
+<h1>Combinações entre ferramentas</h1>
+<p class="mut" id="res">Carregando…</p>
+<p>Cada linha é uma ferramenta que já tem ficha de potencial; as colunas dizem em que funções ela aparece. A ficha completa, com quem usa, exemplos e limites, abre no catálogo interativo.</p>
+<div class="sc"><table class="cv" id="t"></table></div>
+<p class="aviso mut">● = há fonte conferida mostrando essa função em uso. ○ = é viável, mas não foi visto montado ou não foi conferido. — = não se aplica. É uma classificação funcional preliminar, não prova de integração nativa. Em "Dados" entram tanto as ferramentas que produzem dados (simulação em lote) quanto as que os fornecem ou tratam (bases, pré-processamento).</p>
+</main>
+<script>
+(function(){
+var COLS=['Simulação','Dados','IA/ML','Otimização','Gêmeo digital'];
+function el(t,x){var n=document.createElement(t);if(x!=null)n.textContent=x;return n}
+fetch('potencial.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(P){
+ var t=document.getElementById('t'),h=el('tr');['Ferramenta'].concat(COLS,['Maturidade']).forEach(function(c){h.appendChild(el('th',c))});t.appendChild(h);
+ P.matriz.forEach(function(r){var tr=el('tr');tr.appendChild(el('td',r.n));r.mx.forEach(function(m){tr.appendChild(el('td',m))});var f=P.fichas[r.id];tr.appendChild(el('td',f?f.m:''));t.appendChild(tr)});
+ document.getElementById('res').textContent=P.matriz.length+' ferramentas com ficha de potencial.';
+}).catch(function(){document.getElementById('res').textContent='Não foi possível carregar potencial.json.'});
+})();
+</script>
+</body>
+</html>
