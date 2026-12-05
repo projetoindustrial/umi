@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 113. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 569 itens em 20 eixos; licença verificada na fonte em 117. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (113 itens). Dados de 01/12/2026.
+A licença só é firme se estiver "verificada na fonte" (117 itens). Dados de 05/12/2026.
 
 
 # Todos os itens
@@ -332,7 +332,7 @@ Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Metabolômica
 Ferramenta Java para anotação de metaboloma.
 
 ## UMI-079 · DWSIM
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://dwsim.org/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: GPL-3.0 (verificado: arquivo COPYING lido via API do GitHub, repositório DanWBR/dwsim, em 05/12/2026) [verificada na fonte] | Link: https://dwsim.org/ (link conferido)
 Simulador de processos químicos open-source (steady-state/dinâmico), alternativa ao Aspen.
 
 ## UMI-080 · IDAES
@@ -472,7 +472,7 @@ Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Tooling AAS | Licen
 SDKs e geradores a partir do metamodelo IDTA-01001; elimina schema escrito à mão.
 
 ## UMI-114 · Eclipse Ditto
-Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Runtime de estado | Licença: EPL-2.0 [triagem por outra IA] | Link: https://github.com/eclipse-ditto/ditto (link conferido)
+Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Runtime de estado | Licença: EPL-2.0 (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/eclipse-ditto/ditto (link conferido)
 Guarda o estado atual (T, P, vibração, RUL) para o EquipmentState em tempo real.
 
 ## UMI-115 · S2OPC
@@ -2004,11 +2004,11 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) |
 Tabular 20k bombas; parece sintético; sem curvas H-Q
 
 ## UMI-497 · Sensor-Based Monitoring Data - Centrifugal Pumps
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://www.mdpi.com/2306-5729/10/6/91 (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC BY 4.0 (verificado: "Dataset License: CC-BY 4.0" lida no artigo da MDPI, em 05/12/2026) [verificada na fonte] | Link: https://www.mdpi.com/2306-5729/10/6/91 (link conferido)
 3 bombas CIRA IoT real; vibração/pressão; sem H-Q/NPSH
 
 ## UMI-498 · Motor Current and Vibration - Centrifugal Pump
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC0 [triagem por outra IA] | Link: https://doi.org/10.4121/2b61183e-c14f-4131-829b-cc4822c369d0 (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC0 (verificado: licença lida no registro do 4TU.ResearchData, versão 4, em 05/12/2026) [verificada na fonte] | Link: https://doi.org/10.4121/2b61183e-c14f-4131-829b-cc4822c369d0 (link conferido)
 NLN-EMP: muitas falhas + vibração/corrente; sem curvas H-Q
 
 ## UMI-499 · Centrifugal Pump Multi-Fault Vibration Dataset (Long-Tailed)
