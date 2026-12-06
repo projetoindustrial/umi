@@ -75,7 +75,8 @@ details.dn{margin:2px 0 6px}details.dn summary{min-height:44px;display:flex;alig
 .ab .lcl{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px;line-height:1.4}.vt{display:flex;gap:6px;margin:6px 0 4px}.vt button{min-height:44px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:13px}.vt button[aria-pressed=true]{background:var(--ink);color:#EAF4F4}
 .lst{display:flex;flex-direction:column;gap:6px}
 .n.ln{display:flex;align-items:center;gap:8px;width:100%;min-height:52px;border-radius:10px;padding:8px 12px;background:var(--card);color:var(--ink)}.n.ln.a{background:var(--card);color:var(--ink);border-left:6px solid var(--ink)}
-.ln .lt{flex:1;min-width:0}.ln .lt b{display:block;font-weight:600;font-size:14px}.ln .lt small{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln .lt{flex:1;min-width:0}.ln .lt b{display:block;font-weight:600;font-size:14px}.ln .lt small.dx{white-space:normal;color:var(--ink);font-size:13px;line-height:1.35;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ln .lt small{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #sw{position:absolute;right:52px;top:2px;min-width:44px;height:44px;border:0;background:none;font:inherit;font-size:13px;color:var(--tea);text-decoration:underline;padding:0 8px}
 #sheet.w{top:0;max-height:none;border-radius:0}#sheet.w #sb{max-width:46em;margin:0 auto;font-size:15px}#sheet h3{margin-right:110px}
 #mp{min-height:70vh;display:flow-root}#stt{min-height:71px}@media(max-width:600px){#stt{min-height:90px}}@media(max-width:340px){#stt{min-height:109px}}
@@ -98,8 +99,8 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 <section id="sheet" role="dialog" aria-modal="false" aria-labelledby="sht" tabindex="-1"><button id="sx" type="button" aria-label="Fechar a ficha">×</button><button id="sw" type="button">Ampliar</button><div id="sb"></div></section>
 <script>
 const ORD=['Fundação semântica','Padrões, Formatos e Validação','FAIR & Proveniência','Identificação & Bibliotecas','Processamento & Análise espectral','Simulação espectral/instrumental','Termodinâmica e Propriedades','Simulação de Processo','Digital Twin & Processo','Runtime do digital twin','Estado de equipamento e integridade','Visão industrial','Verticais de processo','Fusão, Incerteza & ML','Compliance e segurança','Economia','Supply chain e footprint','Stack de implementação','Visualização & UI','Sem eixo (a definir)'];
-const FIL=[['auto','Funcionam sozinhas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['all','Todas']];
-const ROT={auto:'Funcionam sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos'};
+const FIL=[['auto','Funcionam sozinhas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['citado','Citadas'],['all','Todas']];
+const ROT={auto:'Funcionam sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos',citado:'Referências citadas (não são ferramentas)'};
 const MARCA={u:'Usar',v:'Ver depois',d:'Descartadas','-':'Sem marca'};
 const MK=[['u','Usar','★'],['v','Ver depois','◔'],['d','Descartar','✕']];
 /* Selo de licença (D1): rótulo, cor e símbolo. Texto sempre junto da cor. */
@@ -107,9 +108,9 @@ const LC={verificada:['verificada na fonte','g','✓','Licença lida na fonte'],
  a_confirmar:['a confirmar','w','?','Licença ainda não confirmada; ler o LICENSE ao integrar.'],restrita:['restrita','b','✕','A planilha indica restrição ou licença comercial; não foi lida na fonte.'],
  sem_fonte:['sem fonte','b','✕','A fonte não abriu quando foi conferida; a licença não pôde ser lida.'],nao_localizada:['não localizada','w','?','Licença não localizada nas buscas anteriores.'],varia:['varia','w','?','A licença varia conforme o item ou o componente.']};
 const $=s=>document.querySelector(s),ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-let F={},P={fichas:{},alias:{},matriz:[]},C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','map'),w:ls('umi_w',false)};
+let F={},P={fichas:{},alias:{},matriz:[]},C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','list'),w:ls('umi_w',false)};
 const pref=()=>{try{localStorage.setItem('umi_v',JSON.stringify(st.v));localStorage.setItem('umi_w',JSON.stringify(st.w))}catch(e){}};
-const auto=o=>o.i in ov?ov[o.i]:!!o.a,sv=()=>{try{localStorage.setItem('umi_m',JSON.stringify(marks));localStorage.setItem('umi_a',JSON.stringify(ov))}catch(e){}};
+const cit=o=>/^Citado na matriz/.test(o.d||''),tp=o=>cit(o)?'citado':o.t,auto=o=>o.i in ov?ov[o.i]:(!!o.a&&!cit(o)),sv=()=>{try{localStorage.setItem('umi_m',JSON.stringify(marks));localStorage.setItem('umi_a',JSON.stringify(ov))}catch(e){}};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const e=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
 const isOpen=()=>$('#sheet').classList.contains('o');
@@ -143,13 +144,13 @@ function buscar(q){q=q.trim();if(!q)return null;if(!IX.length)mkIdx();const nq0=
  return{r,fix}}
 /* Filtros combinados (3.4): tipo × licença × eixo × link × marca × busca. skip = dimensão ignorada ao contar as opções dela. */
 function okf(o,skip){
- if(skip!=='t'&&(st.t==='auto'?!auto(o):st.t!=='all'&&o.t!==st.t))return 0;
+ if(skip!=='t'&&(st.t==='auto'?!auto(o):st.t!=='all'&&tp(o)!==st.t))return 0;
  if(skip!=='m'&&st.m&&(marks[o.i]||'')!==(st.m==='-'?'':st.m))return 0;
  if(skip!=='lc'&&st.lc.length&&!st.lc.includes(o.lc))return 0;
  if(skip!=='ax'&&st.ax&&o.e!==st.ax)return 0;
  if(skip!=='lk'&&st.lk&&(st.lk==='com')!==!!o.u.trim())return 0;
  if(QS&&!QS.has(o.i))return 0;return 1}
-function cnt(dim){const c={};D.forEach(o=>{if(!okf(o,dim))return;const ks=dim==='t'?['all',o.t].concat(auto(o)?['auto']:[]):dim==='m'?['',marks[o.i]||'-']:dim==='lc'?[o.lc]:dim==='ax'?[o.e]:['',o.u.trim()?'com':'sem'];ks.forEach(k=>c[k]=(c[k]||0)+1)});return c}
+function cnt(dim){const c={};D.forEach(o=>{if(!okf(o,dim))return;const ks=dim==='t'?['all',tp(o)].concat(auto(o)?['auto']:[]):dim==='m'?['',marks[o.i]||'-']:dim==='lc'?[o.lc]:dim==='ax'?[o.e]:['',o.u.trim()?'com':'sem'];ks.forEach(k=>c[k]=(c[k]||0)+1)});return c}
 const nExtra=()=>st.lc.length+(st.ax?1:0)+(st.lk?1:0)+(st.m?1:0);
 const fOpen=()=>$('#fp').classList.contains('o');
 function limparTudo(){st.t='all';st.m='';st.lc=[];st.ax='';st.lk='';st.q='';$('#q').value='';draw()}
@@ -201,9 +202,9 @@ function chains(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;
   const nd=e('div','nodes');vis.forEach(d=>{const b=e('button','n'+(auto(d)?' a':''),d.n.length>34?d.n.slice(0,33)+'…':d.n);b.type='button';b.dataset.i=d.i;badge(b,d);b.onclick=()=>{if(!isOpen())st.op=d.i;sheet(d)};nd.append(b)});s.append(nd);
   if(p.n>vis.length)s.append(e('div','nt','Mostrando '+vis.length+' de '+p.n+' ferramentas que produzem este objeto. O corte é só de exibição: as outras '+(p.n-vis.length)+' estão no catálogo, mas não aparecem aqui. Só '+Object.keys(C.out).length+' itens do catálogo têm saída definida.'));m.append(s)})}
 /* 5.2 Sobre e metodologia: os números vêm dos próprios dados, para não ficarem velhos */
-function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e('div','ab'),ct=k=>D.filter(o=>o.t===k).length,H=t=>e('h3','',t);
+function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e('div','ab'),ct=k=>D.filter(o=>tp(o)===k).length,H=t=>e('h3','',t);
  w.append(e('h2','','Sobre e metodologia'),
-  e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos e '+ct('outro')+' de outros tipos. Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
+  e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos, '+ct('outro')+' de outros tipos e '+ct('citado')+' referências citadas (aparecem só em “Citadas”, fora da contagem de ferramentas). Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
   H('Como os itens foram classificados'),
   e('p','','Eixo e tipo vêm de regras de palavras-chave aplicadas ao texto da planilha UMI, com revisão parcial. São propostas de classificação, não verificadas nas fontes.'),
   ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não são candidatas a rodar sozinhas.')]:[]),
@@ -231,8 +232,9 @@ function status(n,res){const s=$('#stt'),lab=ROT[st.t]||'Todas';if(view!=='map'|
  $('#stl').textContent=lab+' · '+n+' de '+D.length;$('#all').hidden=st.t==='all';chips();
  const f=res&&res.fix.length?'Busca com tolerância a erro de digitação: considerei '+res.fix.map(x=>'“'+x[1]+'”').join(', ')+' no lugar de '+res.fix.map(x=>'“'+x[0]+'”').join(', ')+'. ':'';
  $('#stn').textContent=f+(st.t==='auto'?'Funciona sozinha = a planilha não mostra dependência de outra ferramenta (proposta; não é confirmação).':'')}
-const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'};
-function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'candidata · ':'')+o.e+' · '+TIPO[o.t]));b.append(t);badge(b,o);
+const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro',citado:'referência citada'};
+function dc(o){let d=(o.d||'').trim();if(/^Não identificado/.test(d)||/descrição não verificada/.test(d))return 'Ficha incompleta: descrição ainda não verificada.';return d.replace(/^Citado na matriz de linguagens como ([^,]+), cat\. \d+ \((?:principal|secundário)\): ?/,'Em $1: ').replace(/;[^;]*cat\. \d+ \((?:principal|secundário)\):.*$/,'')}
+function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'funciona sozinha · ':'')+o.e+' · '+TIPO[tp(o)]));const x=dc(o);if(x)t.append(e('small','dx',x));b.append(t);badge(b,o);
  if(marks[o.i]){const mk=MK.find(x=>x[0]===marks[o.i]);b.append(e('span','g',mk[2]),e('span','sr',', marcada: '+mk[1]))}b.onclick=()=>pick(o.i);return b}
 function vt(m){const g=e('div','vt');g.setAttribute('role','group');g.setAttribute('aria-label','Exibição');[['map','Mapa de camadas'],['list','Lista']].forEach(([k,l])=>{const b=e('button','',l);b.type='button';b.dataset.k='v:'+k;b.setAttribute('aria-pressed',st.v===k);b.onclick=()=>{st.v=k;pref();draw();const x=$('#mp [data-k="v:'+k+'"]');if(x)x.focus({preventScroll:true})};g.append(b)});m.append(g)}
 function chip(o){const b=e('button','n'+(auto(o)?' a':''),o.n.length>34?o.n.slice(0,33)+'…':o.n);b.type='button';b.dataset.i=o.i;badge(b,o);
@@ -293,7 +295,7 @@ const GL={'G-malhas-gimscop':'Mesma página de dados (GIMSCOP/UFRGS)','G-fichas-
 function grupoBlock(o){const w=e('div');w.append(e('div','rl',GL[o.gp]||'Grupo relacionado'));D.filter(x=>x.gp===o.gp&&x.i!==o.i).forEach(x=>{const b=e('button','lk',x.n);b.type='button';b.onclick=()=>pick(x.i);w.append(b)});return w}
 function sheet(o,opt){opt=opt||{};fecharF();const s=$('#sb');s.innerHTML='';const sh=$('#sheet');
  const h=e('h3','',o.n);h.id='sht';
- s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'}[o.t])+(o.r?' · tipo por URL/grupo (proposta)':'')));
+ s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro',citado:'referência citada'}[tp(o)])+(o.r?' · tipo por URL/grupo (proposta)':'')));
  s.append(e('p','',o.d||'Sem descrição.'));if(pf(o.i))s.append(potBlock(o));else if(F[o.i])s.append(fichaBlock(o));
  if(o.g==='f')s.append(e('div','nt','Item da camada de fontes de dados (inspeção de 1.202 fontes). '+({CONHECIDO:'Descrição conhecida pelo modelo que fez a inspeção, sem abrir a página.',INFERIDO_TIPO:'Descrição inferida só pela categoria.',BUSCAR:'Fonte marcada para busca; descrição a confirmar.'}[o.bk]||'')+' Nada aqui foi lido na fonte.'));
  s.append(licBlock(o),urlBlock(o),cobBlock(o));if(o.gp)s.append(grupoBlock(o));
