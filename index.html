@@ -16,6 +16,14 @@ input[type=search]{width:100%;min-height:44px;padding:9px 11px;border-radius:8px
 .bar button[aria-pressed=true]{background:var(--acc);color:#2b2208;border-color:var(--acc)}
 button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--tea);outline-offset:2px}
 header :focus-visible{outline-color:var(--acc)}
+#bar{background:var(--ink);padding:0 14px 10px}
+#bar :focus-visible{outline-color:var(--acc)}
+#intro:empty{display:none}
+.intro{margin:12px 0 0;border:1.5px solid var(--ink);background:var(--card);border-radius:12px}
+.intro summary{padding:0 14px;min-height:48px;display:flex;align-items:center;font-weight:650;font-size:15px;cursor:pointer}
+.intro .ib{padding:0 14px 12px;font-size:14px;line-height:1.5}
+.intro .ib p{margin:7px 0}
+.intro .ib button{min-height:44px;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:0 20px;font:inherit;margin-top:4px}
 #sheet:focus,#fp:focus{outline:none}
 main{padding:6px 14px}
 .stt{padding:6px 0 0;font-size:13px}.stt .nt{margin:2px 0 0}
@@ -80,9 +88,9 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 </head><body>
 <a class="skip" href="#mp">Pular para os resultados</a>
 <header><div class="top"><h1>Bancada Industrial</h1><div class="bar" id="tabs" role="group" aria-label="Vista"></div></div>
-<input type="search" id="q" placeholder="Buscar por nome, ID, técnica, licença…" aria-label="Buscar">
-<div class="bar" id="bar" role="group" aria-label="Filtros de tipo"></div></header>
-<main id="map"><div class="stt" id="stt"><span id="stl" role="status"></span><button id="all" type="button">ver todas</button><div class="fc" id="fc"></div><div class="nt" id="stn"></div></div><div id="fe" class="err" role="alert" hidden><p>Não foi possível carregar as fontes de dados (fontes.json). O catálogo mostra só os itens do UMI.</p><button id="feb" type="button">Tentar de novo</button></div>
+<input type="search" id="q" placeholder="Buscar por nome, ID, técnica, licença…" aria-label="Buscar"></header>
+<div class="bar" id="bar" role="group" aria-label="Filtros de tipo"></div>
+<main id="map"><div id="intro"></div><div class="stt" id="stt"><span id="stl" role="status"></span><button id="all" type="button">ver todas</button><div class="fc" id="fc"></div><div class="nt" id="stn"></div></div><div id="fe" class="err" role="alert" hidden><p>Não foi possível carregar as fontes de dados (fontes.json). O catálogo mostra só os itens do UMI.</p><button id="feb" type="button">Tentar de novo</button></div>
 <div id="mp" tabindex="-1"><div id="estatico"><h2>Bancada Industrial — 569 itens</h2><p>569 itens em 20 eixos; licença verificada na fonte em 117. Sem JavaScript, leia <a href="catalogo/">os itens por eixo</a>, <a href="cadeias.html">as cadeias</a>, <a href="cobertura.html">a cobertura</a>, <a href="combinacoes.html">as combinações</a> ou baixe <a href="dados/catalogo.csv">o CSV</a>. O app mostra ainda uma camada de 971 fontes de dados (inspeção heurística, não verificada), que não consta desta versão em texto.</p></div><noscript><p class="err">Este catálogo precisa de JavaScript ligado no navegador para funcionar.</p></noscript><p class="empty" id="ld">Carregando o catálogo…</p></div></main>
 <footer>Mapa de camadas: ordem e tipos são <b>proposta automática</b> (palavras-chave), não verificada.<br>Licença só é firme quando lida na fonte: <b>lic ✓</b> lida na fonte · <b>lic ?</b> não confirmada · <b>lic ✕</b> restrita ou sem fonte. Marcas ficam neste aparelho.</footer>
 <div id="nv" role="status" hidden><span>Nova versão disponível.</span><button id="nvb" type="button">Atualizar</button></div>
@@ -90,8 +98,8 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 <section id="sheet" role="dialog" aria-modal="false" aria-labelledby="sht" tabindex="-1"><button id="sx" type="button" aria-label="Fechar a ficha">×</button><button id="sw" type="button">Ampliar</button><div id="sb"></div></section>
 <script>
 const ORD=['Fundação semântica','Padrões, Formatos e Validação','FAIR & Proveniência','Identificação & Bibliotecas','Processamento & Análise espectral','Simulação espectral/instrumental','Termodinâmica e Propriedades','Simulação de Processo','Digital Twin & Processo','Runtime do digital twin','Estado de equipamento e integridade','Visão industrial','Verticais de processo','Fusão, Incerteza & ML','Compliance e segurança','Economia','Supply chain e footprint','Stack de implementação','Visualização & UI','Sem eixo (a definir)'];
-const FIL=[['auto','Candidatas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['all','Todas']];
-const ROT={auto:'Candidatas a rodar sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos'};
+const FIL=[['auto','Funcionam sozinhas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['all','Todas']];
+const ROT={auto:'Funcionam sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos'};
 const MARCA={u:'Usar',v:'Ver depois',d:'Descartadas','-':'Sem marca'};
 const MK=[['u','Usar','★'],['v','Ver depois','◔'],['d','Descartar','✕']];
 /* Selo de licença (D1): rótulo, cor e símbolo. Texto sempre junto da cor. */
@@ -222,7 +230,7 @@ function chips(){const w=$('#fc'),had=w.contains(document.activeElement);w.inner
 function status(n,res){const s=$('#stt'),lab=ROT[st.t]||'Todas';if(view!=='map'||!(st.t!=='all'||nExtra()||st.q)){s.hidden=true;return}s.hidden=false;
  $('#stl').textContent=lab+' · '+n+' de '+D.length;$('#all').hidden=st.t==='all';chips();
  const f=res&&res.fix.length?'Busca com tolerância a erro de digitação: considerei '+res.fix.map(x=>'“'+x[1]+'”').join(', ')+' no lugar de '+res.fix.map(x=>'“'+x[0]+'”').join(', ')+'. ':'';
- $('#stn').textContent=f+(st.t==='auto'?'Candidata = sem sinal de dependência na planilha (proposta; não é confirmação).':'')}
+ $('#stn').textContent=f+(st.t==='auto'?'Funciona sozinha = a planilha não mostra dependência de outra ferramenta (proposta; não é confirmação).':'')}
 const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'};
 function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'candidata · ':'')+o.e+' · '+TIPO[o.t]));b.append(t);badge(b,o);
  if(marks[o.i]){const mk=MK.find(x=>x[0]===marks[o.i]);b.append(e('span','g',mk[2]),e('span','sr',', marcada: '+mk[1]))}b.onclick=()=>pick(o.i);return b}
@@ -230,6 +238,13 @@ function vt(m){const g=e('div','vt');g.setAttribute('role','group');g.setAttribu
 function chip(o){const b=e('button','n'+(auto(o)?' a':''),o.n.length>34?o.n.slice(0,33)+'…':o.n);b.type='button';b.dataset.i=o.i;badge(b,o);
  if(marks[o.i]){const mk=MK.find(x=>x[0]===marks[o.i]);b.append(e('span','g',mk[2]),e('span','sr',', marcada: '+mk[1]))}b.onclick=()=>pick(o.i);return b}
 /* Entradas por tarefa (3.5): só na abertura (sem busca nem filtro extra). O encaixe tarefa → receita/filtro é proposta. */
+function intro(m){const d=e('details','intro'),done=ls('umi_intro',0);if(!done)d.open=true;
+ d.append(e('summary','','O que é a Bancada Industrial?'));const b=e('div','ib');
+ const p=(t,x)=>{const q=e('p','');q.append(e('b','',t+' '),x);b.append(q)};
+ p('O que é e para que serve.','Um catálogo de ferramentas, bases de dados e normas abertas para engenharia de processos, materiais e dados industriais. Você diz o que precisa fazer e chega a uma lista curta de opções, cada uma com link, resumo, alternativas e a situação da licença.');
+ p('Como usar.','Escolha uma tarefa abaixo ou busque pelo nome, toque num item para ver a ficha e marque ★ Usar, ◔ Ver depois ou ✕ Descartar (fica só neste aparelho).');
+ p('Atenção.','Não é uma plataforma nem ensina a usar as ferramentas. A classificação é automática; confira a licença na fonte antes de usar.');
+ const ok=e('button','','Entendi');ok.type='button';ok.onclick=()=>{try{localStorage.setItem('umi_intro','1')}catch(x){}d.open=false};b.append(ok);d.append(b);m.append(d)}
 function tarefas(m){const w=e('section','tkw'),g=e('div','tkg');w.append(e('h2','','Por onde começar'));
  const rec=id=>{const r=C.recipes.find(x=>x.id===id);return r?'Receita: '+r.t:'Receita de cadeia'};
  [['Analisar um espectro',rec('r1'),()=>goRecipe('r1'),'t1'],['Diagnosticar equipamento',rec('r2'),()=>goRecipe('r2'),'t2'],
@@ -239,9 +254,9 @@ function tarefas(m){const w=e('section','tkw'),g=e('div','tkg');w.append(e('h2',
 function vazio(m,res){const d=e('div','empty');
  if(res&&!res.r.length)d.append(e('p','','Nada encontrado para “'+st.q+'”. Tente uma palavra mais curta, outra grafia ou o ID (UMI-123).'));
  else{d.append(e('p','','Nada com esses filtros.'+(res?' A busca acha '+res.r.length+(res.r.length===1?' item':' itens')+' fora deles.':'')));const b=e('button','lk','Limpar filtros');b.type='button';b.onclick=limparTudo;d.append(b)}m.append(d)}
-function draw(){if(view==='chain')return chains();if(view==='about')return sobre();const res=st.q?buscar(st.q):null;QS=res?new Set(res.r.map(x=>x[0])):null;const m=$('#mp');m.innerHTML='';
+function draw(){$('#intro').innerHTML='';if(view==='chain')return chains();if(view==='about')return sobre();const res=st.q?buscar(st.q):null;QS=res?new Set(res.r.map(x=>x[0])):null;const m=$('#mp');m.innerHTML='';
  const L=res?res.r.map(x=>B[x[0]]).filter(o=>okf(o)):D.filter(o=>okf(o)),n=L.length;LASTN=n;status(n,res);
- if(!res&&!nExtra()&&st.t==='auto')tarefas(m);
+ if(!res&&!nExtra()&&st.t==='auto'){intro($('#intro'));tarefas(m)}
  vt(m);
  if(!n){vazio(m,res);bar();if(fOpen())fpanel();return}
  if(st.v==='list'){const s=e('section','lay'),h=e('h2','',res?'Resultados por relevância':'Lista por nome');h.append(e('span','',n));s.append(h);const nd=e('div','lst');(res?L:L.slice().sort((a,b)=>a.n.localeCompare(b.n,'pt-BR')||(a.i<b.i?-1:1))).forEach(o=>nd.append(linha(o)));s.append(nd);m.append(s);bar();if(fOpen())fpanel();hl();return}
@@ -309,5 +324,5 @@ if('serviceWorker'in navigator){let atu=false,rec=false;
  navigator.serviceWorker.register('sw.js').then(r=>{const w=()=>{if(r.waiting&&navigator.serviceWorker.controller){$('#nv').hidden=false;$('#nvb').onclick=()=>{atu=true;r.waiting.postMessage('SKIP_WAITING')}}};
   w();r.addEventListener('updatefound',()=>{const x=r.installing;if(x)x.addEventListener('statechange',()=>{if(x.state==='installed')w()})})}).catch(()=>{});
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(atu&&!rec){rec=true;location.reload()}})}
-</script><nav aria-label="Veja também" style="max-width:720px;margin:24px auto;padding:0 16px 24px;font-size:.9rem"><strong>Veja também:</strong> <a href="https://projetoindustrial.github.io/manutencao/">Manutenção (fontes de dados)</a> · <a href="https://projetoindustrial.github.io/playbooks-de-ativo/">Playbooks de Ativo</a> · <a href="https://projetoindustrial.github.io/radar-inovacao/">Radar de inovação</a></nav>
+</script><nav aria-label="Veja também" style="max-width:720px;margin:24px auto;padding:0 16px 24px;font-size:.9rem"><strong>Veja também:</strong> <a href="https://projetoindustrial.github.io/manutencao/">Manutenção (fontes de dados)</a> · <a href="https://projetoindustrial.github.io/playbooks-de-ativo/">Playbooks de Ativo</a> · <a href="https://projetoindustrial.github.io/radar-inovacao/">Radar de inovação</a> · <a href="https://projetoindustrial.github.io/laboratorios-virtuais/">Laboratórios Virtuais</a></nav>
 </body></html>
