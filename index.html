@@ -193,10 +193,10 @@ function chains(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;
  if(!cok||!C.recipes.length){const d=e('div','err');d.setAttribute('role','alert');d.append(e('p','','Não foi possível carregar as cadeias (chains.json).'));const b=e('button','','Tentar de novo');b.type='button';b.onclick=()=>loadChains().then(chains);d.append(b);m.append(d);return}
  const rc=e('div');rc.id='rc';m.append(rc);
  C.recipes.forEach(r=>{const b=e('button','',r.t);b.type='button';b.setAttribute('aria-pressed',r.id===rid);b.onclick=()=>{rid=r.id;chains()};rc.append(b)});
- const r=C.recipes.find(x=>x.id===rid);if(!r)return;m.append(e('div','tg','Origem: '+r.tag+'. Ferramentas ordenadas por candidata e prioridade.'));
+ const r=C.recipes.find(x=>x.id===rid);if(!r)return;m.append(e('div','tg','Origem: '+r.tag+'. Ferramentas ordenadas por "funciona sozinha" e prioridade.'));
  r.steps.forEach(p=>{const s=e('section','st'),h=e('h2','',p.t);h.append(e('span','ob',p.o));s.append(h);
   const vis=p.ids.map(i=>B[i]).filter(Boolean),k=p.n?'cat':(p.k||'sem');
-  s.append(e('div','kd '+k,k==='cat'?'ferramentas no catálogo · '+vis.filter(auto).length+' de '+vis.length+' mostradas são candidatas':k==='instr'?'depende de instrumento ou medição real':'sem ferramenta no catálogo'));
+  s.append(e('div','kd '+k,k==='cat'?'ferramentas no catálogo · '+vis.filter(auto).length+' de '+vis.length+' mostradas funcionam sozinhas':k==='instr'?'depende de instrumento ou medição real':'sem ferramenta no catálogo'));
   if(p.nota)s.append(e('div','nt',p.nota));
   if(k==='sem')s.append(e('div','nt','Nenhuma ferramenta do catálogo está atribuída a esta etapa.'));
   const nd=e('div','nodes');vis.forEach(d=>{const b=e('button','n'+(auto(d)?' a':''),d.n.length>34?d.n.slice(0,33)+'…':d.n);b.type='button';b.dataset.i=d.i;badge(b,d);b.onclick=()=>{if(!isOpen())st.op=d.i;sheet(d)};nd.append(b)});s.append(nd);
@@ -207,9 +207,9 @@ function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e
   e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos, '+ct('outro')+' de outros tipos e '+ct('citado')+' referências citadas (aparecem só em “Citadas”, fora da contagem de ferramentas) e '+ct('incompleta')+' fichas incompletas (só em “Incompletas”). Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
   H('Como os itens foram classificados'),
   e('p','','Eixo e tipo vêm de regras de palavras-chave aplicadas ao texto da planilha UMI, com revisão parcial. São propostas de classificação, não verificadas nas fontes.'),
-  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não são candidatas a rodar sozinhas.')]:[]),
-  H('O que é candidata'),
-  e('p','','Candidata a rodar sozinha é o item sem dependência de outro programa escrita na descrição da planilha ('+D.filter(auto).length+' de '+D.length+' itens). Isso não garante que a ferramenta rode sozinha. Na ficha você pode corrigir a marca neste aparelho.'),
+  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não contam como "funciona sozinha".')]:[]),
+  H('O que é "funciona sozinha"'),
+  e('p','','Funciona sozinha é o item sem dependência de outro programa escrita na descrição da planilha ('+D.filter(auto).length+' de '+D.length+' itens). Isso não garante que a ferramenta rode sozinha. Na ficha você pode corrigir a marca neste aparelho.'),
   H('Selos de licença'),
   e('p','','A licença só é firme quando foi lida na fonte ('+D.filter(o=>o.lc==='verificada').length+' itens). Nos demais, confirme a licença antes de usar o item em um projeto.'));
  Object.keys(LC).forEach(c=>{const L=LC[c],r=e('div','lcl'),b=e('span','lb '+L[1],'lic '+L[2]);b.setAttribute('aria-hidden','true');r.append(b,e('span','',L[0]+' ('+D.filter(o=>o.lc===c).length+'): '+L[3]));w.append(r)});
@@ -282,7 +282,7 @@ function urlBlock(o){const w=e('div');
   if(o.us==='proposta'){const pr=e('div');pr.append(e('span','pill w','URL proposta por busca externa, ainda não aberta'));if(/ATEN[ÇC][ÃA]O/.test(o.un||''))pr.append(e('span','pill b','atenção: conferir antes de usar'));w.append(pr)}}
  else{const t={justificada:'Sem página própria (proposta): ',sem:'Link não localizado: foi buscado e não apareceu. '}[o.us]||'Link ainda não localizado. ';
   const m=e('div','pill '+(o.us==='justificada'?'w':'b'),t.trim().replace(/:$/,''));w.append(m);
-  if(auto(o))w.append(e('div','nt','Esta candidata não tem link: não dá para conferir a fonte nem a licença.'))}
+  if(auto(o))w.append(e('div','nt','Este item parece funcionar sozinho, mas não tem link: não dá para conferir a fonte nem a licença.'))}
  if(o.u2){const a=e('a','',(o.u?'Outro endereço: ':'Endereço de apoio: ')+o.u2.replace(/^https?:\/\//,'').slice(0,40));a.href=o.u2;a.target='_blank';a.rel='noopener';a.className='lk';w.append(a)}
  if(o.un){const at=/ATEN[ÇC][ÃA]O/.test(o.un),d=e('details','dn');if(at)d.open=true;d.append(e('summary','','Nota sobre o endereço'),e('div','nt',o.un));w.append(d)}
  return w}
@@ -303,7 +303,7 @@ function sheet(o,opt){opt=opt||{};fecharF();const s=$('#sb');s.innerHTML='';cons
  const r=e('div','row');MK.forEach(([k,t,g])=>{const b=e('button','',g+' '+t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed',marks[o.i]===k);b.onclick=()=>{if(marks[o.i]===k)delete marks[o.i];else marks[o.i]=k;sv();draw();sheet(o,{k})};r.append(b)});s.append(r);
  const ob=C.out[o.i];if(ob){s.append(e('div','rl','Produz (objeto UMI, planilha): '+ob.join(', ')));const at=[...new Set(C.edges.filter(x=>ob.includes(x[0])).map(x=>x[1]))];
   at.forEach(y=>{const ps=(C.prod[y]||[]).filter(i=>i!==o.i&&B[i]).slice(0,4);s.append(e('div','nt','Esse objeto alimenta '+y+' (encaixe por objeto, proposta):'));ps.forEach(i=>{const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})})}
- if(o.g!=='f'){const au=e('button','lk',(auto(o)?'Marcada como candidata (proposta). Corrigir para não':'Não candidata (proposta). Corrigir para candidata'));au.type='button';au.dataset.k='au';au.onclick=()=>{ov[o.i]=!auto(o);sv();draw();sheet(o,{k:'au'})};s.append(au)}
+ if(o.g!=='f'){const au=e('button','lk',(auto(o)?'Marcada como "funciona sozinha" (proposta). Corrigir para não':'Não marcada como "funciona sozinha" (proposta). Corrigir para sim'));au.type='button';au.dataset.k='au';au.onclick=()=>{ov[o.i]=!auto(o);sv();draw();sheet(o,{k:'au'})};s.append(au)}
  [['al','Alternativas (uma no lugar da outra)'],['sc','Parecidas: mesma categoria (critério fraco)'],['cp','Complementam']].forEach(([k,t])=>{if(!o[k].length)return;s.append(e('div','rl',t));o[k].forEach(i=>{if(!B[i])return;const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})});
  const x=e('button','lk','Exportar marcas e correções (JSON)');x.type='button';x.onclick=()=>{const bl=new Blob([JSON.stringify({exportado:new Date().toISOString(),marcas:marks,autocontida_corrigida:ov},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='umi_triagem.json';a.click()};s.append(x);
  ampla();sh.classList.add('o');
