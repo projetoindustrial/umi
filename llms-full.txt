@@ -144,7 +144,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Robótica de lab | 
 Simulação robótica acelerada por GPU para laboratórios.
 
 ## UMI-032 · Recycle Reactor Digital Twin
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: A confirmar (LICENSE do repo) [a confirmar] | Link: https://github.com/Recycle-Reactor-DT (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: A confirmar (LICENSE do repo) [a confirmar] | Link: https://github.com/Egameh/Recycle-Reactor-Digital-Twin (link conferido)
 Digital twin do processo Tennessee Eastman.
 
 ## UMI-033 · PIXLISE
@@ -1736,7 +1736,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como C++/Fortran, cat. 1 (principal): Extensão de simuladores e flowsheets; C++/Fortran, cat. 9 (principal): Acoplamento com simuladores.
 
 ## UMI-430 · Dyssol-open
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/FlowsheetSimulation/Dyssol-open (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/DyssolTEC/Dyssol-open (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como C++/Fortran, cat. 1 (secundário): Extensão de simuladores e flowsheets.
 
 ## UMI-431 · LIBPF
