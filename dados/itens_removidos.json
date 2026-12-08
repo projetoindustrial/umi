@@ -1,0 +1,435 @@
+{
+ "data": "05/12/2026",
+ "observacao": "Itens retirados do catálogo e links tirados ou corrigidos na higiene de links de 05/12/2026. Cada registro removido está inteiro em \"registro\", para poder ser restaurado.",
+ "removidos": [
+  {
+   "i": "UMI-001",
+   "n": "SEARS",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-001",
+    "n": "SEARS",
+    "e": "FAIR & Proveniência",
+    "t": "ferramenta",
+    "a": 0,
+    "r": 0,
+    "d": "Plataforma cloud-native FAIR para experimentos multi-laboratório com trilhas de auditoria.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Multi-técnica",
+    "u": "https://github.com/SEARS-Project/SEARS",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-007",
+   "n": "RECAP",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-007",
+    "n": "RECAP",
+    "e": "FAIR & Proveniência",
+    "t": "ferramenta",
+    "a": 0,
+    "r": 1,
+    "d": "Proveniência reprodutível para experimentos de alto throughput.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Alto throughput",
+    "u": "https://github.com/IllDepence/recap",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-014",
+   "n": "Mat3ra-2D",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-014",
+    "n": "Mat3ra-2D",
+    "e": "FAIR & Proveniência",
+    "t": "ferramenta",
+    "a": 0,
+    "r": 0,
+    "d": "Framework para materiais 2D com esquemas de dados abertos.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Materiais 2D",
+    "u": "https://github.com/mat3ra/mat3ra-2d",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-023",
+   "n": "SAFDN",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-023",
+    "n": "SAFDN",
+    "e": "Fusão, Incerteza & ML",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 1,
+    "d": "Diagnóstico multimodal baseado em espectroscopia vibracional.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "n",
+    "tc": "Vibracional",
+    "u": "https://github.com/SAFDN",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "a_confirmar",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-025",
+   "n": "ReactorTwin",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-025",
+    "n": "ReactorTwin",
+    "e": "Digital Twin & Processo",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 1,
+    "d": "Digital twin de reatores com Neural ODEs e restrições físicas.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Reatores",
+    "u": "https://github.com/ktubhyam/reactor-twin",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-027",
+   "n": "SpecTwin",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-027",
+    "n": "SpecTwin",
+    "e": "Digital Twin & Processo",
+    "t": "ferramenta",
+    "a": 0,
+    "r": 1,
+    "d": "Digital twin espectral baseado em xrt e AutoFDMNES.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Espectral",
+    "u": "https://github.com/SpecTwin/SpecTwin",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-036",
+   "n": "SpectraCloud",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-036",
+    "n": "SpectraCloud",
+    "e": "Visualização & UI",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 1,
+    "d": "Pipeline multimodal com barra de confiança e ranked similarity.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Multimodal",
+    "u": "https://github.com/SpectraCloud/SpectraCloud",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-042",
+   "n": "CRAMM",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-042",
+    "n": "CRAMM",
+    "e": "Identificação & Bibliotecas",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 1,
+    "d": "Identificação mineral hiperespectral com regras JSON.",
+    "l": "A confirmar (LICENSE do repo)",
+    "v": "x",
+    "tc": "Hiperespectral",
+    "u": "https://github.com/USGS-MICA/CRAMM",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-077",
+   "n": "Basalt Provenance Triage Toolkit",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-077",
+    "n": "Basalt Provenance Triage Toolkit",
+    "e": "Identificação & Bibliotecas",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 0,
+    "d": "Plataforma multi-domínio com 70+ motores de classificação.",
+    "l": "CC-BY-NC-SA-4.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido)",
+    "v": "n",
+    "tc": "Multi-domínio",
+    "u": "https://github.com/Basalt-Provenance-Triage-Toolkit",
+    "c": 0,
+    "nc": 1,
+    "al": [],
+    "cp": [],
+    "lc": "triagem",
+    "us": "ok",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-191",
+   "n": "UnitOperations (Modelica)",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-191",
+    "n": "UnitOperations (Modelica)",
+    "e": "Simulação de Processo",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 0,
+    "d": "Biblioteca orientada a objetos com termo-hidráulica e reações para sistemas industriais",
+    "l": "A confirmar (LICENSE)",
+    "v": "x",
+    "tc": "Simulação dinâmica",
+    "u": "https://github.com/modelica-3rdparty/UnitOperations",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "sem_fonte",
+    "us": "ok",
+    "sc": [
+     "UMI-289",
+     "UMI-331"
+    ]
+   }
+  },
+  {
+   "i": "UMI-318",
+   "n": "Lcpv",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-318",
+    "n": "Lcpv",
+    "e": "Economia",
+    "t": "ferramenta",
+    "a": 1,
+    "r": 1,
+    "d": "LCA paramétrica e dinâmica e LCC.",
+    "l": "A confirmar (só relatório)",
+    "v": "n",
+    "tc": "LCA/LCC dinâmica",
+    "u": "https://github.com/spirdgk/lcpv",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "a_confirmar",
+    "un": "URL proposta (busca externa 06/11/2026, não aberta por você; repositorio). Evidência: https://github.com/spirdgk/lcpv.",
+    "us": "proposta",
+    "sc": []
+   }
+  },
+  {
+   "i": "UMI-416",
+   "n": "aspenToModelica",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026) e as buscas não acharam um projeto correspondente à descrição",
+   "registro": {
+    "i": "UMI-416",
+    "n": "aspenToModelica",
+    "e": "Padrões, Formatos e Validação",
+    "t": "ferramenta",
+    "a": 0,
+    "r": 0,
+    "d": "Citado na matriz de linguagens como Modelica, cat. 14 (secundário): Integração com Aspen e propriedades.",
+    "l": "A confirmar (só relatório)",
+    "v": "n",
+    "tc": "Interoperabilidade e Integração",
+    "u": "https://github.com/modelscript/aspen",
+    "c": 0,
+    "nc": 0,
+    "al": [],
+    "cp": [],
+    "lc": "a_confirmar",
+    "un": "URL proposta (busca externa 06/11/2026, não aberta por você; repositorio). Evidência: https://github.com/modelscript/aspen.",
+    "us": "proposta",
+    "sc": []
+   }
+  }
+ ],
+ "links_sem_endereco": [
+  {
+   "i": "UMI-009",
+   "n": "openBIS",
+   "u_antigo": "https://github.com/openbis/openbis",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026); a ferramenta é real, mas o repositório oficial não foi confirmado"
+  },
+  {
+   "i": "UMI-078",
+   "n": "PeakForest",
+   "u_antigo": "https://github.com/PeakForest/PeakForest",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026); a ferramenta é real, mas o repositório oficial não foi confirmado"
+  },
+  {
+   "i": "UMI-211",
+   "n": "OntoCAPE",
+   "u_antigo": "https://github.com/ontocape/ontocape",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026); a ferramenta é real, mas o repositório oficial não foi confirmado"
+  },
+  {
+   "i": "UMI-215",
+   "n": "CHEMINF",
+   "u_antigo": "https://github.com/cheminf/cheminf",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026); a ferramenta é real, mas o repositório oficial não foi confirmado"
+  },
+  {
+   "i": "UMI-430",
+   "n": "Dyssol-open",
+   "u_antigo": "https://github.com/FlowsheetSimulation/Dyssol-open",
+   "motivo": "o endereço do GitHub citado no catálogo não existe (404 em 05/12/2026); a ferramenta é real, mas o repositório oficial não foi confirmado"
+  }
+ ],
+ "links_corrigidos": [
+  {
+   "i": "UMI-006",
+   "n": "Specatalog",
+   "u_antigo": "https://github.com/Specatalog/Specatalog",
+   "u_novo": "https://github.com/TheresiaQuintes/specatalog"
+  },
+  {
+   "i": "UMI-008",
+   "n": "Consist",
+   "u_antigo": "https://github.com/consist-org/consist",
+   "u_novo": "https://github.com/LBNL-UCB-STI/consist"
+  },
+  {
+   "i": "UMI-010",
+   "n": "NMRspec",
+   "u_antigo": "https://github.com/NFDI4Chem/nmrspec",
+   "u_novo": "https://github.com/StroemPhi/NMRspec"
+  },
+  {
+   "i": "UMI-013",
+   "n": "Elemental Feature Bank",
+   "u_antigo": "https://github.com/Elemental-Feature-Bank",
+   "u_novo": "https://github.com/hkaneko1985/elemental-feature-bank"
+  },
+  {
+   "i": "UMI-018",
+   "n": "Neutrosophic PLS",
+   "u_antigo": "https://github.com/neurosophic/neutrosophic-pls",
+   "u_novo": "https://github.com/dabdul-wahab1988/neutrosophic_pls"
+  },
+  {
+   "i": "UMI-019",
+   "n": "Uncertainty_noise_structure",
+   "u_antigo": "https://github.com/Uncertainty-Labs/uncertainty-noise-structure",
+   "u_novo": "https://github.com/carneirohelder/Uncertainty_noise_structure"
+  },
+  {
+   "i": "UMI-032",
+   "n": "Recycle Reactor Digital Twin",
+   "u_antigo": "https://github.com/Recycle-Reactor-DT",
+   "u_novo": "https://github.com/Egameh/Recycle-Reactor-Digital-Twin"
+  },
+  {
+   "i": "UMI-037",
+   "n": "RamanLab",
+   "u_antigo": "https://github.com/RamanLab/RamanLab",
+   "u_novo": "https://github.com/aaroncelestian/RamanLab"
+  },
+  {
+   "i": "UMI-038",
+   "n": "PySpecTrace",
+   "u_antigo": "https://github.com/PySpecTrace/PySpecTrace",
+   "u_novo": "https://github.com/anamsigit/pyspectrace"
+  },
+  {
+   "i": "UMI-039",
+   "n": "Spectral Nexus",
+   "u_antigo": "https://github.com/Spectral-Nexus",
+   "u_novo": "https://github.com/jgmotta98/spectral-nexus"
+  },
+  {
+   "i": "UMI-190",
+   "n": "ProcessSimulator.jl",
+   "u_antigo": "https://github.com/ProcessSimulator/ProcessSimulator.jl",
+   "u_novo": "https://github.com/SciML/ProcessSimulator.jl"
+  },
+  {
+   "i": "UMI-028",
+   "n": "NOMAD",
+   "u_antigo": "https://github.com/nomad-coe/nomad",
+   "u_novo": "https://github.com/FAIRmat-NFDI/nomad"
+  },
+  {
+   "i": "UMI-060",
+   "n": "DARA",
+   "u_antigo": "https://github.com/idocx/dara",
+   "u_novo": "https://github.com/CederGroupHub/dara"
+  },
+  {
+   "i": "UMI-363",
+   "n": "Temporal.jl",
+   "u_antigo": "https://github.com/dysonance/Temporal.jl",
+   "u_novo": "https://github.com/JTAmos/Temporal.jl"
+  },
+  {
+   "i": "UMI-424",
+   "n": "neqsim-matlab",
+   "u_antigo": "https://github.com/equinor/neqsimmatlab",
+   "u_novo": "https://github.com/equinor/neqsim-matlab"
+  }
+ ]
+}
