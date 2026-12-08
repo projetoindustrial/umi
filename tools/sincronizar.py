@@ -20,7 +20,7 @@ O que faz, nesta ordem:
 A data "Dados de ..." é a maior data de leitura de licença (campo ld) do data.json,
 para o resultado não mudar de um dia para o outro sem mudança nos dados.
 
-Não mexe em: sw.js (depois de mudar dados, subir a versão do cache lá), fichas.json,
+Mantém o fim de linha (CRLF ou LF) que o dados/catalogo.csv já tem. Não mexe em: sw.js (depois de mudar dados, subir a versão do cache lá), fichas.json,
 potencial.json, chains.json, fontes.json, cadeias.html e cobertura.html. Também não
 cria itens novos nas páginas estáticas: se o data.json tiver um item que não está nelas,
 a ferramenta para e avisa. Campos de relação e a nota sobre o link, ela cria na ordem
@@ -165,6 +165,8 @@ def calcular():
 
     out = {}
     out['dados/catalogo.csv'], out['dados/catalogo.jsonl'] = csv_e_jsonl(D)
+    if b'\r\n' not in (RAIZ / 'dados/catalogo.csv').read_bytes()[:3000]:
+        out['dados/catalogo.csv'] = out['dados/catalogo.csv'].replace('\r\n', '\n')  # mantém o fim de linha do arquivo
     mexidos = set()
     presentes = set()
     cont = {}

@@ -16,6 +16,14 @@ input[type=search]{width:100%;min-height:44px;padding:9px 11px;border-radius:8px
 .bar button[aria-pressed=true]{background:var(--acc);color:#2b2208;border-color:var(--acc)}
 button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--tea);outline-offset:2px}
 header :focus-visible{outline-color:var(--acc)}
+#bar{background:var(--ink);padding:0 14px 10px}
+#bar :focus-visible{outline-color:var(--acc)}
+#intro:empty{display:none}
+.intro{margin:12px 0 0;border:1.5px solid var(--ink);background:var(--card);border-radius:12px}
+.intro summary{padding:0 14px;min-height:48px;display:flex;align-items:center;font-weight:650;font-size:15px;cursor:pointer}
+.intro .ib{padding:0 14px 12px;font-size:14px;line-height:1.5}
+.intro .ib p{margin:7px 0}
+.intro .ib button{min-height:44px;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:0 20px;font:inherit;margin-top:4px}
 #sheet:focus,#fp:focus{outline:none}
 main{padding:6px 14px}
 .stt{padding:6px 0 0;font-size:13px}.stt .nt{margin:2px 0 0}
@@ -67,7 +75,8 @@ details.dn{margin:2px 0 6px}details.dn summary{min-height:44px;display:flex;alig
 .ab .lcl{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px;line-height:1.4}.vt{display:flex;gap:6px;margin:6px 0 4px}.vt button{min-height:44px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:13px}.vt button[aria-pressed=true]{background:var(--ink);color:#EAF4F4}
 .lst{display:flex;flex-direction:column;gap:6px}
 .n.ln{display:flex;align-items:center;gap:8px;width:100%;min-height:52px;border-radius:10px;padding:8px 12px;background:var(--card);color:var(--ink)}.n.ln.a{background:var(--card);color:var(--ink);border-left:6px solid var(--ink)}
-.ln .lt{flex:1;min-width:0}.ln .lt b{display:block;font-weight:600;font-size:14px}.ln .lt small{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln .lt{flex:1;min-width:0}.ln .lt b{display:block;font-weight:600;font-size:14px}.ln .lt small.dx{white-space:normal;color:var(--ink);font-size:13px;line-height:1.35;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ln .lt small{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #sw{position:absolute;right:52px;top:2px;min-width:44px;height:44px;border:0;background:none;font:inherit;font-size:13px;color:var(--tea);text-decoration:underline;padding:0 8px}
 #sheet.w{top:0;max-height:none;border-radius:0}#sheet.w #sb{max-width:46em;margin:0 auto;font-size:15px}#sheet h3{margin-right:110px}
 #mp{min-height:70vh;display:flow-root}#stt{min-height:71px}@media(max-width:600px){#stt{min-height:90px}}@media(max-width:340px){#stt{min-height:109px}}
@@ -80,9 +89,9 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 </head><body>
 <a class="skip" href="#mp">Pular para os resultados</a>
 <header><div class="top"><h1>Bancada Industrial</h1><div class="bar" id="tabs" role="group" aria-label="Vista"></div></div>
-<input type="search" id="q" placeholder="Buscar por nome, ID, técnica, licença…" aria-label="Buscar">
-<div class="bar" id="bar" role="group" aria-label="Filtros de tipo"></div></header>
-<main id="map"><div class="stt" id="stt"><span id="stl" role="status"></span><button id="all" type="button">ver todas</button><div class="fc" id="fc"></div><div class="nt" id="stn"></div></div><div id="fe" class="err" role="alert" hidden><p>Não foi possível carregar as fontes de dados (fontes.json). O catálogo mostra só os itens do UMI.</p><button id="feb" type="button">Tentar de novo</button></div>
+<input type="search" id="q" placeholder="Buscar por nome, ID, técnica, licença…" aria-label="Buscar"></header>
+<div class="bar" id="bar" role="group" aria-label="Filtros de tipo"></div>
+<main id="map"><div id="intro"></div><div class="stt" id="stt"><span id="stl" role="status"></span><button id="all" type="button">ver todas</button><div class="fc" id="fc"></div><div class="nt" id="stn"></div></div><div id="fe" class="err" role="alert" hidden><p>Não foi possível carregar as fontes de dados (fontes.json). O catálogo mostra só os itens do UMI.</p><button id="feb" type="button">Tentar de novo</button></div>
 <div id="mp" tabindex="-1"><div id="estatico"><h2>Bancada Industrial — 557 itens</h2><p>557 itens em 20 eixos; licença verificada na fonte em 124. Sem JavaScript, leia <a href="catalogo/">os itens por eixo</a>, <a href="cadeias.html">as cadeias</a>, <a href="cobertura.html">a cobertura</a>, <a href="combinacoes.html">as combinações</a> ou baixe <a href="dados/catalogo.csv">o CSV</a>. O app mostra ainda uma camada de 971 fontes de dados (inspeção heurística, não verificada), que não consta desta versão em texto.</p></div><noscript><p class="err">Este catálogo precisa de JavaScript ligado no navegador para funcionar.</p></noscript><p class="empty" id="ld">Carregando o catálogo…</p></div></main>
 <footer>Mapa de camadas: ordem e tipos são <b>proposta automática</b> (palavras-chave), não verificada.<br>Licença só é firme quando lida na fonte: <b>lic ✓</b> lida na fonte · <b>lic ?</b> não confirmada · <b>lic ✕</b> restrita ou sem fonte. Marcas ficam neste aparelho.</footer>
 <div id="nv" role="status" hidden><span>Nova versão disponível.</span><button id="nvb" type="button">Atualizar</button></div>
@@ -90,8 +99,8 @@ footer{color:var(--mut);font-size:12px;padding:14px;text-align:center}
 <section id="sheet" role="dialog" aria-modal="false" aria-labelledby="sht" tabindex="-1"><button id="sx" type="button" aria-label="Fechar a ficha">×</button><button id="sw" type="button">Ampliar</button><div id="sb"></div></section>
 <script>
 const ORD=['Fundação semântica','Padrões, Formatos e Validação','FAIR & Proveniência','Identificação & Bibliotecas','Processamento & Análise espectral','Simulação espectral/instrumental','Termodinâmica e Propriedades','Simulação de Processo','Digital Twin & Processo','Runtime do digital twin','Estado de equipamento e integridade','Visão industrial','Verticais de processo','Fusão, Incerteza & ML','Compliance e segurança','Economia','Supply chain e footprint','Stack de implementação','Visualização & UI','Sem eixo (a definir)'];
-const FIL=[['auto','Candidatas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['all','Todas']];
-const ROT={auto:'Candidatas a rodar sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos'};
+const FIL=[['auto','Funcionam sozinhas'],['ferramenta','Ferramentas'],['base','Bases e datasets'],['norma','Normas'],['artigo','Artigos'],['citado','Citadas'],['incompleta','Incompletas'],['all','Todas']];
+const ROT={auto:'Funcionam sozinhas',ferramenta:'Ferramentas',base:'Bases e datasets',norma:'Normas',artigo:'Artigos',citado:'Referências citadas (não são ferramentas)',incompleta:'Fichas incompletas (descrição ainda não verificada ou sem eixo definido)'};
 const MARCA={u:'Usar',v:'Ver depois',d:'Descartadas','-':'Sem marca'};
 const MK=[['u','Usar','★'],['v','Ver depois','◔'],['d','Descartar','✕']];
 /* Selo de licença (D1): rótulo, cor e símbolo. Texto sempre junto da cor. */
@@ -99,9 +108,9 @@ const LC={verificada:['verificada na fonte','g','✓','Licença lida na fonte'],
  a_confirmar:['a confirmar','w','?','Licença ainda não confirmada; ler o LICENSE ao integrar.'],restrita:['restrita','b','✕','A planilha indica restrição ou licença comercial; não foi lida na fonte.'],
  sem_fonte:['sem fonte','b','✕','A fonte não abriu quando foi conferida; a licença não pôde ser lida.'],nao_localizada:['não localizada','w','?','Licença não localizada nas buscas anteriores.'],varia:['varia','w','?','A licença varia conforme o item ou o componente.']};
 const $=s=>document.querySelector(s),ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-let F={},P={fichas:{},alias:{},matriz:[]},C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','map'),w:ls('umi_w',false)};
+let F={},P={fichas:{},alias:{},matriz:[]},C={out:{},edges:[],recipes:[],prod:{}},cok=false,rid='r0',view='map',D=[],B={},marks=ls('umi_m',{}),ov=ls('umi_a',{}),st={t:'auto',m:'',q:'',sel:null,op:null,lc:[],ax:'',lk:'',v:ls('umi_v','list'),w:ls('umi_w',false)};
 const pref=()=>{try{localStorage.setItem('umi_v',JSON.stringify(st.v));localStorage.setItem('umi_w',JSON.stringify(st.w))}catch(e){}};
-const auto=o=>o.i in ov?ov[o.i]:!!o.a,sv=()=>{try{localStorage.setItem('umi_m',JSON.stringify(marks));localStorage.setItem('umi_a',JSON.stringify(ov))}catch(e){}};
+const cit=o=>/^Citado na matriz/.test(o.d||''),inc=o=>/não verificada/.test(o.d||'')||/^Sem eixo/.test(o.e||''),tp=o=>cit(o)?'citado':inc(o)?'incompleta':o.t,auto=o=>o.i in ov?ov[o.i]:(!!o.a&&!cit(o)&&!inc(o)),sv=()=>{try{localStorage.setItem('umi_m',JSON.stringify(marks));localStorage.setItem('umi_a',JSON.stringify(ov))}catch(e){}};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const e=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
 const isOpen=()=>$('#sheet').classList.contains('o');
@@ -135,13 +144,13 @@ function buscar(q){q=q.trim();if(!q)return null;if(!IX.length)mkIdx();const nq0=
  return{r,fix}}
 /* Filtros combinados (3.4): tipo × licença × eixo × link × marca × busca. skip = dimensão ignorada ao contar as opções dela. */
 function okf(o,skip){
- if(skip!=='t'&&(st.t==='auto'?!auto(o):st.t!=='all'&&o.t!==st.t))return 0;
+ if(skip!=='t'&&(st.t==='auto'?!auto(o):st.t!=='all'&&tp(o)!==st.t))return 0;
  if(skip!=='m'&&st.m&&(marks[o.i]||'')!==(st.m==='-'?'':st.m))return 0;
  if(skip!=='lc'&&st.lc.length&&!st.lc.includes(o.lc))return 0;
  if(skip!=='ax'&&st.ax&&o.e!==st.ax)return 0;
  if(skip!=='lk'&&st.lk&&(st.lk==='com')!==!!o.u.trim())return 0;
  if(QS&&!QS.has(o.i))return 0;return 1}
-function cnt(dim){const c={};D.forEach(o=>{if(!okf(o,dim))return;const ks=dim==='t'?['all',o.t].concat(auto(o)?['auto']:[]):dim==='m'?['',marks[o.i]||'-']:dim==='lc'?[o.lc]:dim==='ax'?[o.e]:['',o.u.trim()?'com':'sem'];ks.forEach(k=>c[k]=(c[k]||0)+1)});return c}
+function cnt(dim){const c={};D.forEach(o=>{if(!okf(o,dim))return;const ks=dim==='t'?['all',tp(o)].concat(auto(o)?['auto']:[]):dim==='m'?['',marks[o.i]||'-']:dim==='lc'?[o.lc]:dim==='ax'?[o.e]:['',o.u.trim()?'com':'sem'];ks.forEach(k=>c[k]=(c[k]||0)+1)});return c}
 const nExtra=()=>st.lc.length+(st.ax?1:0)+(st.lk?1:0)+(st.m?1:0);
 const fOpen=()=>$('#fp').classList.contains('o');
 function limparTudo(){st.t='all';st.m='';st.lc=[];st.ax='';st.lk='';st.q='';$('#q').value='';draw()}
@@ -184,23 +193,23 @@ function chains(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;
  if(!cok||!C.recipes.length){const d=e('div','err');d.setAttribute('role','alert');d.append(e('p','','Não foi possível carregar as cadeias (chains.json).'));const b=e('button','','Tentar de novo');b.type='button';b.onclick=()=>loadChains().then(chains);d.append(b);m.append(d);return}
  const rc=e('div');rc.id='rc';m.append(rc);
  C.recipes.forEach(r=>{const b=e('button','',r.t);b.type='button';b.setAttribute('aria-pressed',r.id===rid);b.onclick=()=>{rid=r.id;chains()};rc.append(b)});
- const r=C.recipes.find(x=>x.id===rid);if(!r)return;m.append(e('div','tg','Origem: '+r.tag+'. Ferramentas ordenadas por candidata e prioridade.'));
+ const r=C.recipes.find(x=>x.id===rid);if(!r)return;m.append(e('div','tg','Origem: '+r.tag+'. Ferramentas ordenadas por "funciona sozinha" e prioridade.'));
  r.steps.forEach(p=>{const s=e('section','st'),h=e('h2','',p.t);h.append(e('span','ob',p.o));s.append(h);
   const vis=p.ids.map(i=>B[i]).filter(Boolean),k=p.n?'cat':(p.k||'sem');
-  s.append(e('div','kd '+k,k==='cat'?'ferramentas no catálogo · '+vis.filter(auto).length+' de '+vis.length+' mostradas são candidatas':k==='instr'?'depende de instrumento ou medição real':'sem ferramenta no catálogo'));
+  s.append(e('div','kd '+k,k==='cat'?'ferramentas no catálogo · '+vis.filter(auto).length+' de '+vis.length+' mostradas funcionam sozinhas':k==='instr'?'depende de instrumento ou medição real':'sem ferramenta no catálogo'));
   if(p.nota)s.append(e('div','nt',p.nota));
   if(k==='sem')s.append(e('div','nt','Nenhuma ferramenta do catálogo está atribuída a esta etapa.'));
   const nd=e('div','nodes');vis.forEach(d=>{const b=e('button','n'+(auto(d)?' a':''),d.n.length>34?d.n.slice(0,33)+'…':d.n);b.type='button';b.dataset.i=d.i;badge(b,d);b.onclick=()=>{if(!isOpen())st.op=d.i;sheet(d)};nd.append(b)});s.append(nd);
   if(p.n>vis.length)s.append(e('div','nt','Mostrando '+vis.length+' de '+p.n+' ferramentas que produzem este objeto. O corte é só de exibição: as outras '+(p.n-vis.length)+' estão no catálogo, mas não aparecem aqui. Só '+Object.keys(C.out).length+' itens do catálogo têm saída definida.'));m.append(s)})}
 /* 5.2 Sobre e metodologia: os números vêm dos próprios dados, para não ficarem velhos */
-function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e('div','ab'),ct=k=>D.filter(o=>o.t===k).length,H=t=>e('h3','',t);
+function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e('div','ab'),ct=k=>D.filter(o=>tp(o)===k).length,H=t=>e('h3','',t);
  w.append(e('h2','','Sobre e metodologia'),
-  e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos e '+ct('outro')+' de outros tipos. Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
+  e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos, '+ct('outro')+' de outros tipos e '+ct('citado')+' referências citadas (aparecem só em “Citadas”, fora da contagem de ferramentas) e '+ct('incompleta')+' fichas incompletas (só em “Incompletas”). Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
   H('Como os itens foram classificados'),
   e('p','','Eixo e tipo vêm de regras de palavras-chave aplicadas ao texto da planilha UMI, com revisão parcial. São propostas de classificação, não verificadas nas fontes.'),
-  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não são candidatas a rodar sozinhas.')]:[]),
-  H('O que é candidata'),
-  e('p','','Candidata a rodar sozinha é o item sem dependência de outro programa escrita na descrição da planilha ('+D.filter(auto).length+' de '+D.length+' itens). Isso não garante que a ferramenta rode sozinha. Na ficha você pode corrigir a marca neste aparelho.'),
+  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não contam como "funciona sozinha".')]:[]),
+  H('O que é "funciona sozinha"'),
+  e('p','','Funciona sozinha é o item sem dependência de outro programa escrita na descrição da planilha ('+D.filter(auto).length+' de '+D.length+' itens). Isso não garante que a ferramenta rode sozinha. Na ficha você pode corrigir a marca neste aparelho.'),
   H('Selos de licença'),
   e('p','','A licença só é firme quando foi lida na fonte ('+D.filter(o=>o.lc==='verificada').length+' itens). Nos demais, confirme a licença antes de usar o item em um projeto.'));
  Object.keys(LC).forEach(c=>{const L=LC[c],r=e('div','lcl'),b=e('span','lb '+L[1],'lic '+L[2]);b.setAttribute('aria-hidden','true');r.append(b,e('span','',L[0]+' ('+D.filter(o=>o.lc===c).length+'): '+L[3]));w.append(r)});
@@ -222,26 +231,35 @@ function chips(){const w=$('#fc'),had=w.contains(document.activeElement);w.inner
 function status(n,res){const s=$('#stt'),lab=ROT[st.t]||'Todas';if(view!=='map'||!(st.t!=='all'||nExtra()||st.q)){s.hidden=true;return}s.hidden=false;
  $('#stl').textContent=lab+' · '+n+' de '+D.length;$('#all').hidden=st.t==='all';chips();
  const f=res&&res.fix.length?'Busca com tolerância a erro de digitação: considerei '+res.fix.map(x=>'“'+x[1]+'”').join(', ')+' no lugar de '+res.fix.map(x=>'“'+x[0]+'”').join(', ')+'. ':'';
- $('#stn').textContent=f+(st.t==='auto'?'Candidata = sem sinal de dependência na planilha (proposta; não é confirmação).':'')}
-const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'};
-function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'candidata · ':'')+o.e+' · '+TIPO[o.t]));b.append(t);badge(b,o);
+ $('#stn').textContent=f+(st.t==='auto'?'Funciona sozinha = a planilha não mostra dependência de outra ferramenta (proposta; não é confirmação).':'')}
+const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro',citado:'referência citada',incompleta:'ficha incompleta'};
+function dc(o){let d=(o.d||'').trim();if(/^Não identificado/.test(d)||/descrição não verificada/.test(d))return 'Ficha incompleta: descrição ainda não verificada.';return d.replace(/^Citado na matriz de linguagens como ([^,]+), cat\. \d+ \((?:principal|secundário)\): ?/,'Em $1: ').replace(/;[^;]*cat\. \d+ \((?:principal|secundário)\):.*$/,'')}
+function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'funciona sozinha · ':'')+o.e+' · '+TIPO[tp(o)]));const x=dc(o);if(x)t.append(e('small','dx',x));b.append(t);badge(b,o);
  if(marks[o.i]){const mk=MK.find(x=>x[0]===marks[o.i]);b.append(e('span','g',mk[2]),e('span','sr',', marcada: '+mk[1]))}b.onclick=()=>pick(o.i);return b}
 function vt(m){const g=e('div','vt');g.setAttribute('role','group');g.setAttribute('aria-label','Exibição');[['map','Mapa de camadas'],['list','Lista']].forEach(([k,l])=>{const b=e('button','',l);b.type='button';b.dataset.k='v:'+k;b.setAttribute('aria-pressed',st.v===k);b.onclick=()=>{st.v=k;pref();draw();const x=$('#mp [data-k="v:'+k+'"]');if(x)x.focus({preventScroll:true})};g.append(b)});m.append(g)}
 function chip(o){const b=e('button','n'+(auto(o)?' a':''),o.n.length>34?o.n.slice(0,33)+'…':o.n);b.type='button';b.dataset.i=o.i;badge(b,o);
  if(marks[o.i]){const mk=MK.find(x=>x[0]===marks[o.i]);b.append(e('span','g',mk[2]),e('span','sr',', marcada: '+mk[1]))}b.onclick=()=>pick(o.i);return b}
 /* Entradas por tarefa (3.5): só na abertura (sem busca nem filtro extra). O encaixe tarefa → receita/filtro é proposta. */
+function intro(m){const d=e('details','intro'),done=ls('umi_intro',0);if(!done)d.open=true;
+ d.append(e('summary','','O que é a Bancada Industrial?'));const b=e('div','ib');
+ const p=(t,x)=>{const q=e('p','');q.append(e('b','',t+' '),x);b.append(q)};
+ p('O que é e para que serve.','Um catálogo de ferramentas, bases de dados e normas abertas para engenharia de processos, materiais e dados industriais. Você diz o que precisa fazer e chega a uma lista curta de opções, cada uma com link, resumo, alternativas e a situação da licença.');
+ p('Como usar.','Escolha uma tarefa abaixo ou busque pelo nome, toque num item para ver a ficha e marque ★ Usar, ◔ Ver depois ou ✕ Descartar (fica só neste aparelho).');
+ p('Atenção.','Não é uma plataforma nem ensina a usar as ferramentas. A classificação é automática; confira a licença na fonte antes de usar.');
+ const ok=e('button','','Entendi');ok.type='button';ok.onclick=()=>{try{localStorage.setItem('umi_intro','1')}catch(x){}d.open=false};b.append(ok);d.append(b);m.append(d)}
 function tarefas(m){const w=e('section','tkw'),g=e('div','tkg');w.append(e('h2','','Por onde começar'));
  const rec=id=>{const r=C.recipes.find(x=>x.id===id);return r?'Receita: '+r.t:'Receita de cadeia'};
  [['Analisar um espectro',rec('r1'),()=>goRecipe('r1'),'t1'],['Diagnosticar equipamento',rec('r2'),()=>goRecipe('r2'),'t2'],
-  ['Preciso de uma base de dados','Filtro: bases e datasets',()=>{st.t='base';draw()},'t3'],['Verificar licença','Filtro: estado da licença de cada item',()=>{st.t='all';draw();abrirF('lc:verificada')},'t4']]
+  ['Preciso de uma base de dados','Filtro: bases e datasets',()=>{st.t='base';draw()},'t3'],['Verificar licença','Filtro: estado da licença de cada item',()=>{st.t='all';draw();abrirF('lc:verificada')},'t4'],
+  ['Achar uma norma','Filtro: normas e padrões',()=>{st.t='norma';draw()},'t5'],['Aprender com simuladores','Abre o site Laboratórios Virtuais',()=>window.open('https://projetoindustrial.github.io/laboratorios-virtuais/','_blank','noopener'),'t6']]
  .forEach(([t,s,fn,k])=>{const b=e('button','tk');b.type='button';b.dataset.k=k;b.append(e('b','',t),e('span','',s));b.onclick=fn;g.append(b)});
  w.append(g,e('div','nt','Atalhos por tarefa. Qual receita ou filtro serve para cada tarefa é proposta, não verificada.'));m.append(w)}
 function vazio(m,res){const d=e('div','empty');
  if(res&&!res.r.length)d.append(e('p','','Nada encontrado para “'+st.q+'”. Tente uma palavra mais curta, outra grafia ou o ID (UMI-123).'));
  else{d.append(e('p','','Nada com esses filtros.'+(res?' A busca acha '+res.r.length+(res.r.length===1?' item':' itens')+' fora deles.':'')));const b=e('button','lk','Limpar filtros');b.type='button';b.onclick=limparTudo;d.append(b)}m.append(d)}
-function draw(){if(view==='chain')return chains();if(view==='about')return sobre();const res=st.q?buscar(st.q):null;QS=res?new Set(res.r.map(x=>x[0])):null;const m=$('#mp');m.innerHTML='';
+function draw(){$('#intro').innerHTML='';if(view==='chain')return chains();if(view==='about')return sobre();const res=st.q?buscar(st.q):null;QS=res?new Set(res.r.map(x=>x[0])):null;const m=$('#mp');m.innerHTML='';
  const L=res?res.r.map(x=>B[x[0]]).filter(o=>okf(o)):D.filter(o=>okf(o)),n=L.length;LASTN=n;status(n,res);
- if(!res&&!nExtra()&&st.t==='auto')tarefas(m);
+ if(!res&&!nExtra()&&st.t==='auto'){intro($('#intro'));tarefas(m)}
  vt(m);
  if(!n){vazio(m,res);bar();if(fOpen())fpanel();return}
  if(st.v==='list'){const s=e('section','lay'),h=e('h2','',res?'Resultados por relevância':'Lista por nome');h.append(e('span','',n));s.append(h);const nd=e('div','lst');(res?L:L.slice().sort((a,b)=>a.n.localeCompare(b.n,'pt-BR')||(a.i<b.i?-1:1))).forEach(o=>nd.append(linha(o)));s.append(nd);m.append(s);bar();if(fOpen())fpanel();hl();return}
@@ -264,7 +282,7 @@ function urlBlock(o){const w=e('div');
   if(o.us==='proposta'){const pr=e('div');pr.append(e('span','pill w','URL proposta por busca externa, ainda não aberta'));if(/ATEN[ÇC][ÃA]O/.test(o.un||''))pr.append(e('span','pill b','atenção: conferir antes de usar'));w.append(pr)}}
  else{const t={justificada:'Sem página própria (proposta): ',sem:'Link não localizado: foi buscado e não apareceu. '}[o.us]||'Link ainda não localizado. ';
   const m=e('div','pill '+(o.us==='justificada'?'w':'b'),t.trim().replace(/:$/,''));w.append(m);
-  if(auto(o))w.append(e('div','nt','Esta candidata não tem link: não dá para conferir a fonte nem a licença.'))}
+  if(auto(o))w.append(e('div','nt','Este item parece funcionar sozinho, mas não tem link: não dá para conferir a fonte nem a licença.'))}
  if(o.u2){const a=e('a','',(o.u?'Outro endereço: ':'Endereço de apoio: ')+o.u2.replace(/^https?:\/\//,'').slice(0,40));a.href=o.u2;a.target='_blank';a.rel='noopener';a.className='lk';w.append(a)}
  if(o.un){const at=/ATEN[ÇC][ÃA]O/.test(o.un),d=e('details','dn');if(at)d.open=true;d.append(e('summary','','Nota sobre o endereço'),e('div','nt',o.un));w.append(d)}
  return w}
@@ -278,14 +296,14 @@ const GL={'G-malhas-gimscop':'Mesma página de dados (GIMSCOP/UFRGS)','G-fichas-
 function grupoBlock(o){const w=e('div');w.append(e('div','rl',GL[o.gp]||'Grupo relacionado'));D.filter(x=>x.gp===o.gp&&x.i!==o.i).forEach(x=>{const b=e('button','lk',x.n);b.type='button';b.onclick=()=>pick(x.i);w.append(b)});return w}
 function sheet(o,opt){opt=opt||{};fecharF();const s=$('#sb');s.innerHTML='';const sh=$('#sheet');
  const h=e('h3','',o.n);h.id='sht';
- s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro'}[o.t])+(o.r?' · tipo por URL/grupo (proposta)':'')));
+ s.append(h,e('div','meta',o.i+' · '+o.e+' · '+({ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro',citado:'referência citada',incompleta:'ficha incompleta'}[tp(o)])+(o.r?' · tipo por URL/grupo (proposta)':'')));
  s.append(e('p','',o.d||'Sem descrição.'));if(pf(o.i))s.append(potBlock(o));else if(F[o.i])s.append(fichaBlock(o));
  if(o.g==='f')s.append(e('div','nt','Item da camada de fontes de dados (inspeção de 1.202 fontes). '+({CONHECIDO:'Descrição conhecida pelo modelo que fez a inspeção, sem abrir a página.',INFERIDO_TIPO:'Descrição inferida só pela categoria.',BUSCAR:'Fonte marcada para busca; descrição a confirmar.'}[o.bk]||'')+' Nada aqui foi lido na fonte.'));
  s.append(licBlock(o),urlBlock(o),cobBlock(o));if(o.gp)s.append(grupoBlock(o));
  const r=e('div','row');MK.forEach(([k,t,g])=>{const b=e('button','',g+' '+t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed',marks[o.i]===k);b.onclick=()=>{if(marks[o.i]===k)delete marks[o.i];else marks[o.i]=k;sv();draw();sheet(o,{k})};r.append(b)});s.append(r);
  const ob=C.out[o.i];if(ob){s.append(e('div','rl','Produz (objeto UMI, planilha): '+ob.join(', ')));const at=[...new Set(C.edges.filter(x=>ob.includes(x[0])).map(x=>x[1]))];
   at.forEach(y=>{const ps=(C.prod[y]||[]).filter(i=>i!==o.i&&B[i]).slice(0,4);s.append(e('div','nt','Esse objeto alimenta '+y+' (encaixe por objeto, proposta):'));ps.forEach(i=>{const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})})}
- if(o.g!=='f'){const au=e('button','lk',(auto(o)?'Marcada como candidata (proposta). Corrigir para não':'Não candidata (proposta). Corrigir para candidata'));au.type='button';au.dataset.k='au';au.onclick=()=>{ov[o.i]=!auto(o);sv();draw();sheet(o,{k:'au'})};s.append(au)}
+ if(o.g!=='f'){const au=e('button','lk',(auto(o)?'Marcada como "funciona sozinha" (proposta). Corrigir para não':'Não marcada como "funciona sozinha" (proposta). Corrigir para sim'));au.type='button';au.dataset.k='au';au.onclick=()=>{ov[o.i]=!auto(o);sv();draw();sheet(o,{k:'au'})};s.append(au)}
  [['al','Alternativas (uma no lugar da outra)'],['sc','Parecidas: mesma categoria (critério fraco)'],['cp','Complementam']].forEach(([k,t])=>{if(!o[k].length)return;s.append(e('div','rl',t));o[k].forEach(i=>{if(!B[i])return;const b=e('button','lk',B[i].n);b.type='button';b.onclick=()=>pick(i);s.append(b)})});
  const x=e('button','lk','Exportar marcas e correções (JSON)');x.type='button';x.onclick=()=>{const bl=new Blob([JSON.stringify({exportado:new Date().toISOString(),marcas:marks,autocontida_corrigida:ov},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='umi_triagem.json';a.click()};s.append(x);
  ampla();sh.classList.add('o');
@@ -309,5 +327,5 @@ if('serviceWorker'in navigator){let atu=false,rec=false;
  navigator.serviceWorker.register('sw.js').then(r=>{const w=()=>{if(r.waiting&&navigator.serviceWorker.controller){$('#nv').hidden=false;$('#nvb').onclick=()=>{atu=true;r.waiting.postMessage('SKIP_WAITING')}}};
   w();r.addEventListener('updatefound',()=>{const x=r.installing;if(x)x.addEventListener('statechange',()=>{if(x.state==='installed')w()})})}).catch(()=>{});
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(atu&&!rec){rec=true;location.reload()}})}
-</script><nav aria-label="Veja também" style="max-width:720px;margin:24px auto;padding:0 16px 24px;font-size:.9rem"><strong>Veja também:</strong> <a href="https://projetoindustrial.github.io/manutencao/">Manutenção (fontes de dados)</a> · <a href="https://projetoindustrial.github.io/playbooks-de-ativo/">Playbooks de Ativo</a> · <a href="https://projetoindustrial.github.io/radar-inovacao/">Radar de inovação</a></nav>
+</script><nav aria-label="Veja também" style="max-width:720px;margin:24px auto;padding:0 16px 24px;font-size:.9rem"><strong>Veja também:</strong> <a href="https://projetoindustrial.github.io/manutencao/">Manutenção (fontes de dados)</a> · <a href="https://projetoindustrial.github.io/playbooks-de-ativo/">Playbooks de Ativo</a> · <a href="https://projetoindustrial.github.io/radar-inovacao/">Radar de inovação</a> · <a href="https://projetoindustrial.github.io/laboratorios-virtuais/">Laboratórios Virtuais</a></nav>
 </body></html>
