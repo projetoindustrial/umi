@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 569 itens em 20 eixos; licença verificada na fonte em 117. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 557 itens em 20 eixos; licença verificada na fonte em 124. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,14 +14,10 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (117 itens). Dados de 05/12/2026.
+A licença só é firme se estiver "verificada na fonte" (124 itens). Dados de 05/12/2026.
 
 
 # Todos os itens
-
-## UMI-001 · SEARS
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Multi-técnica | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/SEARS-Project/SEARS (link conferido)
-Plataforma cloud-native FAIR para experimentos multi-laboratório com trilhas de auditoria.
 
 ## UMI-002 · datalab
 Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Materiais | Licença: MIT (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/datalab-org/datalab (link conferido)
@@ -40,23 +36,19 @@ Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Raman | Licença: MIT 
 Converte Raman em HDF5/NeXus com hierarquia PROJECT/SAMPLE/ENTRY.
 
 ## UMI-006 · Specatalog
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Espectroscopia | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/Specatalog/Specatalog (link conferido)
+Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Espectroscopia | Licença: GPL-3.0 (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/TheresiaQuintes/specatalog (link conferido)
 Gestão e arquivamento de dados espectroscópicos com PostgreSQL e HDF5.
 
-## UMI-007 · RECAP
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Alto throughput | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/IllDepence/recap (link conferido)
-Proveniência reprodutível para experimentos de alto throughput.
-
 ## UMI-008 · Consist
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Simulação | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/consist-org/consist (link conferido)
+Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Simulação | Licença: A confirmar (arquivo de licença não reconhecido automaticamente; verificado 05/12/2026) [a confirmar] | Link: https://github.com/LBNL-UCB-STI/consist (link conferido)
 Rastreamento de proveniência e cache para workflows de simulação.
 
 ## UMI-009 · openBIS
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: ELN-LIMS | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/openbis/openbis (link conferido)
+Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: ELN-LIMS | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: — (link não localizado)
 ELN-LIMS open-source com vínculo entre espectros e metadados.
 
 ## UMI-010 · NMRspec
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: NMR | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/NFDI4Chem/nmrspec (link conferido)
+Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: NMR | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/StroemPhi/NMRspec (link conferido)
 Geração de schema (JSON-LD, JSON Schema, Python) via LinkML.
 
 ## UMI-011 · NXraman
@@ -68,12 +60,8 @@ Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: NMR | Licença: MIT (v
 Repositório e plataforma de análise de NMR FAIR.
 
 ## UMI-013 · Elemental Feature Bank
-Eixo: FAIR & Proveniência | Tipo: base | Técnica: Materiais | Licença: A confirmar (LICENSE do repo) [a confirmar] | Link: https://github.com/Elemental-Feature-Bank (link conferido)
+Eixo: FAIR & Proveniência | Tipo: base | Técnica: Materiais | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/hkaneko1985/elemental-feature-bank (link conferido)
 Dataset de features elementares provenance-aware (118 elementos).
-
-## UMI-014 · Mat3ra-2D
-Eixo: FAIR & Proveniência | Tipo: ferramenta | Técnica: Materiais 2D | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/mat3ra/mat3ra-2d (link conferido)
-Framework para materiais 2D com esquemas de dados abertos.
 
 ## UMI-015 · MRDFuse
 Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Multimodal | Licença: BSD-3-Clause (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/ljy110346/MRDFuse (link conferido)
@@ -88,11 +76,11 @@ Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Raman | Licença: Se
 Conformal prediction e rejeição open-set para Raman.
 
 ## UMI-018 · Neutrosophic PLS
-Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Quimiometria | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/neurosophic/neutrosophic-pls (link conferido)
+Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Quimiometria | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/dabdul-wahab1988/neutrosophic_pls (link conferido)
 PLS com canais Truth/Indeterminacy/Falsity.
 
 ## UMI-019 · Uncertainty_noise_structure
-Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Incerteza | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/Uncertainty-Labs/uncertainty-noise-structure (link conferido)
+Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Incerteza | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 05/12/2026) [não localizada] | Link: https://github.com/carneirohelder/Uncertainty_noise_structure (link conferido)
 Propagação de erro Monte Carlo com covariância.
 
 ## UMI-020 · Uncertainty-Laplace-NMR
@@ -107,28 +95,16 @@ Codebase PyTorch para treinar modelos em IR e NMR.
 Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Multimodal | Licença: Apache-2.0 (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/OpenDFM/ChemDFM-X (link conferido)
 Modelo multimodal para química (grafo, 3D, imagem, MS, IR).
 
-## UMI-023 · SAFDN
-Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Vibracional | Licença: A confirmar (LICENSE do repo) [a confirmar] | Link: https://github.com/SAFDN (link conferido)
-Diagnóstico multimodal baseado em espectroscopia vibracional.
-
 ## UMI-024 · Multi-Modal-2D-Data-Fusion
 Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: EDS / EELS | Licença: MIT (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/jtschwar/Multi-Modal-2D-Data-Fusion (link conferido)
 Fusão de dados para microscopia eletrônica (EDS/EELS).
-
-## UMI-025 · ReactorTwin
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Reatores | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/ktubhyam/reactor-twin (link conferido)
-Digital twin de reatores com Neural ODEs e restrições físicas.
 
 ## UMI-026 · KG4DT
 Eixo: Digital Twin & Processo | Tipo: norma | Técnica: Digital twin | Licença: Creative Commons (conferir variante) (LICENSE lido 02/11/2026; versão/variante a conferir) [verificada na fonte] | Link: https://github.com/sustainable-processes/KG4DT (link conferido)
 Knowledge Graph para Digital Twins com ontologias.
 
-## UMI-027 · SpecTwin
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Espectral | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/SpecTwin/SpecTwin (link conferido)
-Digital twin espectral baseado em xrt e AutoFDMNES.
-
 ## UMI-028 · NOMAD
-Eixo: Digital Twin & Processo | Tipo: base | Técnica: Materiais | Licença: Apache-2.0 (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/nomad-coe/nomad (link conferido)
+Eixo: Digital Twin & Processo | Tipo: base | Técnica: Materiais | Licença: Apache-2.0 (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/FAIRmat-NFDI/nomad (link conferido)
 Plataforma open-access para dados de materiais de alto throughput.
 
 ## UMI-029 · Bluesky
@@ -144,8 +120,8 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Robótica de lab | 
 Simulação robótica acelerada por GPU para laboratórios.
 
 ## UMI-032 · Recycle Reactor Digital Twin
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: A confirmar (LICENSE do repo) [a confirmar] | Link: https://github.com/Egameh/Recycle-Reactor-Digital-Twin (link conferido)
-Digital twin do processo Tennessee Eastman.
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 05/12/2026) [não localizada] | Link: https://github.com/Egameh/Recycle-Reactor-Digital-Twin (link conferido)
+Demonstração de gêmeo digital do processo Tennessee Eastman, com regressão (XGBoost), diagnóstico de causa raiz por SHAP e um agente de linguagem; projeto individual, não é um reator de reciclagem.
 
 ## UMI-033 · PIXLISE
 Eixo: Visualização & UI | Tipo: ferramenta | Técnica: XRF | Licença: Apache-2.0 (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/pixlise/pixlise-ui (link conferido)
@@ -159,20 +135,16 @@ Desktop app para fitting e visualização espectral com VBF.
 Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Vibracional | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://www.npmjs.com/package/spectraview (link conferido)
 Componente React para espectroscopia vibracional com resíduo.
 
-## UMI-036 · SpectraCloud
-Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Multimodal | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/SpectraCloud/SpectraCloud (link conferido)
-Pipeline multimodal com barra de confiança e ranked similarity.
-
 ## UMI-037 · RamanLab
-Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Raman | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/RamanLab/RamanLab (link conferido)
+Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Raman | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/aaroncelestian/RamanLab (link conferido)
 Análise Raman com destaque de resíduo positivo para fases menores.
 
 ## UMI-038 · PySpecTrace
-Eixo: Visualização & UI | Tipo: ferramenta | Técnica: UV-Vis-NIR | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/PySpecTrace/PySpecTrace (link conferido)
+Eixo: Visualização & UI | Tipo: ferramenta | Técnica: UV-Vis-NIR | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/anamsigit/pyspectrace (link conferido)
 GUI Python para análise em tempo real de UV-Vis-NIR.
 
 ## UMI-039 · Spectral Nexus
-Eixo: Visualização & UI | Tipo: ferramenta | Técnica: FTIR | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/Spectral-Nexus (link conferido)
+Eixo: Visualização & UI | Tipo: ferramenta | Técnica: FTIR | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/jgmotta98/spectral-nexus (link conferido)
 Aplicação web para análise de dados FT-IR.
 
 ## UMI-040 · SpectraGuru
@@ -182,10 +154,6 @@ Plataforma web para Raman e SERS com análise estatística.
 ## UMI-041 · Smart Spectral Matching (SSM)
 Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Raman / IR | Licença: BSD-3-Clause (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/smart-spectral-matching (link conferido)
 Plataforma ORNL para Raman e infravermelho.
-
-## UMI-042 · CRAMM
-Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Hiperespectral | Licença: A confirmar (LICENSE do repo) [sem fonte] | Link: https://github.com/USGS-MICA/CRAMM (link conferido)
-Identificação mineral hiperespectral com regras JSON.
 
 ## UMI-043 · Open Specy
 Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Microplásticos (IR/Raman) | Licença: CC-BY-4.0 (LICENSE.md lido via raw.githubusercontent.com em 03/11/2026) [verificada na fonte] | Link: https://github.com/wincowgerDEV/OpenSpecy-package (link conferido)
@@ -256,7 +224,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: XRD | Li
 Refinamento Rietveld (kernel BGMN) para identificação e quantificação de fases.
 
 ## UMI-060 · DARA
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: XRD | Licença: MIT (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/idocx/dara (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: XRD | Licença: MIT (verificado: LICENSE lido 02/11/2026) [verificada na fonte] | Link: https://github.com/CederGroupHub/dara (link conferido)
 Automatiza busca de fases e refinamento Rietveld.
 
 ## UMI-061 · XRD-AutoAnalyzer
@@ -323,12 +291,8 @@ Plataforma para crescimento de cristais (Czochralski), acoplando Elmer e OpenFOA
 Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo (clássico) | Licença: Comercial [restrita] | Link: https://www.aspentech.com/en/products/engineering/aspen-plus (link conferido)
 Simulação comercial de processos contínuos, balanços de massa/energia e termodinâmica.
 
-## UMI-077 · Basalt Provenance Triage Toolkit
-Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Multi-domínio | Licença: CC-BY-NC-SA-4.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/Basalt-Provenance-Triage-Toolkit (link conferido)
-Plataforma multi-domínio com 70+ motores de classificação.
-
 ## UMI-078 · PeakForest
-Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Metabolômica | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/PeakForest/PeakForest (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Metabolômica | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem por outra IA] | Link: — (link não localizado)
 Ferramenta Java para anotação de metaboloma.
 
 ## UMI-079 · DWSIM
@@ -776,12 +740,8 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Otimização | Lice
 Linguagem de modelagem de otimização em Python; solver por trás do IDAES
 
 ## UMI-190 · ProcessSimulator.jl
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação acausal | Licença: MIT (verificado) [verificada na fonte] | Link: https://github.com/ProcessSimulator/ProcessSimulator.jl (link conferido)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação acausal | Licença: MIT (verificado: LICENSE lido via API do GitHub em 05/12/2026) [verificada na fonte] | Link: https://github.com/SciML/ProcessSimulator.jl (link conferido)
 Framework de simulação de processos com EoS e cinética; comparado ao Aspen em CSTR
-
-## UMI-191 · UnitOperations (Modelica)
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação dinâmica | Licença: A confirmar (LICENSE) [sem fonte] | Link: https://github.com/modelica-3rdparty/UnitOperations (link conferido)
-Biblioteca orientada a objetos com termo-hidráulica e reações para sistemas industriais
 
 ## UMI-192 · gPROMS
 Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Modelagem acausal | Licença: Comercial (PSE) [restrita] | Link: https://www.psenterprise.com/products/gproms (link conferido)
@@ -860,7 +820,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Controle preditivo 
 MPC não linear e MHE em Julia
 
 ## UMI-211 · OntoCAPE
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de processo | Licença: Acadêmico (a confirmar) [sem fonte] | Link: https://github.com/ontocape/ontocape (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de processo | Licença: Acadêmico (a confirmar) [sem fonte] | Link: — (link não localizado)
 Ontologia de engenharia de processos (CAPE): flowsheet, operações, materiais, matemática
 
 ## UMI-212 · QUDT
@@ -876,7 +836,7 @@ Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licen
 Ontologia de entidades químicas de interesse biológico
 
 ## UMI-215 · CHEMINF
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://github.com/cheminf/cheminf (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: — (link não localizado)
 Ontologia de informação química (estruturas, descritores)
 
 ## UMI-216 · ISO 15926
@@ -1287,10 +1247,6 @@ Análise de espectros ópticos, com fitting de picos (Gaussian, Fano) e correç�
 Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: Espectroscopia de caroço | Licença: A confirmar (só relatório) [a confirmar] | Link: https://docs.juliahub.com/General/MOADyna/stable/ (endereço proposto por busca externa, ainda não aberto)
 Diagonalização exata e espectroscopia de níveis de caroço para sistemas quânticos pequenos.
 
-## UMI-318 · Lcpv
-Eixo: Economia | Tipo: ferramenta | Técnica: LCA/LCC dinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/spirdgk/lcpv (endereço proposto por busca externa, ainda não aberto)
-LCA paramétrica e dinâmica e LCC.
-
 ## UMI-319 · Brightway2 + lca-algebraic
 Eixo: Economia | Tipo: ferramenta | Técnica: LCA | Licença: Sem licença declarada (sem LICENSE na raiz; verificado 01/12/2026) [não localizada] | Link: https://github.com/A-JMinor/Automated-Life-Cycle-Assessment-of-Aspen-Plus-Simulations-using-Python (endereço proposto por busca externa, ainda não aberto)
 Framework de LCA com automação de Aspen Plus.
@@ -1468,7 +1424,7 @@ Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máqu
 Citado na matriz de linguagens como Julia, cat. 7 (principal): Redes de reação automatizadas com ML.
 
 ## UMI-363 · Temporal.jl
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/dysonance/Temporal.jl (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: MIT (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/JTAmos/Temporal.jl (link conferido)
 Citado na matriz de linguagens como Julia, cat. 8 (principal): Séries temporais e grafos computacionais.
 
 ## UMI-364 · TimeDag.jl
@@ -1679,10 +1635,6 @@ Citado na matriz de linguagens como Modelica, cat. 6 (secundário): Termo-hidrá
 Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: A confirmar (só relatório) [a confirmar] | Link: https://forum.ngics-ngm.com/ (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Modelica, cat. 12 (principal): Uma das aplicações mais fortes.
 
-## UMI-416 · aspenToModelica
-Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interoperabilidade e Integração | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/modelscript/aspen (endereço proposto por busca externa, ainda não aberto)
-Citado na matriz de linguagens como Modelica, cat. 14 (secundário): Integração com Aspen e propriedades.
-
 ## UMI-417 · ThermoFluid
 Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/modelica-3rdparty/ThermofluidStream (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Modelica, cat. 1 (secundário): Simulação dinâmica rigorosa; Modelica, cat. 6 (principal): Termo-hidráulica de processos.
@@ -1712,7 +1664,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 2 (secundário): Blocos e funções termodinâmicas.
 
 ## UMI-424 · neqsim-matlab
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/equinor/neqsimmatlab (endereço proposto por busca externa, ainda não aberto)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmica e Propriedades de Fluidos | Licença: Apache-2.0 (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/equinor/neqsim-matlab (link conferido)
 Citado na matriz de linguagens como MATLAB/Simulink, cat. 2 (secundário): Blocos e funções termodinâmicas.
 
 ## UMI-425 · FlowMat
@@ -1736,7 +1688,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como C++/Fortran, cat. 1 (principal): Extensão de simuladores e flowsheets; C++/Fortran, cat. 9 (principal): Acoplamento com simuladores.
 
 ## UMI-430 · Dyssol-open
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://github.com/DyssolTEC/Dyssol-open (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: — (link não localizado)
 Citado na matriz de linguagens como C++/Fortran, cat. 1 (secundário): Extensão de simuladores e flowsheets.
 
 ## UMI-431 · LIBPF
