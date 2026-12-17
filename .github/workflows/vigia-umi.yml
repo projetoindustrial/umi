@@ -1,0 +1,58 @@
+# Vigia semanal do UMI: confere links e licenças do data.json e abre (ou atualiza) uma issue
+# quando acha problemas. Não altera o catálogo; quem decide e edita é uma pessoa.
+#
+# Este arquivo está em tools/vigia/ e NÃO roda sozinho. Para ligar o vigia, copie-o para
+# .github/workflows/vigia-umi.yml (pela web do GitHub ou com uma chave que tenha o escopo
+# "workflow"). Sem essa cópia nada é agendado.
+#
+# Observações:
+# - O GitHub desliga workflows agendados em repositórios sem atividade por 60 dias; se isso
+#   acontecer, basta reativar na aba Actions.
+# - O relatório completo fica como artefato do job (vigia-relatorio) e no resumo do job.
+# - Achados que já foram vistos e aceitos ficam em tools/vigia/conhecidos.json.
+name: Vigia semanal do UMI
+
+on:
+  schedule:
+    - cron: '17 7 * * 1'   # segundas, 07:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rodar o vigia
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/vigiar.py
+      - name: Resumo no job
+        if: always()
+        run: cat vigia_saida/relatorio.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Guardar o relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vigia-relatorio
+          path: vigia_saida/
+          if-no-files-found: ignore
+      - name: Abrir ou atualizar a issue
+        if: ${{ hashFiles('vigia_saida/ha_problemas') != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create vigia --color 5319e7 --description "Achados do vigia semanal" 2>/dev/null || true
+          n=$(gh issue list --label vigia --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file vigia_saida/relatorio.md
+          else
+            gh issue create --title "Vigia semanal: achados em $(date +%Y-%m-%d)" --label vigia --body-file vigia_saida/relatorio.md
+          fi
