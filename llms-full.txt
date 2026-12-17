@@ -876,11 +876,11 @@ Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança cibernética 
 Norma de cibersegurança para sistemas de automação industrial
 
 ## UMI-225 · ISA-18.2
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Gestão de alarmes | Licença: Comercial (ISA) [restrita] | Link: https://www.isa.org/products/ansi-isa-18-2-2016-management-of-alarm-systems-fo (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Gestão de alarmes | Licença: Comercial (ISA) [restrita] | Link: https://www.isa.org/products/ansi-isa-18-2-2016-management-of-alarm-systems-for (link conferido)
 Norma para projeto, operação e manutenção de sistemas de alarme
 
 ## UMI-226 · ISA-88
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Controle em batelada | Licença: Comercial (ISA) [restrita] | Link: https://www.isa.org/products/ansi-isa-88-01-2010-batch-control-part-1-models (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Controle em batelada | Licença: Comercial (ISA) [restrita] | Link: https://www.isa.org/standard/isa-88-00-01 (link conferido)
 Norma para controle de processos em batelada
 
 ## UMI-227 · ISA-95
@@ -1808,7 +1808,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Falha/degradação de equipamento (dados)
 
 ## UMI-460 · NREL Wind Turbine Gearbox Vibration
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto no catálogo v11; CC BY 4.0 segundo verificação web (data.gov, 02/11/2026) [triagem por outra IA] | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibra (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto no catálogo v11; CC BY 4.0 segundo verificação web (data.gov, 02/11/2026) [triagem por outra IA] | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets (link conferido)
 Turbina
 
 ## UMI-461 · MCC5-THU Motor Benchmark
@@ -2004,7 +2004,7 @@ Eixo: Simulação de Processo | Tipo: outro | Técnica: Compressor (curva head-v
 Data sheets comerciais
 
 ## UMI-509 · Atlas Copco - Air Compressor Specification Sheets / Engineering Data
-Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-vazão) | Licença: RESTRITO [restrita] | Link: https://www.atlascopco.com/en-us/compressors/general/engineering-compressor-specification- (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-vazão) | Licença: RESTRITO [restrita] | Link: https://www.atlascopco.com/en-us/compressors/everything-air/resources (link conferido)
 Specification sheets comerciais
 
 ## UMI-510 · NASA Prognostics Data Repository - IMS Bearing Dataset
@@ -2032,7 +2032,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-516 · Paderborn University Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter (link conferido)
 Corrente+vibração; danos artificiais e reais; CC BY-NC
 
 ## UMI-517 · KAIST Bearing Datasets
@@ -2148,7 +2148,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degrada
 Monitoramento ambiental por sensores; fraco para falha de equipamento
 
 ## UMI-545 · Edge-AI Sensor Dataset for Smart Manufacturing
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: não verificado (regra 9: IEEE DataPort força CC BY em bloco — confirmar quando verificar) [a confirmar] | Link: https://ieee-dataport.org/documents/edge-ai-sensor-dataset-real-time-fault-prediction (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: não verificado (regra 9: IEEE DataPort força CC BY em bloco — confirmar quando verificar) [a confirmar] | Link: https://ieee-dataport.org/documents/edge-ai-sensor-dataset-real-time-fault-prediction-smart-manufacturing (link conferido)
 Sensores Edge-AI para predição de falha em manufatura
 
 ## UMI-546 · Industrial Sensor Time-Series with Operational Event Labels
