@@ -452,7 +452,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Hub de datasets de RUL/falha/diagnóstico e desafios anuais (agrega PHM 2009, 2022, 2023, 2026).
 
 ## UMI-118 · NASA PCoE Prognostics Data Repository
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: US Government Work (citação por dataset) [triagem por outra IA] | Link: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: US Government Work (citação por dataset) [triagem por outra IA] | Link: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe (link conferido)
 C-MAPSS, IMS Bearings e outros benchmarks de RUL (baseline de degradação).
 
 ## UMI-119 · CWRU Bearing Data Center
@@ -1820,7 +1820,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Falha/degradação de equipamento (dados)
 
 ## UMI-463 · NIST Robot Arm Position Accuracy Degradation
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Domínio Público (US Gov, NIST) — data.gov declara 'Public: This dataset is intended for pu [triagem por outra IA] | Link: https://www.nist.gov/el/intelligent-systems-division-73500/degradation-meas (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Domínio Público (US Gov, NIST) — data.gov declara 'Public: This dataset is intended for pu [triagem por outra IA] | Link: https://www.nist.gov/el/intelligent-systems-division-73500/degradation-measurement-robot-arm-position-accuracy (link conferido)
 Robô industrial (degradação/precisão)
 
 ## UMI-464 · RCSD-1YD Refinery Compressor
@@ -2152,7 +2152,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degrada
 Sensores Edge-AI para predição de falha em manufatura
 
 ## UMI-546 · Industrial Sensor Time-Series with Operational Event Labels
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Verificar [a confirmar] | Link: https://ieee-dataport.org/documents/industrial-sensor-time-series-operational-event-l (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Verificar [a confirmar] | Link: https://ieee-dataport.org/documents/industrial-sensor-time-series-operational-event-labels-digital-twin-research (link conferido)
 Séries de sensores industriais com labels de eventos operacionais
 
 ## UMI-547 · Rotating Electromechanical System Dataset (Nature Sci Data)
@@ -2172,15 +2172,15 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degrada
 Menção PHM Society; confirmar dataset específico de 70 sites
 
 ## UMI-551 · One Year Industrial Component Degradation (Cutting Blade / Vega Shrink-wrapper)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY-SA 3.0 — declarado na página Kaggle [triagem por outra IA] | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degr (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY-SA 3.0 — declarado na página Kaggle [triagem por outra IA] | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation (link conferido)
 1 ano degradação componente industrial (lâmina de corte) – inIT-OWL
 
 ## UMI-552 · Industrial Equipment Maintenance Data
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: "Unknown" (campo License literal do Kaggle) — NÃO equivale a licença aberta [não localizada] | Link: https://kaggle.com/datasets/mayurgadekar5555/industrial-equipment-maintenan (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: "Unknown" (campo License literal do Kaggle) — NÃO equivale a licença aberta [não localizada] | Link: https://www.kaggle.com/datasets/mayurgadekar5555/industrial-equipment-maintenance-data (link conferido)
 Dados de manutenção de equipamento industrial (Kaggle); qualidade a confirmar
 
 ## UMI-553 · RUL Dataset from Continuous Casting Machine
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: não lida literalmente ainda [a confirmar] | Link: https://www.kaggle.com/datasets/yuriykatser/rul-dataset-from-continuous-cas (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: não lida literalmente ainda [a confirmar] | Link: https://www.kaggle.com/datasets/yuriykatser/rul-dataset-from-continuous-casting-machine (link conferido)
 RUL de máquina de lingotamento contínuo
 
 ## UMI-554 · Control Loop Datasets (óleo e gás)
@@ -2216,7 +2216,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) |
 Incrustação de trocador via EIS (espectroscopia de impedância)
 
 ## UMI-562 · Valve Plate Fault Prediction Dataset (Piston Pump)
-Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: não verificado [a confirmar] | Link: https://www.kaggle.com/datasets/mbjunior/valve-plate-failure-prediction-in-hydra (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: não verificado [a confirmar] | Link: https://www.kaggle.com/datasets/mbjunior/valve-plate-failure-prediction-in-hydraulic-pumps (link conferido)
 Falha de placa de válvula em bomba de pistão; adjacente a trocador
 
 ## UMI-563 · Heat Exchanger Fouling RUL Dataset (Ardsomang et al.)
