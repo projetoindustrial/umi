@@ -572,7 +572,7 @@ Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: D
 Q1/Q2/Q3/Q8: vocabulário regulatório para ComplianceRequirement (Pharma).
 
 ## UMI-148 · FDA Process Analytical Technology (PAT)
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Domínio público [triagem por outra IA] | Link: https://www.fda.gov/science-research/process-analytical-technology-pat (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Domínio público [triagem por outra IA] | Link: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pat-framework-innovative-pharmaceutical-development-manufacturing-and-quality-assurance (link conferido)
 Framework PAT/QbD; o expected_spectrum da UMI é na prática um método PAT.
 
 ## UMI-149 · ARIA / BARPI
