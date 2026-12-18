@@ -2232,7 +2232,7 @@ Eixo: Simulação de Processo | Tipo: norma | Técnica: Válvula de controle (Cv
 Troca de dados VDI 3805 (Samson); formato de produto, não séries de operação
 
 ## UMI-566 · KSB Digital Product Data (BIM/VDI)
-Eixo: Simulação de Processo | Tipo: outro | Técnica: Válvula de controle (Cv/curva) | Licença: RESTRITO [restrita] | Link: https://www.ksb.com/en-tw/tools/digital-product-data (link conferido)
+Eixo: Simulação de Processo | Tipo: outro | Técnica: Válvula de controle (Cv/curva) | Licença: RESTRITO [restrita] | Link: https://www.ksb.com/en-gb/tools/digital-product-data (link conferido)
 Dados digitais de produto KSB (BIM/VDI)
 
 ## UMI-567 · Emerson - Valve Technical Data Sheets
