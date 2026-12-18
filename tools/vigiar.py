@@ -141,6 +141,10 @@ def checar_github(x, dono, repo):
     return ach
 
 
+# sites que devolvem 404 a robôs, confirmado abrindo a página no navegador (FDA, 18/12/2026)
+BLOQUEIA_ROBO_COM_404 = {'www.fda.gov'}
+
+
 def checar_item(x):
     if repo_do_item(x):
         try:
@@ -150,6 +154,8 @@ def checar_item(x):
     if SO_GITHUB:
         return []
     r = status_http(x['u'])
+    if r == 'quebrado' and urllib.parse.urlparse(x['u']).hostname in BLOQUEIA_ROBO_COM_404:
+        r = 'inconclusivo'  # esses sites respondem 404 a robôs mesmo com a página no ar
     if r == 'quebrado':
         return [('link_quebrado', 'a página respondeu 404/410')]
     if r == 'inconclusivo':
