@@ -792,7 +792,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Equilíbrio de fase
 Séries clássicas de dados de equilíbrio de fases
 
 ## UMI-204 · NIST ThermoML / WebBook
-Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Propriedades termofísicas | Licença: NIST SRD (a confirmar termos) [a confirmar] | Link: https://www.nist.gov/mml/thermodynamics-research-center/thermoml (link conferido)
+Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Propriedades termofísicas | Licença: NIST SRD (a confirmar termos) [a confirmar] | Link: https://www.nist.gov/mml/acmd/trc/thermoml (link conferido)
 ThermoML (dados termodinâmicos em XML) e WebBook (propriedades)
 
 ## UMI-205 · ReactionMechanismSimulator.jl
@@ -868,7 +868,7 @@ Eixo: Padrões, Formatos e Validação | Tipo: artigo | Técnica: Documentação
 Documenta desempenho, limitações e uso pretendido de modelos de ML
 
 ## UMI-223 · IEC 61511
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança funcional | Licença: Comercial (IEC) [restrita] | Link: https://webstore.iec.ch/publication/24259 (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança funcional | Licença: Comercial (IEC) [restrita] | Link: https://webstore.iec.ch/en/publication/24241 (link conferido)
 Norma de SIS para indústria de processo; base do SafetyCase
 
 ## UMI-224 · IEC 62443
@@ -1052,7 +1052,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: UV-Vis (calculado) 
 ORNL_AISD-Ex: dataset de predição química-quântica de espectros de absorção UV/Vis para 10.502.904 moléculas orgânicas (5 a 71 átomos pesados: C,N,O,F,S), calculado por TD-DFTB (50 estados excitados singleto por…
 
 ## UMI-269 · AdaptFerm - FTIR Bioprocess Monitoring
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR | Licença: Acesso aberto via Zenodo [triagem por outra IA] | Link: https://zenodo.org/records/14171427 (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR | Licença: Acesso aberto via Zenodo [triagem por outra IA] | Link: https://zenodo.org/records/14171429 (link conferido)
 Dados de espectroscopia FTIR para monitoramento de fermentação de ácido lático || Enriquecimento PP-19 Industrias_Verticais_Processo (2026-09-15/17): Espectroscopia FTIR para monitoramento com adaptação de domínio.…
 
 ## UMI-270 · Li-ion Battery Aging Datasets
@@ -1240,7 +1240,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Espectro
 Processamento de dados espectroscópicos (Raman, IR, XAS, NMR); versão 2.0.1 segundo o relatório.
 
 ## UMI-316 · OpticalSpectroscopy.jl
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Espectroscopia óptica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://docs.juliahub.com/OpticalSpectroscopy (endereço proposto por busca externa, ainda não aberto)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Espectroscopia óptica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://garrekstemo.github.io/OpticalSpectroscopy.jl/dev/ (endereço proposto por busca externa, ainda não aberto)
 Análise de espectros ópticos, com fitting de picos (Gaussian, Fano) e correção de baseline.
 
 ## UMI-317 · MOADyna.jl
@@ -1312,7 +1312,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Equilíbrio d
 Biblioteca Fortran para termodinâmica computacional e equilíbrio de fases.
 
 ## UMI-335 · Cminor
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética multifásica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://zenodo.org/records/14713289 (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética multifásica | Licença: A confirmar (só relatório) [a confirmar] | Link: https://zenodo.org/records/17186119 (endereço proposto por busca externa, ainda não aberto)
 Ambiente Fortran para simulação de mecanismos químicos multifásicos (atmosférico e combustão).
 
 ## UMI-336 · tpt-thermodynamics
@@ -1540,7 +1540,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como Python, cat. 1 (secundário): Bibliotecas diversificadas e emergentes.
 
 ## UMI-392 · difflow
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://kitchingroup.cheme.cmu.edu/difflow/ (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://kitchingroup.cheme.cmu.edu/differentiable-flowsheets/README.html (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 1 (secundário): Bibliotecas diversificadas e emergentes.
 
 ## UMI-393 · ThermoProp
@@ -1580,7 +1580,7 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Proce
 Citado na matriz de linguagens como Python, cat. 10 (secundário): Dispersão, fogo, explosão e QRA.
 
 ## UMI-402 · PHAST
-Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Processos e Análise de Consequências | Licença: A confirmar (só relatório) [a confirmar] | Link: https://www.dnv.com/software/phast/ (endereço proposto por busca externa, ainda não aberto)
+Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Segurança de Processos e Análise de Consequências | Licença: A confirmar (só relatório) [a confirmar] | Link: https://www.dnv.com/services/phast/ (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Python, cat. 10 (secundário): Dispersão, fogo, explosão e QRA.
 
 ## UMI-403 · H2Integrate
@@ -1652,7 +1652,7 @@ Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Interopera
 Citado na matriz de linguagens como Java, cat. 13 (secundário): Orquestração FMI.
 
 ## UMI-421 · NeqSimLive
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: A confirmar (só relatório) [a confirmar] | Link: https://equinor.github.io/neqsimlive/ (endereço proposto por busca externa, ainda não aberto)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Gêmeos Digitais (Digital Twins) | Licença: A confirmar (só relatório) [a confirmar] | Link: https://equinor.github.io/neqsimhome/ (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Java, cat. 12 (secundário): Ciclo de vida e versionamento.
 
 ## UMI-422 · Thermolib
@@ -1732,7 +1732,7 @@ Eixo: Fusão, Incerteza & ML | Tipo: ferramenta | Técnica: Aprendizado de Máqu
 Citado na matriz de linguagens como C++/Fortran, cat. 7 (secundário): Surrogates e inferência embutida em HPC.
 
 ## UMI-441 · G13
-Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: A confirmar (só relatório) [a confirmar] | Link: https://support.nag.com/nagware/np/r82_desc.html#G13 (endereço proposto por busca externa, ainda não aberto)
+Eixo: Economia | Tipo: ferramenta | Técnica: Análise de Dados e Séries Temporais | Licença: A confirmar (só relatório) [a confirmar] | Link: https://www.afs.enea.it/software/libnag/nagdoc_fl24/html/G13/g13intro.html (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como C++/Fortran, cat. 8 (secundário): Previsão de commodities e séries clássicas.
 
 ## UMI-442 · CPR 2.0
@@ -1780,7 +1780,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Proc
 Citado na matriz de linguagens como ACSL, cat. 1 (principal): Simulação contínua de processos; ACSL, cat. 3 (principal): Reatores e cinética; ACSL, cat. 5 (principal): Controle de processos; +1 ocorrências.
 
 ## UMI-453 · NAPCon ProsDS
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://www.lispworks.com/success-stories/neste-engineering.html (endereço proposto por busca externa, ainda não aberto)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de Processos e Operações Unitárias | Licença: A confirmar (só relatório) [a confirmar] | Link: https://www.lispworks.com/success-stories/napcon-prosds.html (endereço proposto por busca externa, ainda não aberto)
 Citado na matriz de linguagens como Common Lisp, cat. 1 (principal): Simulador dinâmico de fluxogramas; Common Lisp, cat. 2 (principal): Termodinâmica; Common Lisp, cat. 3 (principal): Reatores; +6 ocorrências.
 
 ## UMI-454 · Maple
@@ -1860,7 +1860,7 @@ Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 
 Trocador de calor (NTU)
 
 ## UMI-473 · SCANIA Component X Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: aberta — CC BY 4.0 [triagem por outra IA] | Link: https://www.nature.com/articles/s41597-024-03548-5 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: aberta — CC BY 4.0 [triagem por outra IA] | Link: https://www.nature.com/articles/s41597-025-04802-6 (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-474 · COSTEP — Complete Open Simulink TEP
