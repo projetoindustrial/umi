@@ -132,7 +132,7 @@ Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Espectral | Licença: G
 Desktop app para fitting e visualização espectral com VBF.
 
 ## UMI-035 · spectraview
-Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Vibracional | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://www.npmjs.com/package/spectraview (link conferido)
+Eixo: Visualização & UI | Tipo: ferramenta | Técnica: Vibracional | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://www.npmjs.com/package/spectraview (link conferido)
 Componente React para espectroscopia vibracional com resíduo.
 
 ## UMI-037 · RamanLab
@@ -152,7 +152,7 @@ Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Raman / SERS 
 Plataforma web para Raman e SERS com análise estatística.
 
 ## UMI-041 · Smart Spectral Matching (SSM)
-Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Raman / IR | Licença: BSD-3-Clause (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/smart-spectral-matching (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Raman / IR | Licença: BSD-3-Clause (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/smart-spectral-matching (link conferido)
 Plataforma ORNL para Raman e infravermelho.
 
 ## UMI-043 · Open Specy
@@ -172,11 +172,11 @@ Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: LIBS | L
 Modelagem de plasma e análise quantitativa sem calibração.
 
 ## UMI-047 · libssa
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: LIBS | Licença: AGPL-3.0 (verificado em 01/11/2026) [triagem por outra IA] | Link: https://github.com/kstenio/libssa (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: LIBS | Licença: AGPL-3.0 (verificado em 01/11/2026) [triagem automática, não conferida] | Link: https://github.com/kstenio/libssa (link conferido)
 Identificação de picos, PCA, PLSR, quantificação e mapeamento LIBS.
 
 ## UMI-048 · pyLIBS
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: LIBS | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/Vince1960/pyLIBS (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: LIBS | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/Vince1960/pyLIBS (link conferido)
 Estatística, mapeamento e workbenches integrados para LIBS.
 
 ## UMI-049 · Rampy
@@ -204,7 +204,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: NIR | Li
 Biblioteca Python e app desktop com pipelines de processamento e ML/DL para NIR.
 
 ## UMI-055 · MATS (NIST)
-Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: Multiespectral | Licença: NIST Software Licensing Statement (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE [triagem por outra IA] | Link: https://pages.nist.gov/MATS/ (link conferido)
+Eixo: Simulação espectral/instrumental | Tipo: ferramenta | Técnica: Multiespectral | Licença: NIST Software Licensing Statement (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE [triagem automática, não conferida] | Link: https://pages.nist.gov/MATS/ (link conferido)
 Ajuste multiespectral com perfis de linha e geração de espectros simulados.
 
 ## UMI-056 · XMI-MSIM
@@ -256,7 +256,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: NMR | Li
 Leitura/escrita/processamento de formatos Varian, Bruker, NMRPipe e Sparky.
 
 ## UMI-068 · ssNake
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: NMR (solid-state) | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://gitlab.science.ru.nl/mrrc/nmrzoo/ssnake/ (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: NMR (solid-state) | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://gitlab.science.ru.nl/mrrc/nmrzoo/ssnake/ (link conferido)
 Processamento e fitting cross-platform com ênfase em solid-state NMR.
 
 ## UMI-069 · PikaXPS
@@ -276,7 +276,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Quimiome
 Pré-processamento quimiométrico nativo ao scikit-learn (baseline, derivatização, DS/PDS).
 
 ## UMI-073 · RamanSPy
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Raman | Licença: BSD-3-Clause [triagem por outra IA] | Link: https://github.com/barahona-research-group/RamanSPy (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Raman | Licença: BSD-3-Clause [triagem automática, não conferida] | Link: https://github.com/barahona-research-group/RamanSPy (link conferido)
 Pacote Python para análise integrativa de Raman: loaders, pré-processamento, pipelines, sintéticos, RRUFF.
 
 ## UMI-074 · rietx
@@ -284,7 +284,7 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: XRD | Li
 API Python para Rietveld/Le Bail/Pawley com correções instrumentais.
 
 ## UMI-075 · openCGS
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Crescimento de cristal | Licença: GPL-3.0 (exemplo em schemas) [triagem por outra IA] | Link: https://github.com/nemocrys/opencgs (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Crescimento de cristal | Licença: GPL-3.0 (exemplo em schemas) [triagem automática, não conferida] | Link: https://github.com/nemocrys/opencgs (link conferido)
 Plataforma para crescimento de cristais (Czochralski), acoplando Elmer e OpenFOAM.
 
 ## UMI-076 · Aspen Plus / HYSYS
@@ -292,7 +292,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo (clássico
 Simulação comercial de processos contínuos, balanços de massa/energia e termodinâmica.
 
 ## UMI-078 · PeakForest
-Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Metabolômica | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem por outra IA] | Link: — (link não localizado)
+Eixo: Identificação & Bibliotecas | Tipo: ferramenta | Técnica: Metabolômica | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem automática, não conferida] | Link: — (link não localizado)
 Ferramenta Java para anotação de metaboloma.
 
 ## UMI-079 · DWSIM
@@ -300,11 +300,11 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença
 Simulador de processos químicos open-source (steady-state/dinâmico), alternativa ao Aspen.
 
 ## UMI-080 · IDAES
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: BSD, variante não especificada (classificador do pyproject; triagem LLM externa 02/11/2026 [triagem por outra IA] | Link: https://idaes.org/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo | Licença: BSD, variante não especificada (classificador do pyproject; triagem LLM externa 02/11/2026 [triagem automática, não conferida] | Link: https://idaes.org/ (link conferido)
 Framework Python/Pyomo do DOE para modelagem e otimização de processos.
 
 ## UMI-081 · Choupo
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo glass-box | Licença: GPL-3 (CSV) [triagem por outra IA] | Link: https://www.choupo.org/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Processo glass-box | Licença: GPL-3 (CSV) [triagem automática, não conferida] | Link: https://www.choupo.org/ (link conferido)
 Simulador em C++/WebAssembly; steady-state, batch, dinâmico, destilação, membranas.
 
 ## UMI-082 · FLUX
@@ -312,7 +312,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Eletroquímica de p
 Digital twin declarativo de processos eletroquímicos (clor-álcali) em Rust.
 
 ## UMI-083 · RFBniCS
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Baterias de fluxo | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://arxiv.org/abs/2410.06133 (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Baterias de fluxo | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://arxiv.org/abs/2410.06133 (link conferido)
 Half-cells de baterias de fluxo redox em FEniCSx.
 
 ## UMI-084 · FreeSim
@@ -320,7 +320,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Eletroquímica | Li
 Simulador de reações eletroquímicas (voltametria; Butler-Volmer, Marcus-Hush).
 
 ## UMI-085 · OpenPhase
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Microestrutura | Licença: GPL v3 (CSV) [triagem por outra IA] | Link: https://openphase.rub.de/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Microestrutura | Licença: GPL v3 (CSV) [triagem automática, não conferida] | Link: https://openphase.rub.de/ (link conferido)
 Biblioteca C++ de phase-field (solidificação, crescimento de grão).
 
 ## UMI-086 · MulSKIPS
@@ -332,7 +332,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Deposição atômic
 Topografia e microfabricação (etch, deposition) com level-set.
 
 ## UMI-088 · Kinetix
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Deposição atômica | Licença: MIT (CSV) [triagem por outra IA] | Link: https://github.com/aldanads/Kinetix (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Deposição atômica | Licença: MIT (CSV) [triagem automática, não conferida] | Link: https://github.com/aldanads/Kinetix (link conferido)
 Simulador kMC em Python para deposição de filmes, annealing e memristores.
 
 ## UMI-089 · ChemPlasKin
@@ -344,7 +344,7 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Catálise heterogê
 CFD-DEM (OpenFOAM + LIGGGHTS) para leitos fluidizados reativos.
 
 ## UMI-091 · PyBaMM
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Baterias Li-ion | Licença: BSD-3 (CSV) [triagem por outra IA] | Link: https://pybamm.org/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Baterias Li-ion | Licença: BSD-3 (CSV) [triagem automática, não conferida] | Link: https://pybamm.org/ (link conferido)
 Modelos físico-químicos de baterias (DFN, SPMe) e otimização.
 
 ## UMI-092 · PathSim
@@ -352,11 +352,11 @@ Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Ciclo de combustív
 Digital twin do ciclo de combustível de fusão (trítio, breeding).
 
 ## UMI-093 · shadcn/ui
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: UI | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: https://ui.shadcn.com/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: UI | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: https://ui.shadcn.com/ (link conferido)
 Mapa de componentes sugerido para o relatório (Badge, Card, Table, Alert, Sheet...).
 
 ## UMI-094 · D3
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Gráficos | Licença: ISC (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: https://d3js.org/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Gráficos | Licença: ISC (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: https://d3js.org/ (link conferido)
 Engine SVG para espectros com até 5k pontos.
 
 ## UMI-095 · uPlot
@@ -364,27 +364,27 @@ Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Gráficos | Licen�
 Engine Canvas para espectros com mais de 5k pontos.
 
 ## UMI-096 · HermiT
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Ontologia | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: http://www.hermit-reasoner.com/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Ontologia | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: http://www.hermit-reasoner.com/ (link conferido)
 Reasoner OWL para consumo do export Turtle.
 
 ## UMI-097 · FaCT++
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Ontologia | Licença: GPL-2.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/ethz-asl/libfactplusplus (endereço proposto por busca externa, ainda não aberto)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Ontologia | Licença: GPL-2.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/ethz-asl/libfactplusplus (endereço proposto por busca externa, ainda não aberto)
 Reasoner OWL para consumo do export Turtle.
 
 ## UMI-098 · Pydantic v2
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://docs.pydantic.dev/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://docs.pydantic.dev/ (link conferido)
 Modelos dos schemas UMI gerados de schemas.json/enums.json.
 
 ## UMI-099 · Typer
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: https://typer.tiangolo.com/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: https://typer.tiangolo.com/ (link conferido)
 CLI do P0 (umi run p0 ...).
 
 ## UMI-100 · pytest
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem por outra IA] | Link: https://pytest.org/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA; LICENSE não lido) [triagem automática, não conferida] | Link: https://pytest.org/ (link conferido)
 Testes do P0 contra os 5 fixtures dos validadores.
 
 ## UMI-101 · FastAPI
-Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://fastapi.tiangolo.com/ (link conferido)
+Eixo: Stack de implementação | Tipo: ferramenta | Técnica: Python | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://fastapi.tiangolo.com/ (link conferido)
 API prevista para o P1 (fora do P0).
 
 ## UMI-102 · RRUFF
@@ -392,7 +392,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Raman / XRD / IR | 
 Base integrada de espectros Raman, difração de raios X e química de minerais.
 
 ## UMI-103 · COD — Crystallography Open Database
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD (estruturas) | Licença: CC0 (domínio público) [triagem por outra IA] | Link: https://www.crystallography.net/cod/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD (estruturas) | Licença: CC0 (domínio público) [triagem automática, não conferida] | Link: https://www.crystallography.net/cod/ (link conferido)
 Estruturas cristalinas de compostos orgânicos, inorgânicos e organometálicos, em CIF.
 
 ## UMI-104 · ICDD Powder Diffraction File
@@ -412,7 +412,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: LC-MS / GC-MS | Lic
 Biblioteca aberta de espectros de massas para pequenas moléculas.
 
 ## UMI-108 · MassBank of North America (MoNA)
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: MS | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://mona.fiehnlab.ucdavis.edu/documentation/license (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: MS | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://mona.fiehnlab.ucdavis.edu/documentation/license (link conferido)
 Base MassBank of North America.
 
 ## UMI-109 · EMMO
@@ -420,19 +420,19 @@ Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia | Licença: CC-B
 Ontologia de materiais multi-escala (OWL2 DL); transforma technique/material/process em entidades semânticas.
 
 ## UMI-110 · IDTA AAS Specifications
-Eixo: Fundação semântica | Tipo: norma | Técnica: Padrão normativo | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://industrialdigitaltwin.org/en/ (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Padrão normativo | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://industrialdigitaltwin.org/en/ (link conferido)
 Norma do digital twin industrial (IEC 63278); ProcessContext vira Submodel AAS.
 
 ## UMI-111 · OPC UA Companion Specifications
-Eixo: Fundação semântica | Tipo: norma | Técnica: Dialeto industrial | Licença: Aberto (alguns exigem filiação OPC Foundation) [triagem por outra IA] | Link: https://reference.opcfoundation.org/ (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Dialeto industrial | Licença: Aberto (alguns exigem filiação OPC Foundation) [triagem automática, não conferida] | Link: https://reference.opcfoundation.org/ (link conferido)
 Dialeto OPC UA por vertical; permite à UMI entender sensores/PLCs.
 
 ## UMI-112 · Eclipse BaSyx
-Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Runtime AAS | Licença: EPL-2.0 / Apache-2.0 [triagem por outra IA] | Link: https://basyx.org/ (link conferido)
+Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Runtime AAS | Licença: EPL-2.0 / Apache-2.0 [triagem automática, não conferida] | Link: https://basyx.org/ (link conferido)
 Implementação de referência da AAS; publica o ProcessContext como AAS (REST).
 
 ## UMI-113 · Eclipse AAS Core Works
-Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Tooling AAS | Licença: EPL-2.0 / MIT [triagem por outra IA] | Link: https://github.com/eclipse-aascw (link conferido)
+Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Tooling AAS | Licença: EPL-2.0 / MIT [triagem automática, não conferida] | Link: https://github.com/eclipse-aascw (link conferido)
 SDKs e geradores a partir do metamodelo IDTA-01001; elimina schema escrito à mão.
 
 ## UMI-114 · Eclipse Ditto
@@ -440,11 +440,11 @@ Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Runtime de estado |
 Guarda o estado atual (T, P, vibração, RUL) para o EquipmentState em tempo real.
 
 ## UMI-115 · S2OPC
-Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Conectividade OPC UA | Licença: Apache-2.0 [triagem por outra IA] | Link: https://www.s2opc.com/ (link conferido)
+Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Conectividade OPC UA | Licença: Apache-2.0 [triagem automática, não conferida] | Link: https://www.s2opc.com/ (link conferido)
 OPC UA em dispositivos embarcados (Zephyr, FreeRTOS); gateway edge sem Windows.
 
 ## UMI-116 · open62541
-Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Conectividade OPC UA | Licença: MPL-2.0 [triagem por outra IA] | Link: https://github.com/open62541/open62541 (link conferido)
+Eixo: Runtime do digital twin | Tipo: ferramenta | Técnica: Conectividade OPC UA | Licença: MPL-2.0 [triagem automática, não conferida] | Link: https://github.com/open62541/open62541 (link conferido)
 Biblioteca OPC UA em C, leve e madura, com Pub/Sub; alternativa ao S2OPC.
 
 ## UMI-117 · PHM Society Data Repository
@@ -452,11 +452,11 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Hub de datasets de RUL/falha/diagnóstico e desafios anuais (agrega PHM 2009, 2022, 2023, 2026).
 
 ## UMI-118 · NASA PCoE Prognostics Data Repository
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: US Government Work (citação por dataset) [triagem por outra IA] | Link: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: US Government Work (citação por dataset) [triagem automática, não conferida] | Link: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe (link conferido)
 C-MAPSS, IMS Bearings e outros benchmarks de RUL (baseline de degradação).
 
 ## UMI-119 · CWRU Bearing Data Center
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Uso livre com citação [triagem por outra IA] | Link: https://engineering.case.edu/bearingdatacenter (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Uso livre com citação [triagem automática, não conferida] | Link: https://engineering.case.edu/bearingdatacenter (link conferido)
 Vibração de rolamentos com falhas controladas; manutenção preditiva clássica.
 
 ## UMI-120 · PHM 2022 Data Challenge — Rock Drill
@@ -464,31 +464,31 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Domain shift (5 configurações); testa generalização quando o contexto muda.
 
 ## UMI-121 · PHM 2023 Data Challenge — Gearbox
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Re-use free for research and educational purposes (triagem LLM externa 02/11/2026; confian [triagem por outra IA] | Link: https://data.phmsociety.org/phm2023-conference-data-challenge/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Re-use free for research and educational purposes (triagem LLM externa 02/11/2026; confian [triagem automática, não conferida] | Link: https://data.phmsociety.org/phm2023-conference-data-challenge/ (link conferido)
 Degradação gradual (pitting); incerteza contínua no estado do equipamento.
 
 ## UMI-122 · ALPI — Alarm Logs in Packaging Industry
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY [triagem por outra IA] | Link: https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY [triagem automática, não conferida] | Link: https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi (link conferido)
 Eventos discretos (logs de alarme), alinhado à visão orientada a eventos da UMI.
 
 ## UMI-123 · SKAB — Skoltech Anomaly Benchmark
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: GPL-3.0 [triagem por outra IA] | Link: https://github.com/waico/SKAB (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: GPL-3.0 [triagem automática, não conferida] | Link: https://github.com/waico/SKAB (link conferido)
 Anomalia coletiva (changepoint); mudança de regime.
 
 ## UMI-124 · NoBOOM
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA 4.0 [triagem por outra IA] | Link: https://github.com/wagner-d/noboom (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA 4.0 [triagem automática, não conferida] | Link: https://github.com/wagner-d/noboom (link conferido)
 Dados reais de processo químico (BASF) com anomalias rotuladas.
 
 ## UMI-125 · Pipeline Thickness Measurement Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: MIT [triagem por outra IA] | Link: https://huggingface.co/datasets/MustaphaL/pipeline-thickness-dataset (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: MIT [triagem automática, não conferida] | Link: https://huggingface.co/datasets/MustaphaL/pipeline-thickness-dataset (link conferido)
 Modelos de corrosão (Waard-Milliams, API 570, NACE SP0775); base do SafetyPrecursor.
 
 ## UMI-126 · CORR-DATA (NACE-NIST)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: Domínio público [triagem por outra IA] | Link: https://data.nist.gov/od/id/54AE54FB37AC022DE0531A570681D4291851 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: Domínio público [triagem automática, não conferida] | Link: https://data.nist.gov/od/id/54AE54FB37AC022DE0531A570681D4291851 (link conferido)
 24 mil registros históricos de corrosão; ground truth do dataset sintético.
 
 ## UMI-127 · BOSCH Plasma-Etching Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Semicondutores | Licença: Aberto (Zenodo) [triagem por outra IA] | Link: https://zenodo.org/records/17122442 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Semicondutores | Licença: Aberto (Zenodo) [triagem automática, não conferida] | Link: https://zenodo.org/records/17122442 (link conferido)
 OES medido durante o processo (185-884 nm, 25 Hz); caso PAT em semicondutores.
 
 ## UMI-128 · LithoSim
@@ -500,59 +500,59 @@ Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Pharma | Licença: Ab
 Simulador com as 3 etapas do PAT da FDA e Raman simulado.
 
 ## UMI-130 · NIST Printable Medicine
-Eixo: Verticais de processo | Tipo: base | Técnica: Pharma | Licença: Domínio público [triagem por outra IA] | Link: https://data.nist.gov/od/id/mds2-3661 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Pharma | Licença: Domínio público [triagem automática, não conferida] | Link: https://data.nist.gov/od/id/mds2-3661 (link conferido)
 UV-Vis, THz-Raman, SEM e logs do mesmo material; caso multimodal.
 
 ## UMI-131 · In-Line Pharmaceutical Powder Blending
-Eixo: Verticais de processo | Tipo: base | Técnica: Pharma | Licença: Aberto (Mendeley) [triagem por outra IA] | Link: https://data.mendeley.com/datasets/8379rk6rph/1 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Pharma | Licença: Aberto (Mendeley) [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/8379rk6rph/1 (link conferido)
 Variação de processo (X1–X4, 3 concentrações); robustez do veredito.
 
 ## UMI-132 · MATR Battery Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Dados públicos (uso acadêmico consolidado) [triagem por outra IA] | Link: https://data.matr.io/1/ (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Dados públicos (uso acadêmico consolidado) [triagem automática, não conferida] | Link: https://data.matr.io/1/ (link conferido)
 Seminal em RUL de bateria; correlação com XPS/Raman/XRD.
 
 ## UMI-133 · KIT NMC/C-SiO Full-Life Aging Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://radar.kit.edu/radar/en/dataset/kww7jv8ajuvchcah (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://radar.kit.edu/radar/en/dataset/kww7jv8ajuvchcah (link conferido)
 Química NMC (vs LFP da MATR), resolução de 2 s.
 
 ## UMI-134 · BatteryML
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Baterias | Licença: MIT [triagem por outra IA] | Link: https://github.com/microsoft/BatteryML (link conferido)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Baterias | Licença: MIT [triagem automática, não conferida] | Link: https://github.com/microsoft/BatteryML (link conferido)
 Agrega 7 datasets de bateria em uma API; 1 adapter herda os 7.
 
 ## UMI-135 · PVDAQ
-Eixo: Verticais de processo | Tipo: base | Técnica: Solar | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://data.openei.org/submissions/4568 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Solar | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://data.openei.org/submissions/4568 (link conferido)
 Hardware + sensores ambientais + desempenho de sistemas PV.
 
 ## UMI-136 · Monthly Global Cement Production Data
-Eixo: Verticais de processo | Tipo: base | Técnica: Cimento | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://zenodo.org/records/17270962 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Cimento | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://zenodo.org/records/17270962 (link conferido)
 175 séries mensais desde 1982; rastreia origem do clínquer.
 
 ## UMI-137 · CGFI/SFI Global Pulp and Paper Mill Database
-Eixo: Verticais de processo | Tipo: base | Técnica: Papel & Celulose | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://cgfi.ac.uk/spatial-finance-initiative/geoasset-project/ (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Papel & Celulose | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://cgfi.ac.uk/spatial-finance-initiative/geoasset-project/ (link conferido)
 838 moinhos com GRADE de produto; infere processo de polpa.
 
 ## UMI-138 · Climate TRACE
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Footprint | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://climatetrace.org/data (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Footprint | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://climatetrace.org/data (link conferido)
 Inventário global de emissões por ativo (352M+), API pública.
 
 ## UMI-139 · EDGAR
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Footprint | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://edgar.jrc.ec.europa.eu/ (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Footprint | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://edgar.jrc.ec.europa.eu/ (link conferido)
 Emissões nacionais/grade; fallback do Climate TRACE.
 
 ## UMI-140 · OGIM
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://zenodo.org/records/11660052 (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://zenodo.org/records/11660052 (link conferido)
 6,7M de feições geoespaciais de infraestrutura O&G.
 
 ## UMI-141 · NPD/SODIR
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: NLOD 2.0 [triagem por outra IA] | Link: https://factpages.sodir.no/ (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: NLOD 2.0 [triagem automática, não conferida] | Link: https://factpages.sodir.no/ (link conferido)
 Well logs de ~6.400 poços noruegueses; complementa OGIM.
 
 ## UMI-142 · USGS Mineral Commodity Summaries
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: Domínio público [triagem por outra IA] | Link: https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: Domínio público [triagem automática, não conferida] | Link: https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries (link conferido)
 Produção, import/export e preço de 90+ commodities minerais.
 
 ## UMI-143 · VynFi Supply Chain OCEL
-Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: Apache-2.0 [triagem por outra IA] | Link: https://huggingface.co/datasets/VynFi/vynfi-supply-chain-ocel (link conferido)
+Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença: Apache-2.0 [triagem automática, não conferida] | Link: https://huggingface.co/datasets/VynFi/vynfi-supply-chain-ocel (link conferido)
 Event log OCEL (P2P/O2C/manufatura); grafo de eventos rastreáveis.
 
 ## UMI-144 · OCEL 2.1 Synthetic Relational Databases
@@ -560,99 +560,99 @@ Eixo: Supply chain e footprint | Tipo: base | Técnica: Supply chain | Licença:
 Cenário BatteryVault (ciclo circular de baterias).
 
 ## UMI-145 · pyteeadb
-Eixo: Economia | Tipo: base | Técnica: Economia | Licença: Código aberto [triagem por outra IA] | Link: https://elib.dlr.de/221584/ (link conferido)
+Eixo: Economia | Tipo: base | Técnica: Economia | Licença: Código aberto [triagem automática, não conferida] | Link: https://elib.dlr.de/221584/ (link conferido)
 Custos de mão de obra, correlações de equipamento, preços e CEPCI.
 
 ## UMI-146 · TUD Industrial Database
-Eixo: Economia | Tipo: base | Técnica: Economia | Licença: CC BY-NC-ND 4.0 [triagem por outra IA] | Link: https://opara.zih.tu-dresden.de/items/ac75ed4c-da8c-41e2-9ce3-8c7d29c3a207 (link conferido)
+Eixo: Economia | Tipo: base | Técnica: Economia | Licença: CC BY-NC-ND 4.0 [triagem automática, não conferida] | Link: https://opara.zih.tu-dresden.de/items/ac75ed4c-da8c-41e2-9ce3-8c7d29c3a207 (link conferido)
 Fatores de disponibilidade, investimentos normalizados, preços de emissão.
 
 ## UMI-147 · ICH Q Guidelines
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Documentos públicos [triagem por outra IA] | Link: https://www.ich.org/page/quality-guidelines (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Documentos públicos [triagem automática, não conferida] | Link: https://www.ich.org/page/quality-guidelines (link conferido)
 Q1/Q2/Q3/Q8: vocabulário regulatório para ComplianceRequirement (Pharma).
 
 ## UMI-148 · FDA Process Analytical Technology (PAT)
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Domínio público [triagem por outra IA] | Link: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pat-framework-innovative-pharmaceutical-development-manufacturing-and-quality-assurance (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Compliance | Licença: Domínio público [triagem automática, não conferida] | Link: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pat-framework-innovative-pharmaceutical-development-manufacturing-and-quality-assurance (link conferido)
 Framework PAT/QbD; o expected_spectrum da UMI é na prática um método PAT.
 
 ## UMI-149 · ARIA / BARPI
-Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: Dados públicos [triagem por outra IA] | Link: https://www.aria.developpement-durable.gouv.fr/ (link conferido)
+Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: Dados públicos [triagem automática, não conferida] | Link: https://www.aria.developpement-durable.gouv.fr/ (link conferido)
 60 mil acidentes franceses; base de SafetyPrecursor.
 
 ## UMI-150 · U.S. Chemical Safety Board (CSB)
-Eixo: Compliance e segurança | Tipo: artigo | Técnica: Safety | Licença: Domínio público [triagem por outra IA] | Link: https://www.csb.gov/ (link conferido)
+Eixo: Compliance e segurança | Tipo: artigo | Técnica: Safety | Licença: Domínio público [triagem automática, não conferida] | Link: https://www.csb.gov/ (link conferido)
 Investigações de causa-raiz dos EUA; narrativa de falha.
 
 ## UMI-151 · eMARS
-Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: Dados públicos UE [triagem por outra IA] | Link: https://industry.eea.europa.eu/seveso/accidents (link conferido)
+Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: Dados públicos UE [triagem automática, não conferida] | Link: https://industry.eea.europa.eu/seveso/accidents (link conferido)
 Acidentes maiores (Diretiva Seveso); SafetyFlag alinhado à UE.
 
 ## UMI-152 · MVTec AD
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem por outra IA] | Link: https://www.mvtec.com/company/research/datasets/mvtec-ad (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem automática, não conferida] | Link: https://www.mvtec.com/company/research/datasets/mvtec-ad (link conferido)
 Benchmark mundial de inspeção visual; abre VisionTechResult.
 
 ## UMI-153 · GC10-DET
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY 4.0 (via mirror) [triagem por outra IA] | Link: https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY 4.0 (via mirror) [triagem automática, não conferida] | Link: https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets (link conferido)
 3.570 imagens de defeitos em superfícies metálicas.
 
 ## UMI-154 · Real3D-AD
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://github.com/M-3LAB/Real3D-AD (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://github.com/M-3LAB/Real3D-AD (link conferido)
 Anomalia em nuvem de pontos 3D.
 
 ## UMI-155 · BSData
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-SA 4.0 [triagem por outra IA] | Link: https://github.com/2Obe/BSData (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-SA 4.0 [triagem automática, não conferida] | Link: https://github.com/2Obe/BSData (link conferido)
 Defeitos em fusos de esferas (ball screw).
 
 ## UMI-156 · MPDD
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem por outra IA] | Link: https://github.com/stepanje/MPDD (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem automática, não conferida] | Link: https://github.com/stepanje/MPDD (link conferido)
 Defeitos em peças metálicas usinadas.
 
 ## UMI-157 · MPDD2
-Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem por outra IA] | Link: https://github.com/stepanje/MPDD2 (link conferido)
+Eixo: Visão industrial | Tipo: base | Técnica: Visão | Licença: CC BY-NC-SA 4.0 [triagem automática, não conferida] | Link: https://github.com/stepanje/MPDD2 (link conferido)
 Versão estendida do MPDD; testa data drift.
 
 ## UMI-158 · Spec2Vec
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / similaridade | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/iomega/spec2vec (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / similaridade | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/iomega/spec2vec (link conferido)
 Ecossistema matchms – similarity measure
 
 ## UMI-159 · MS2Query
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / busca de análogos | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/iomega/ms2query (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / busca de análogos | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/iomega/ms2query (link conferido)
 Analogue search; depende de matchms/spec2vec/ms2deepscore
 
 ## UMI-160 · matchmsextras
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / redes e extras | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/matchms/matchmsextras (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / redes e extras | Licença: Apache-2.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/matchms/matchmsextras (link conferido)
 Extensão oficial do matchms (redes + extras)
 
 ## UMI-161 · Elmer
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Simulação (dependência do openCGS) | Licença: GPL-2.0 / LGPL-2.1 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://www.csc.fi/web/elmer (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Simulação (dependência do openCGS) | Licença: GPL-2.0 / LGPL-2.1 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://www.csc.fi/web/elmer (link conferido)
 Dependência direta do openCGS. Evidência citada como "Documentação CSC" (sem URL)
 
 ## UMI-162 · memo
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS2 / alinhamento de amostras | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/mandelbrot-project/memo (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS2 / alinhamento de amostras | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/mandelbrot-project/memo (link conferido)
 RT-agnostic alignment de amostras MS2
 
 ## UMI-163 · RIAssigner
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: GC-MS / retention index | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/RECETOX/RIAssigner (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: GC-MS / retention index | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/RECETOX/RIAssigner (link conferido)
 Cálculo de Retention Index (GC-MS)
 
 ## UMI-164 · MSMetaEnhancer
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / metadados | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/RECETOX/MSMetaEnhancer (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / metadados | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/RECETOX/MSMetaEnhancer (link conferido)
 Anotação de metadados de espectros MS
 
 ## UMI-165 · SimMS
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / similaridade (GPU) | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/PangeAI/SimMS (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: MS / similaridade (GPU) | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/PangeAI/SimMS (link conferido)
 Similaridade espectral acelerada por GPU
 
 ## UMI-166 · atomate2
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco C) | Licença: BSD-3-Clause (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/materialsproject/atomate2 (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco C) | Licença: BSD-3-Clause (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/materialsproject/atomate2 (link conferido)
 Sucessor moderno do atomate (Materials Project)
 
 ## UMI-167 · pyelmer
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/nemocrys/pyelmer (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: GPL-3.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/nemocrys/pyelmer (link conferido)
 Interface Python para o Elmer FEM (ecossistema nemocrys). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-168 · objectgmsh
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/nemocrys/objectgmsh (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/nemocrys/objectgmsh (link conferido)
 Camada orientada a objetos sobre o Gmsh para geometria e malha (ecossistema nemocrys). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-169 · nemoblock
@@ -664,7 +664,7 @@ Eixo: Digital Twin & Processo | Tipo: outro | Técnica: Candidato lateral (bloco
 Não identificado: descrição não verificada; sem busca adicional (02/11/2026).
 
 ## UMI-171 · ExaCA
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/LLNL/ExaCA (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco A) | Licença: MIT (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/LLNL/ExaCA (link conferido)
 Autômato celular para crescimento de grãos em manufatura aditiva (LLNL). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-172 · openCrys
@@ -672,11 +672,11 @@ Eixo: Digital Twin & Processo | Tipo: outro | Técnica: Candidato lateral (bloco
 Não identificado: descrição não verificada; sem busca adicional (02/11/2026).
 
 ## UMI-173 · Gemtelligence
-Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco A) | Licença: CC-BY-4.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem por outra IA] | Link: https://www.research-collection.ethz.ch/handle/20.500.11850/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco A) | Licença: CC-BY-4.0 (triagem LLM externa 02/11/2026; confiança BAIXA; LICENSE não lido) [triagem automática, não conferida] | Link: https://www.research-collection.ethz.ch/handle/20.500.11850/ (link conferido)
 URL original com handle truncado; registro específico não identificado. Escopo MODELO a confirmar
 
 ## UMI-174 · mineral-database
-Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco A) | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/gemmology-dev/mineral-database (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco A) | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/gemmology-dev/mineral-database (link conferido)
 Não identificado: descrição não verificada; sem busca adicional (02/11/2026).
 
 ## UMI-175 · PySILLS
@@ -688,31 +688,31 @@ Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral 
 Não identificado: descrição não verificada; sem busca adicional (02/11/2026).
 
 ## UMI-177 · Quasar (orange-spectroscopy)
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/Quasars/orange-spectroscopy (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/Quasars/orange-spectroscopy (link conferido)
 Complemento de espectroscopia para o Orange (análise e visualização de espectros). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-178 · Spectra-BREAST
-Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco B) | Licença: CC-BY-4.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://zenodo.org/communities/spectrabreast (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: outro | Técnica: Candidato lateral (bloco B) | Licença: CC-BY-4.0 (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://zenodo.org/communities/spectrabreast (link conferido)
 Projeto de pesquisa; não é um software único
 
 ## UMI-179 · MuPIF
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/mupif/mupif (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/mupif/mupif (link conferido)
 Framework de integração multifísica para acoplar simuladores. (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-180 · PolyTex
-Eixo: Digital Twin & Processo | Tipo: outro | Técnica: Candidato lateral (bloco B) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/binyang424/PolyTex (link conferido)
+Eixo: Digital Twin & Processo | Tipo: outro | Técnica: Candidato lateral (bloco B) | Licença: GPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/binyang424/PolyTex (link conferido)
 Não identificado: descrição não verificada; sem busca adicional (02/11/2026).
 
 ## UMI-181 · PRISMS-PF
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://github.com/prisms-center/phaseField (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: LGPL-3.0 (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://github.com/prisms-center/phaseField (link conferido)
 Framework de campo de fase (PRISMS Center). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-182 · DAMASK
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: AGPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança ALTA) [triagem por outra IA] | Link: https://damask-multiphysics.org/ (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: AGPL-3.0-or-later (triagem LLM externa 02/11/2026; confiança ALTA) [triagem automática, não conferida] | Link: https://damask-multiphysics.org/ (link conferido)
 Simulação multifísica de plasticidade cristalina (Düsseldorf Advanced Material Simulation Kit). (conhecimento geral do autor da planilha em 02/11/2026; não verificado na fonte)
 
 ## UMI-183 · CIPHER
-Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem por outra IA] | Link: https://github.com/LightForm-group/matflow-cipher (link conferido)
+Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/LightForm-group/matflow-cipher (link conferido)
 Verificar licença do código Fortran principal
 
 ## UMI-184 · DiMAT Project
@@ -748,7 +748,7 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Modelagem acausal |
 Linguagem de modelagem baseada em equações; integração com SPYRO para craqueamento
 
 ## UMI-193 · EMSO
-Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de processo | Licença: GPL-3.0 (triagem; confirmar) [triagem por outra IA] | Link: https://www.emsoworld.com/ (link conferido)
+Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação de processo | Licença: GPL-3.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://www.emsoworld.com/ (link conferido)
 Simulador de flowsheet com extensão em C/C++/Fortran; alternativa ao DWSIM
 
 ## UMI-194 · PyJutulDarcy
@@ -772,7 +772,7 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: EoS e VLE | L
 Toolkit abrangente: SAFT, cúbicas, NRTL, COSMO-SAC, equilíbrio
 
 ## UMI-199 · Thermopack
-Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: EoS e PVT | Licença: MIT (triagem; confirmar) [triagem por outra IA] | Link: https://github.com/thermotools/thermopack (link conferido)
+Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: EoS e PVT | Licença: MIT (triagem; confirmar) [triagem automática, não conferida] | Link: https://github.com/thermotools/thermopack (link conferido)
 Biblioteca de modelos termodinâmicos e PVT com equações de estado
 
 ## UMI-200 · REFPROP
@@ -800,11 +800,11 @@ Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética e reatore
 Simulação de mecanismos grandes; pirólise, craqueamento, combustão, catálise
 
 ## UMI-206 · GRI-Mech 3.0
-Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Cinética de combustão | Licença: Livre para pesquisa (citar) [triagem por outra IA] | Link: http://combustion.berkeley.edu/gri-mech/ (link conferido)
+Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Cinética de combustão | Licença: Livre para pesquisa (citar) [triagem automática, não conferida] | Link: http://combustion.berkeley.edu/gri-mech/ (link conferido)
 Mecanismo de referência para gás natural (53 espécies, 325 reações)
 
 ## UMI-207 · CRECK Modeling
-Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Cinética de combustão | Licença: Livre para pesquisa (citar) [triagem por outra IA] | Link: https://creckmodeling.chem.polimi.it/ (link conferido)
+Eixo: Termodinâmica e Propriedades | Tipo: base | Técnica: Cinética de combustão | Licença: Livre para pesquisa (citar) [triagem automática, não conferida] | Link: https://creckmodeling.chem.polimi.it/ (link conferido)
 Grupo de mecanismos cinéticos para combustão, pirólise e oxidação
 
 ## UMI-208 · JuMP
@@ -824,19 +824,19 @@ Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de processo | Li
 Ontologia de engenharia de processos (CAPE): flowsheet, operações, materiais, matemática
 
 ## UMI-212 · QUDT
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de unidades | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://qudt.org/ (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de unidades | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://qudt.org/ (link conferido)
 Quantities, Units, Dimensions and Types; vocabulário de Quantity
 
 ## UMI-213 · PROV-O (W3C)
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de proveniência | Licença: W3C (aberto) [triagem por outra IA] | Link: https://www.w3.org/TR/prov-o/ (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia de proveniência | Licença: W3C (aberto) [triagem automática, não conferida] | Link: https://www.w3.org/TR/prov-o/ (link conferido)
 Modelo W3C de proveniência (Entity, Activity, Agent)
 
 ## UMI-214 · ChEBI
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://www.ebi.ac.uk/chebi/ (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://www.ebi.ac.uk/chebi/ (link conferido)
 Ontologia de entidades químicas de interesse biológico
 
 ## UMI-215 · CHEMINF
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: — (link não localizado)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologia química | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: — (link não localizado)
 Ontologia de informação química (estruturas, descritores)
 
 ## UMI-216 · ISO 15926
@@ -844,7 +844,7 @@ Eixo: Fundação semântica | Tipo: norma | Técnica: Padrão de dados de proces
 Modelo de dados para integração de informação ao longo do ciclo de vida de plantas
 
 ## UMI-217 · JCAMP-DX
-Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Troca de espectros | Licença: IUPAC (aberto) [triagem por outra IA] | Link: https://iupac.org/what-we-do/databases/ (link conferido)
+Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Troca de espectros | Licença: IUPAC (aberto) [triagem automática, não conferida] | Link: https://iupac.org/what-we-do/databases/ (link conferido)
 Formato padrão IUPAC para troca de espectros IR, Raman, NMR, MS
 
 ## UMI-218 · AnIML
@@ -852,7 +852,7 @@ Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Troca de dados 
 ASTM E1947 para informação analítica (instrumento, método, resultado)
 
 ## UMI-219 · DEXPI
-Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Troca de P&ID | Licença: Aberto (specs free) [triagem por outra IA] | Link: https://dexpi.org/ (link conferido)
+Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Troca de P&ID | Licença: Aberto (specs free) [triagem automática, não conferida] | Link: https://dexpi.org/ (link conferido)
 Data Exchange in the Process Industry; formato aberto de P&ID
 
 ## UMI-220 · RO-Crate
@@ -860,11 +860,11 @@ Eixo: Padrões, Formatos e Validação | Tipo: norma | Técnica: Pesquisa reprod
 Empacota dados, código e metadados em RO-Crate
 
 ## UMI-221 · Datasheets for Datasets
-Eixo: Padrões, Formatos e Validação | Tipo: artigo | Técnica: Documentação de datasets | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://arxiv.org/abs/1803.09010 (link conferido)
+Eixo: Padrões, Formatos e Validação | Tipo: artigo | Técnica: Documentação de datasets | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://arxiv.org/abs/1803.09010 (link conferido)
 Documenta motivação, composição, coleta, uso e manutenção de datasets
 
 ## UMI-222 · Model Cards
-Eixo: Padrões, Formatos e Validação | Tipo: artigo | Técnica: Documentação de modelos | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://arxiv.org/abs/1810.03993 (link conferido)
+Eixo: Padrões, Formatos e Validação | Tipo: artigo | Técnica: Documentação de modelos | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://arxiv.org/abs/1810.03993 (link conferido)
 Documenta desempenho, limitações e uso pretendido de modelos de ML
 
 ## UMI-223 · IEC 61511
@@ -896,7 +896,7 @@ Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança offshore | Li
 Gestão de riscos em instalações offshore
 
 ## UMI-230 · NIST SP 800-82
-Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança cibernética OT | Licença: NIST (aberto) [triagem por outra IA] | Link: https://csrc.nist.gov/pubs/sp/800/82/r3/final (link conferido)
+Eixo: Compliance e segurança | Tipo: norma | Técnica: Segurança cibernética OT | Licença: NIST (aberto) [triagem automática, não conferida] | Link: https://csrc.nist.gov/pubs/sp/800/82/r3/final (link conferido)
 Guia de segurança de sistemas de controle industrial
 
 ## UMI-231 · ISO 14040/14044
@@ -904,11 +904,11 @@ Eixo: Economia | Tipo: norma | Técnica: LCA | Licença: Comercial (ISO) [restri
 Princípios, estrutura e requisitos de avaliação de ciclo de vida
 
 ## UMI-232 · GHG Protocol
-Eixo: Economia | Tipo: norma | Técnica: Contabilidade de carbono | Licença: Aberto (WRI/WBCSD) [triagem por outra IA] | Link: https://ghgprotocol.org/ (link conferido)
+Eixo: Economia | Tipo: norma | Técnica: Contabilidade de carbono | Licença: Aberto (WRI/WBCSD) [triagem automática, não conferida] | Link: https://ghgprotocol.org/ (link conferido)
 Padrão corporativo de contabilidade e reporte de GHG
 
 ## UMI-233 · PEF/OEF (UE)
-Eixo: Economia | Tipo: norma | Técnica: Pegada ambiental | Licença: Aberto (UE) [triagem por outra IA] | Link: https://environment.ec.europa.eu/topics/circular-economy/product-environmental-footprint_en (link conferido)
+Eixo: Economia | Tipo: norma | Técnica: Pegada ambiental | Licença: Aberto (UE) [triagem automática, não conferida] | Link: https://environment.ec.europa.eu/topics/circular-economy/product-environmental-footprint_en (link conferido)
 Product/Organisation Environmental Footprint da Comissão Europeia
 
 ## UMI-234 · ecoinvent
@@ -916,7 +916,7 @@ Eixo: Economia | Tipo: base | Técnica: Inventário de LCA | Licença: Comercial
 Base de inventário de ciclo de vida; referência global
 
 ## UMI-235 · GREET
-Eixo: Economia | Tipo: ferramenta | Técnica: Modelo de LCA | Licença: Aberto (Argonne) [triagem por outra IA] | Link: https://greet.anl.gov/ (link conferido)
+Eixo: Economia | Tipo: ferramenta | Técnica: Modelo de LCA | Licença: Aberto (Argonne) [triagem automática, não conferida] | Link: https://greet.anl.gov/ (link conferido)
 Modelo da Argonne para LCA de combustíveis e veículos
 
 ## UMI-236 · openLCA
@@ -924,11 +924,11 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Software de LCA | Licença: MPL-2.
 Software open-source de LCA; API Java
 
 ## UMI-237 · Materials Project
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://materialsproject.org/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://materialsproject.org/ (link conferido)
 Base do LBNL com propriedades calculadas por DFT
 
 ## UMI-238 · OQMD
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://oqmd.org/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://oqmd.org/ (link conferido)
 Open Quantum Materials Database (Northwestern)
 
 ## UMI-239 · ICSD
@@ -940,15 +940,15 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas cristali
 Cambridge Structural Database (orgânicas e organometálicas)
 
 ## UMI-241 · AMCSD
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas cristalinas | Licença: Aberto (citar) [triagem por outra IA] | Link: http://rruff.geo.arizona.edu/AMS/amcsd.php (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas cristalinas | Licença: Aberto (citar) [triagem automática, não conferida] | Link: http://rruff.geo.arizona.edu/AMS/amcsd.php (link conferido)
 American Mineralogist Crystal Structure Database
 
 ## UMI-242 · SDBS
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Espectros | Licença: Aberto (citar) [triagem por outra IA] | Link: https://sdbs.db.aist.go.jp/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Espectros | Licença: Aberto (citar) [triagem automática, não conferida] | Link: https://sdbs.db.aist.go.jp/ (link conferido)
 Spectral Database for Organic Compounds (AIST, Japão)
 
 ## UMI-243 · HMDB
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Metabolômica | Licença: CC BY-NC-SA (triagem; confirmar) [triagem por outra IA] | Link: https://hmdb.ca/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Metabolômica | Licença: CC BY-NC-SA (triagem; confirmar) [triagem automática, não conferida] | Link: https://hmdb.ca/ (link conferido)
 Human Metabolome Database
 
 ## UMI-244 · METLIN
@@ -960,7 +960,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Espectrometria de m
 Base de espectros MS/MS de alta resolução
 
 ## UMI-246 · GNPS
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Espectrometria de massas | Licença: CC BY 4.0 (triagem; confirmar) [triagem por outra IA] | Link: https://gnps.ucsd.edu/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Espectrometria de massas | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://gnps.ucsd.edu/ (link conferido)
 Global Natural Products Social Molecular Networking
 
 ## UMI-247 · SIRIUS / CSI:FingerID
@@ -968,39 +968,39 @@ Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Identifi
 Identificação de fórmula molecular e estrutura a partir de MS/MS (Jena)
 
 ## UMI-248 · MS-DIAL
-Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Processamento de metabolômica | Licença: MIT (triagem; confirmar) [triagem por outra IA] | Link: http://prime.psc.riken.jp/compms/msdial/main.html (link conferido)
+Eixo: Processamento & Análise espectral | Tipo: ferramenta | Técnica: Processamento de metabolômica | Licença: MIT (triagem; confirmar) [triagem automática, não conferida] | Link: http://prime.psc.riken.jp/compms/msdial/main.html (link conferido)
 Processamento de LC-MS/GC-MS e identificação
 
 ## UMI-249 · CAPE-OPEN test suites
-Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Conformidade de módulos | Licença: Aberto (specs) [triagem por outra IA] | Link: https://www.colan.org/ (link conferido)
+Eixo: Padrões, Formatos e Validação | Tipo: ferramenta | Técnica: Conformidade de módulos | Licença: Aberto (specs) [triagem automática, não conferida] | Link: https://www.colan.org/ (link conferido)
 Conjunto de casos de teste para módulos CAPE-OPEN
 
 ## UMI-250 · EU AI Act
-Eixo: Fusão, Incerteza & ML | Tipo: norma | Técnica: Regulamentação de IA | Licença: Aberto (UE) [triagem por outra IA] | Link: https://artificialintelligenceact.eu/ (link conferido)
+Eixo: Fusão, Incerteza & ML | Tipo: norma | Técnica: Regulamentação de IA | Licença: Aberto (UE) [triagem automática, não conferida] | Link: https://artificialintelligenceact.eu/ (link conferido)
 Regulamento europeu de IA; classificação de risco
 
 ## UMI-251 · COD — Crystallography Open Database
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD | Licença: CONFIRMADO: CC0 (dominio publico) - declarado em todas as paginas oficiais do site [triagem por outra IA] | Link: https://www.crystallography.net/cod/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD | Licença: CONFIRMADO: CC0 (dominio publico) - declarado em todas as paginas oficiais do site [triagem automática, não conferida] | Link: https://www.crystallography.net/cod/ (link conferido)
 mais de 520 mil estruturas cristalinas experimentais (organicas, inorganicas, metal-organicas e minerais) coletadas de artigos revisados por pares, dominio publico
 
 ## UMI-252 · IR-NMR Multimodal Dataset
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR / NMR | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.16417648 (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR / NMR | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.16417648 (link conferido)
 USPTO-Spectra — espectros IR sintéticos para 177.461 moléculas extraídas de patentes (via dinâmica molecular + DFT + ML para predição de momento dipolar), mais deslocamentos químicos de RMN de ¹H/¹³C para um…
 
 ## UMI-253 · JARVIS-DFT
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: dominio publico padrao NIST (nist.gov/open/license, regime 17 U.S.C. Sec 105) - DIFERENTE  [triagem por outra IA] | Link: https://jarvis.nist.gov/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: dominio publico padrao NIST (nist.gov/open/license, regime 17 U.S.C. Sec 105) - DIFERENTE  [triagem automática, não conferida] | Link: https://jarvis.nist.gov/ (link conferido)
 propriedades computadas por DFT (eletronicas, elasticas, opticas) de materiais na infraestrutura JARVIS do NIST, com ferramentas de codigo aberto (jarvis-tools, MIT)
 
 ## UMI-254 · HTEM DB
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / UV-Vis | Licença: Aberto [triagem por outra IA] | Link: https://htem.nrel.gov/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / UV-Vis | Licença: Aberto [triagem automática, não conferida] | Link: https://htem.nrel.gov/ (link conferido)
 Propriedades de thin films | Óxidos, nitretos, sulfetos, intermetálicos | Composição, estrutura, óptica, elétrica || Enriquecimento (PP-19, 2026-09-17): HTEM DB (NREL): base experimental de materiais de alto…
 
 ## UMI-255 · NMRShiftDB
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: NMR | Licença: CONFIRMADO: dados sob licenca de dominio publico ('Data license: Public Domain', re3data.o [triagem por outra IA] | Link: https://nmrshiftdb.nmr.uni-koeln.de/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: NMR | Licença: CONFIRMADO: dados sob licenca de dominio publico ('Data license: Public Domain', re3data.o [triagem automática, não conferida] | Link: https://nmrshiftdb.nmr.uni-koeln.de/ (link conferido)
 deslocamentos quimicos de RMN experimentais e preditos, ligados a estrutura molecular, usado para predicao/verificacao de espectros
 
 ## UMI-256 · BMRB
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: NMR | Licença: Dominio publico (dados NMR arquivados 'worldwide in the public domain', conforme a propria [triagem por outra IA] | Link: https://bmrb.io/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: NMR | Licença: Dominio publico (dados NMR arquivados 'worldwide in the public domain', conforme a propria [triagem automática, não conferida] | Link: https://bmrb.io/ (link conferido)
 dados de RMN de biomoleculas (proteinas, acidos nucleicos, metabolitos) — deslocamentos quimicos, restricoes estruturais e dados brutos depositados
 
 ## UMI-257 · MassBank
@@ -1012,31 +1012,31 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR / MS | Licenç
 termoquimica espectros identidade
 
 ## UMI-259 · Materials Project
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: CC BY 4.0 (conteúdo principal); subconjunto GNoME é CC BY-NC 4.0 (tratar à parte) [triagem por outra IA] | Link: https://materialsproject.org (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: CC BY 4.0 (conteúdo principal); subconjunto GNoME é CC BY-NC 4.0 (tratar à parte) [triagem automática, não conferida] | Link: https://materialsproject.org (link conferido)
 materiais inorganicos dft estabilidade superficies
 
 ## UMI-260 · Panasonic 18650PF Li-ion Battery Data
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Creative Commons Attribution 4.0 International (CC BY 4.0) [triagem por outra IA] | Link: https://data.mendeley.com/datasets/wykht8y7tg/1 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Creative Commons Attribution 4.0 International (CC BY 4.0) [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/wykht8y7tg/1 (link conferido)
 Dataset de degradação de bateria Li-ion (Mendeley Data, ~182 MB)
 
 ## UMI-261 · Battery Degradation Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://data.mendeley.com/datasets/kw34hhw7xg/3 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/kw34hhw7xg/3 (link conferido)
 Dados de degradação de bateria sob perfis de corrente fixos/arbitrários
 
 ## UMI-262 · A Multi-Stage Lithium-Ion Battery Aging Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 — publicado em Scientific Data (Nature, DOI 10.1038/s41597-024-03859-z), periódi [triagem por outra IA] | Link: https://doi.org/10.6084/m9.figshare.25975315 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 — publicado em Scientific Data (Nature, DOI 10.1038/s41597-024-03859-z), periódi [triagem automática, não conferida] | Link: https://doi.org/10.6084/m9.figshare.25975315 (link conferido)
 279 células de íon-lítio (Samsung INR21700-50E) sob 71 condições distintas de envelhecimento calendário+ciclo em 2 estágios experimentais (DoE full-factorial/Latin hypercube + pi-OED), 3 laboratórios (Siemens,…
 
 ## UMI-263 · Na-ion High-throughput Manufacturing
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias (Na-ion) | Licença: CC BY 4.0 (explícito no Zenodo) [triagem por outra IA] | Link: https://zenodo.org/records/7981011 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias (Na-ion) | Licença: CC BY 4.0 (explícito no Zenodo) [triagem automática, não conferida] | Link: https://zenodo.org/records/7981011 (link conferido)
 Síntese, impressão de eletrodos, montagem robótica e ciclismo || Enriquecimento (PP-19, 2026-09-17): Baterias íon-sódio (síntese de alta vazão, impressão de eletrodos, montagem robótica). Na-upscaling.zip, 660MB;…
 
 ## UMI-264 · 3W Dataset - Oil Wells Anomaly Detection
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (dados) + Apache 2.0 (código) — declaradas explicitamente no paper Nature Scient [triagem por outra IA] | Link: https://github.com/petrobras/3W (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (dados) + Apache 2.0 (código) — declaradas explicitamente no paper Nature Scient [triagem automática, não conferida] | Link: https://github.com/petrobras/3W (link conferido)
 Anomalias em poços de petróleo | Oil wells / reservoirs | Time series, anomaly detection, fault diagnosis, classification
 
 ## UMI-265 · Batch Distillation Anomaly Detection Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.17395543 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.17395543 (link conferido)
 Dados reais de destilação batch com anomalias controladas | Planta piloto de destilação batch (laboratório TU Munich) | Temperaturas (C001-C003, reboiler, condensador), pressão, vazão, nível, composição (NMR online),…
 
 ## UMI-266 · FCCU Dataset (ML-PSE)
@@ -1044,7 +1044,7 @@ Eixo: Verticais de processo | Tipo: base | Técnica: Processo (refino) | Licenç
 Dataset de monitoramento de processo de uma unidade de craqueamento catalítico fluido (FCC) — dados de simulação pra avaliação de métodos de process monitoring/fault detection
 
 ## UMI-267 · OCx24
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / XRF | Licença: Creative Commons 4.0 (variante exata -- BY, BY-NC, etc -- nao especificada na fonte); pagi [triagem por outra IA] | Link: https://github.com/facebookresearch/fairchem (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / XRF | Licença: Creative Commons 4.0 (variante exata -- BY, BY-NC, etc -- nao especificada na fonte); pagi [triagem automática, não conferida] | Link: https://github.com/facebookresearch/fairchem (link conferido)
 X-ray fluorescence (XRF), X-ray diffraction (XRD), and electrochemical testing results of catalyst materials.
 
 ## UMI-268 · ORNL_AISD-Ex
@@ -1052,8 +1052,8 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: UV-Vis (calculado) 
 ORNL_AISD-Ex: dataset de predição química-quântica de espectros de absorção UV/Vis para 10.502.904 moléculas orgânicas (5 a 71 átomos pesados: C,N,O,F,S), calculado por TD-DFTB (50 estados excitados singleto por…
 
 ## UMI-269 · AdaptFerm - FTIR Bioprocess Monitoring
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR | Licença: Acesso aberto via Zenodo [triagem por outra IA] | Link: https://zenodo.org/records/14171429 (link conferido)
-Dados de espectroscopia FTIR para monitoramento de fermentação de ácido lático || Enriquecimento PP-19 Industrias_Verticais_Processo (2026-09-15/17): Espectroscopia FTIR para monitoramento com adaptação de domínio.…
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR | Licença: Acesso aberto via Zenodo [triagem automática, não conferida] | Link: https://zenodo.org/records/14171429 (link conferido)
+Dados de espectroscopia FTIR para monitoramento de fermentação de ácido lático — Espectroscopia FTIR para monitoramento com adaptação de domínio.…
 
 ## UMI-270 · Li-ion Battery Aging Datasets
 Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: não localizada — mas o repositório PCoE em si é domínio público (mesmo padrão já usado pra [não localizada] | Link: https://catalog.data.gov/dataset/li-ion-battery-aging-datasets (link conferido)
@@ -1064,7 +1064,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: MS | Licença: Poli
 espectros de massa (MS/MS) de referencia curados de multiplas fontes, usados para identificacao de compostos por comparacao espectral
 
 ## UMI-272 · Oxford Battery Degradation Dataset 1
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Open Database License (ODbL) 1.0 + Database Contents License (DbCL) 1.0 — share-alike [triagem por outra IA] | Link: https://ora.ox.ac.uk/objects/uuid:03ba4b01-cfed-46d3-9b1a-7d4a7bdf6fac (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Open Database License (ODbL) 1.0 + Database Contents License (DbCL) 1.0 — share-alike [triagem automática, não conferida] | Link: https://ora.ox.ac.uk/objects/uuid:03ba4b01-cfed-46d3-9b1a-7d4a7bdf6fac (link conferido)
 Dados de envelhecimento de 8 células de íon-lítio (pouch cells), ciclagem em câmara térmica 40°C, perfil de carga CC-CV + descarga Artemis urbano
 
 ## UMI-273 · CELLO / Battery Manufacturing Datasets — NREL
@@ -1072,39 +1072,39 @@ Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Licen�
 Modelos energéticos taxa defeitos tempo ciclo parâmetros processo por etapa; dados agregados linhas piloto públicas || Enriquecimento (PP-19, 2026-09-17): CELLO (NREL): modelos/código pra analisar fabricação de célula…
 
 ## UMI-274 · MIMII Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA 4.0 (Hitachi, Zenodo) [triagem por outra IA] | Link: https://zenodo.org/records/3384388 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA 4.0 (Hitachi, Zenodo) [triagem automática, não conferida] | Link: https://zenodo.org/records/3384388 (link conferido)
 Detecção de anomalias por áudio | Bombas, válvulas, fans, slide rails | Áudio, espectrogramas
 
 ## UMI-275 · Additional TEP Data for Anomaly Detection Evaluation
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Aberto [triagem por outra IA] | Link: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Aberto [triagem automática, não conferida] | Link: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1 (link conferido)
 Extensão do TEP para avaliação de anomaly detection | Tennessee Eastman Process | 55 colunas (mesmas do TEP original)
 
 ## UMI-276 · KIproBatt Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Zenodo: 'Other (Open)' — não é CC padrão [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.8418323 (link conferido)
-Processo e qualidade de células LIB, incluindo montagem, eletrólito e formação || Enriquecimento PP-19 Bloco 4 RODADA 1 (2026-09-18): KIproBatt Dataset (projeto financiado pelo BMBF alemao, grant 03XP0309A-C) —…
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Zenodo: 'Other (Open)' — não é CC padrão [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.8418323 (link conferido)
+Processo e qualidade de células LIB, incluindo montagem, eletrólito e formação — KIproBatt Dataset (projeto financiado pelo BMBF alemao, grant 03XP0309A-C) —…
 
 ## UMI-277 · CSB — Chemical Incident Reports
-Eixo: Compliance e segurança | Tipo: base | Técnica: Segurança (incidentes) | Licença: Domínio público — documento federal dos EUA (CSB / DOT ROSA P) [triagem por outra IA] | Link: https://rosap.ntl.bts.gov/view/dot/80622 (link conferido)
+Eixo: Compliance e segurança | Tipo: base | Técnica: Segurança (incidentes) | Licença: Domínio público — documento federal dos EUA (CSB / DOT ROSA P) [triagem automática, não conferida] | Link: https://rosap.ntl.bts.gov/view/dot/80622 (link conferido)
 Compilações periódicas de resumos e causas prováveis de acidentes químicos reportados sob a Accidental Release Reporting Rule da CSB (em vigor desde março/2020) — Vol. 1: 26 incidentes (2020–2023); Vol. 2: março/2025.…
 
 ## UMI-278 · DTDL — Digital Twins Definition Language
-Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologias (DTDL / AAS) | Licença: MIT SPDX: MIT [triagem por outra IA] | Link: https://github.com/Azure/opendigitaltwins-dtdl;https://learn.microsoft.com/en-us/azure/digital-twins/concepts-models (link conferido)
+Eixo: Fundação semântica | Tipo: norma | Técnica: Ontologias (DTDL / AAS) | Licença: MIT SPDX: MIT [triagem automática, não conferida] | Link: https://github.com/Azure/opendigitaltwins-dtdl;https://learn.microsoft.com/en-us/azure/digital-twins/concepts-models (link conferido)
 Linguagem padrão gêmeos digitais + > 100 ontologias prontas; conversão oficial bidirecional AAS disponível
 
 ## UMI-279 · BaSyx PDF-to-AAS
-Eixo: Fundação semântica | Tipo: ferramenta | Técnica: AAS (conversão de PDF) | Licença: MIT; documentos processados dependem da origem / OK condicionado [triagem por outra IA] | Link: https://github.com/eclipse-basyx/basyx-pdf-to-aas (link conferido)
+Eixo: Fundação semântica | Tipo: ferramenta | Técnica: AAS (conversão de PDF) | Licença: MIT; documentos processados dependem da origem / OK condicionado [triagem automática, não conferida] | Link: https://github.com/eclipse-basyx/basyx-pdf-to-aas (link conferido)
 Conversão de PDFs técnicos para AAS
 
 ## UMI-280 · Co-hidropirólise analítica (Py-GC-MS) de biomassa com polietileno
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: GCMS (Py-GC-MS) | Licença: CC BY 4.0 (padrão da revista Data in Brief para o artigo + dataset associado) [triagem por outra IA] | Link: https://data.mendeley.com/datasets/6xb48vg9rb/3 (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: GCMS (Py-GC-MS) | Licença: CC BY 4.0 (padrão da revista Data in Brief para o artigo + dataset associado) [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/6xb48vg9rb/3 (link conferido)
 Dados de co-hidropirólise analítica (Py-GC-MS) de biomassa (carvalho chileno) com polietileno HDPE/LDPE, sob condições catalíticas e não-catalíticas — arquivos brutos TurboMass + tabelas processadas + caracterização de…
 
 ## UMI-281 · OQMD — Open Quantum Materials Database
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: CONFIRMADO CC-BY 4.0 pela propria pagina oqmd.org, sem ambiguidade [triagem por outra IA] | Link: https://oqmd.org/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | Licença: CONFIRMADO CC-BY 4.0 pela propria pagina oqmd.org, sem ambiguidade [triagem automática, não conferida] | Link: https://oqmd.org/ (link conferido)
 dft estabilidade de fases
 
 ## UMI-282 · OpenCrystalData
-Eixo: Verticais de processo | Tipo: base | Técnica: Farmacêutica (cristalização) | Licença: Acesso aberto via Kaggle (inferido) [triagem por outra IA] | Link: https://www.kaggle.com/opencrystaldata/datasets (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Farmacêutica (cristalização) | Licença: Acesso aberto via Kaggle (inferido) [triagem automática, não conferida] | Link: https://www.kaggle.com/opencrystaldata/datasets (link conferido)
 Banco de imagens de cristalização para PAT
 
 ## UMI-283 · PID2Graph
@@ -1212,7 +1212,7 @@ Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Dispersão e QRA | 
 Dispersão atmosférica de liberações gasosas; QRA.
 
 ## UMI-309 · process-risk-consequence-toolkit
-Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Risco de processo | Licença: Apache-2.0 (segundo o relatório; não verificado) [triagem por outra IA] | Link: https://github.com/lyullee/process-risk-consequence-toolkit (endereço proposto por busca externa, ainda não aberto)
+Eixo: Compliance e segurança | Tipo: ferramenta | Técnica: Risco de processo | Licença: Apache-2.0 (segundo o relatório; não verificado) [triagem automática, não conferida] | Link: https://github.com/lyullee/process-risk-consequence-toolkit (endereço proposto por busca externa, ainda não aberto)
 Toolkit com 23 cálculos de risco: source screening, dispersão passiva, fogo, explosão, exposição normalizada.
 
 ## UMI-310 · Hyram
@@ -1788,103 +1788,103 @@ Eixo: Termodinâmica e Propriedades | Tipo: ferramenta | Técnica: Termodinâmic
 Citado na matriz de linguagens como Maple, cat. 2 (principal): Cálculos simbólicos e numéricos; Maple, cat. 3 (principal): Modelagem de cinética e reatores; Maple, cat. 14 (principal): Prototipagem matemática.
 
 ## UMI-455 · CBM Naval Propulsion Plants UCI
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://archive.ics.uci.edu/ml/datasets/condition+based+maintenance+of+naval+propulsion+plants (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/ml/datasets/condition+based+maintenance+of+naval+propulsion+plants (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-456 · DATED Centrifugal Compressors
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (Creative Commons Attribution), confirmado literalmente na página Zenodo oficial [triagem por outra IA] | Link: https://zenodo.org/records/8200792 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (Creative Commons Attribution), confirmado literalmente na página Zenodo oficial [triagem automática, não conferida] | Link: https://zenodo.org/records/8200792 (link conferido)
 Compressor (curva head-vazão)
 
 ## UMI-457 · FABEST HCF Competition / Database
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.20967342 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.20967342 (link conferido)
 Fadiga (curvas S-N/vida)
 
 ## UMI-458 · DOE Gearbox Fault Diagnosis Data
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto [triagem por outra IA] | Link: https://data.openei.org/submissions/623 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto [triagem automática, não conferida] | Link: https://data.openei.org/submissions/623 (link conferido)
 Caixa de engrenagens
 
 ## UMI-459 · causRCA Causal Discovery Root Cause
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Apache-2.0 [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.15876410 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Apache-2.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.15876410 (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-460 · NREL Wind Turbine Gearbox Vibration
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto no catálogo v11; CC BY 4.0 segundo verificação web (data.gov, 02/11/2026) [triagem por outra IA] | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto no catálogo v11; CC BY 4.0 segundo verificação web (data.gov, 02/11/2026) [triagem automática, não conferida] | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets (link conferido)
 Turbina
 
 ## UMI-461 · MCC5-THU Motor Benchmark
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Aberto [triagem por outra IA] | Link: https://github.com/liuzy0708/MCC5-THU-Motor-Benchmark-Datasets (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Aberto [triagem automática, não conferida] | Link: https://github.com/liuzy0708/MCC5-THU-Motor-Benchmark-Datasets (link conferido)
 Motor elétrico/servo
 
 ## UMI-462 · APS Failure Scania Trucks
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 — padrão da plataforma UCI Machine Learning Repository [triagem por outra IA] | Link: https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 — padrão da plataforma UCI Machine Learning Repository [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-463 · NIST Robot Arm Position Accuracy Degradation
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Domínio Público (US Gov, NIST) — data.gov declara 'Public: This dataset is intended for pu [triagem por outra IA] | Link: https://www.nist.gov/el/intelligent-systems-division-73500/degradation-measurement-robot-arm-position-accuracy (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Domínio Público (US Gov, NIST) — data.gov declara 'Public: This dataset is intended for pu [triagem automática, não conferida] | Link: https://www.nist.gov/el/intelligent-systems-division-73500/degradation-measurement-robot-arm-position-accuracy (link conferido)
 Robô industrial (degradação/precisão)
 
 ## UMI-464 · RCSD-1YD Refinery Compressor
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY — texto literal confirmado na página oficial Zenodo ("The Creative Commons Attributi [triagem por outra IA] | Link: https://zenodo.org/records/14866092 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY — texto literal confirmado na página oficial Zenodo ("The Creative Commons Attributi [triagem automática, não conferida] | Link: https://zenodo.org/records/14866092 (link conferido)
 Compressor (curva head-vazão)
 
 ## UMI-465 · Robot Execution Failures UCI
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Creative Commons Attribution 4.0 International (CC BY 4.0) [triagem por outra IA] | Link: https://archive.ics.uci.edu/dataset/138/robot+execution+failures (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: Creative Commons Attribution 4.0 International (CC BY 4.0) [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/dataset/138/robot+execution+failures (link conferido)
 Robô industrial (degradação/precisão)
 
 ## UMI-466 · EAHE-D earth-to-air heat exchanger
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://zenodo.org/records/12820831 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://zenodo.org/records/12820831 (link conferido)
 Trocador de calor (NTU)
 
 ## UMI-467 · Ultrasonic Flowmeter Diagnostics UCI
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://archive.ics.uci.edu/ml/datasets/Ultrasonic+flowmeter+diagnostics (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/ml/datasets/Ultrasonic+flowmeter+diagnostics (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-468 · MetroPT-3 Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (UCI) [triagem por outra IA] | Link: https://archive.ics.uci.edu/dataset/791/metropt+3+dataset (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY 4.0 (UCI) [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/dataset/791/metropt+3+dataset (link conferido)
 Compressor (curva head-vazão)
 
 ## UMI-469 · Combined Cycle Power Plant UCI
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 (UCI) [triagem por outra IA] | Link: https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 (UCI) [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant (link conferido)
 Turbina
 
 ## UMI-470 · SECOM Semiconductor Manufacturing
-Eixo: Verticais de processo | Tipo: base | Técnica: Semicondutores | Licença: CC BY 4.0 (UCI) [triagem por outra IA] | Link: https://archive.ics.uci.edu/ml/datasets/SECOM (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Semicondutores | Licença: CC BY 4.0 (UCI) [triagem automática, não conferida] | Link: https://archive.ics.uci.edu/ml/datasets/SECOM (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-471 · Lab-Scale Vibration Analysis
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: CC BY 4.0 (Zenodo) [triagem por outra IA] | Link: https://zenodo.org/record/7006575 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: CC BY 4.0 (Zenodo) [triagem automática, não conferida] | Link: https://zenodo.org/record/7006575 (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-472 · Simulated boiler data for fault detection and classification (Shohet, Kandil, McArthur — Ryerson University)
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY (política padrão de todo dataset Open Access do IEEE DataPort, confirmada em dataman [triagem por outra IA] | Link: https://ieee-dataport.org/open-access/simulated-boiler-data-fault-detection-and-classification (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY (política padrão de todo dataset Open Access do IEEE DataPort, confirmada em dataman [triagem automática, não conferida] | Link: https://ieee-dataport.org/open-access/simulated-boiler-data-fault-detection-and-classification (link conferido)
 Trocador de calor (NTU)
 
 ## UMI-473 · SCANIA Component X Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: aberta — CC BY 4.0 [triagem por outra IA] | Link: https://www.nature.com/articles/s41597-025-04802-6 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: aberta — CC BY 4.0 [triagem automática, não conferida] | Link: https://www.nature.com/articles/s41597-025-04802-6 (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-474 · COSTEP — Complete Open Simulink TEP
-Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Processo | Licença: MIT License - confirmada no arquivo LICENSE do repositório oficial (texto completo lido) [triagem por outra IA] | Link: https://github.com/ElsevierSoftwareX/SOFTX-D-24-00664 (link conferido)
+Eixo: Verticais de processo | Tipo: ferramenta | Técnica: Processo | Licença: MIT License - confirmada no arquivo LICENSE do repositório oficial (texto completo lido) [triagem automática, não conferida] | Link: https://github.com/ElsevierSoftwareX/SOFTX-D-24-00664 (link conferido)
 Tennessee Eastman (processo benchmark)
 
 ## UMI-475 · FEMTO-ST Bearing Dataset for RUL Prediction
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: "License: MIT" (dataset card + README, Hugging Face) [triagem por outra IA] | Link: https://huggingface.co/datasets/amgharr/femto-st_dataset (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: "License: MIT" (dataset card + README, Hugging Face) [triagem automática, não conferida] | Link: https://huggingface.co/datasets/amgharr/femto-st_dataset (link conferido)
 Degradação/RUL de rolamento
 
 ## UMI-476 · DiTEC-WDN - Water Distribution Network Dataset
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://github.com/DiTEC-project/DiTEC_WDN_dataset (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://github.com/DiTEC-project/DiTEC_WDN_dataset (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-477 · NLN-EMP - Netherlands Navy E-motor Pump Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0 1.0 Universal [triagem por outra IA] | Link: https://data.4tu.nl/datasets/2b61183e-c14f-4131-829b-cc4822c369d0/1 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0 1.0 Universal [triagem automática, não conferida] | Link: https://data.4tu.nl/datasets/2b61183e-c14f-4131-829b-cc4822c369d0/1 (link conferido)
 Bomba (curva H-Q, NPSH)
 
 ## UMI-478 · Reinartz 2021 — Extended TEP Reference Data (DTU)
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC0 — declarado no repositório institucional data.dtu.dk (DTU Data), conforme registrado p [triagem por outra IA] | Link: https://data.dtu.dk/articles/dataset/Tennessee_Eastman_Reference_Data_for_Fault-Detection_and_Decision_Support_Systems/13385936 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: CC0 — declarado no repositório institucional data.dtu.dk (DTU Data), conforme registrado p [triagem automática, não conferida] | Link: https://data.dtu.dk/articles/dataset/Tennessee_Eastman_Reference_Data_for_Fault-Detection_and_Decision_Support_Systems/13385936 (link conferido)
 Tennessee Eastman (processo benchmark)
 
 ## UMI-479 · VEGA Shrinkwrapper Run-to-Failure Data (inIT-OWL, Kaggle)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA [triagem por outra IA] | Link: https://kaggle.com/inIT-OWL/vega-shrinkwrapper-runtofailure-data (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC BY-SA [triagem automática, não conferida] | Link: https://kaggle.com/inIT-OWL/vega-shrinkwrapper-runtofailure-data (link conferido)
 Falha/degradação de equipamento (dados)
 
 ## UMI-480 · NAB — Numenta Anomaly Benchmark
@@ -1892,23 +1892,23 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licenç
 Anomalia em série temporal
 
 ## UMI-481 · NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset (clássico / FD001-FD004)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0: Public Domain / U.S. Government Works [triagem por outra IA] | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0: Public Domain / U.S. Government Works [triagem automática, não conferida] | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan (link conferido)
 RUL de turbomáquina
 
 ## UMI-482 · NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset (v2 / Turbofan-2)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0: Public Domain / U.S. Government Works [triagem por outra IA] | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan-2 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: PHM | Licença: CC0: Public Domain / U.S. Government Works [triagem automática, não conferida] | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan-2 (link conferido)
 RUL de turbomáquina
 
 ## UMI-483 · IMS Bearings Dataset (NASA Open Data Portal / PCoE)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: U.S. Government Works — domínio público (usa.gov/government-works) [triagem por outra IA] | Link: https://data.nasa.gov/dataset/ims-bearings (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: U.S. Government Works — domínio público (usa.gov/government-works) [triagem automática, não conferida] | Link: https://data.nasa.gov/dataset/ims-bearings (link conferido)
 Degradação/RUL de rolamento
 
 ## UMI-484 · Heat Exchanger Dataset Parametric Study (Kaggle, DWSIM)
-Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: MIT [triagem por outra IA] | Link: https://www.kaggle.com/datasets/kuriangeorge/heat-exchanger-dataset-parametric-study (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Processo | Licença: MIT [triagem automática, não conferida] | Link: https://www.kaggle.com/datasets/kuriangeorge/heat-exchanger-dataset-parametric-study (link conferido)
 Trocador de calor (NTU)
 
 ## UMI-485 · Paper Machine Condition Monitoring Dataset
-Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Acesso aberto (Research Data Sweden) [triagem por outra IA] | Link: https://doi.org/10.5878/hafd-ms27 (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Acesso aberto (Research Data Sweden) [triagem automática, não conferida] | Link: https://doi.org/10.5878/hafd-ms27 (link conferido)
 Fonte do catálogo v11 (tipo: Artigo/Metodologia)
 
 ## UMI-486 · ReliabilityCalc
@@ -1916,11 +1916,11 @@ Eixo: Sem eixo (a definir) | Tipo: ferramenta | Técnica: Falha/degradação de 
 Fonte do catálogo v11 (tipo: Software/Ferramenta)
 
 ## UMI-487 · Valmet Machine and Product Manuals
-Eixo: Sem eixo (a definir) | Tipo: outro | Técnica: Válvula de controle (Cv/curva) | Licença: Aberto [triagem por outra IA] | Link: https://www.valmet.com/manuals/ (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: outro | Técnica: Válvula de controle (Cv/curva) | Licença: Aberto [triagem automática, não conferida] | Link: https://www.valmet.com/manuals/ (link conferido)
 Fonte do catálogo v11 (tipo: Artigo/Metodologia)
 
 ## UMI-488 · Valmet Flow Control Valves Hub
-Eixo: Sem eixo (a definir) | Tipo: ferramenta | Técnica: Válvula de controle (Cv/curva) | Licença: Aberto [triagem por outra IA] | Link: https://www.valmet.com/flowcontrol/valves/ (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: ferramenta | Técnica: Válvula de controle (Cv/curva) | Licença: Aberto [triagem automática, não conferida] | Link: https://www.valmet.com/flowcontrol/valves/ (link conferido)
 Fonte do catálogo v11 (tipo: Software/Ferramenta)
 
 ## UMI-489 · Fisher CAD Configurator (Emerson)
@@ -1932,19 +1932,19 @@ Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Espectroscopia (FT-IR/Raman/
 Fonte do catálogo v11 (tipo: Repositório agregador)
 
 ## UMI-491 · FailureSensorIQ (IBM Research)
-Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Apache License 2.0 (confirmada em texto literal no README do dataset) [triagem por outra IA] | Link: https://huggingface.co/datasets/ibm-research/FailureSensorIQ (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Apache License 2.0 (confirmada em texto literal no README do dataset) [triagem automática, não conferida] | Link: https://huggingface.co/datasets/ibm-research/FailureSensorIQ (link conferido)
 Fonte do catálogo v11 (tipo: Artigo/Metodologia)
 
 ## UMI-492 · PHM Society Public Data Sets
-Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem por outra IA] | Link: https://phmsociety.org/public-data-sets/ (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem automática, não conferida] | Link: https://phmsociety.org/public-data-sets/ (link conferido)
 Fonte do catálogo v11 (tipo: Repositório agregador)
 
 ## UMI-493 · Vibration Signals of Different Fault Conditions
-Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://zenodo.org/records/14388093 (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://zenodo.org/records/14388093 (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-494 · Hybrid Thermodynamic and Machine Learning Optimization of Plate Heat Exchanger Performance for Brewery Cooling Systems in Uganda
-Eixo: Sem eixo (a definir) | Tipo: artigo | Técnica: Trocador de calor (NTU) | Licença: CC BY 4.0 (via política editorial do periódico Open Research Africa — CC BY por regra edit [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.17154403 (link conferido)
+Eixo: Sem eixo (a definir) | Tipo: artigo | Técnica: Trocador de calor (NTU) | Licença: CC BY 4.0 (via política editorial do periódico Open Research Africa — CC BY por regra edit [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.17154403 (link conferido)
 Fonte do catálogo v11 (tipo: Dataset operacional (dados reais))
 
 ## UMI-495 · Dataset for publication: Heat Exchanger Design Framework for Particle-Contaminated Waste Heat
@@ -1952,7 +1952,7 @@ Eixo: Sem eixo (a definir) | Tipo: base | Técnica: Trocador de calor (NTU) | Li
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-496 · Large Industrial Pump Maintenance Dataset
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: MIT [triagem por outra IA] | Link: https://www.kaggle.com/datasets/selonamaris/large-industrial-pump-maintenance-dataset (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: MIT [triagem automática, não conferida] | Link: https://www.kaggle.com/datasets/selonamaris/large-industrial-pump-maintenance-dataset (link conferido)
 Tabular 20k bombas; parece sintético; sem curvas H-Q
 
 ## UMI-497 · Sensor-Based Monitoring Data - Centrifugal Pumps
@@ -1964,19 +1964,19 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) |
 NLN-EMP: muitas falhas + vibração/corrente; sem curvas H-Q
 
 ## UMI-499 · Centrifugal Pump Multi-Fault Vibration Dataset (Long-Tailed)
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: Aberto [triagem por outra IA] | Link: https://data.mendeley.com/datasets/63gjxpn7s6 (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: Aberto [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/63gjxpn7s6 (link conferido)
 Vibração multi-fault/compound; sem hidráulica H-Q
 
 ## UMI-500 · Water Pump RUL
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC0 [triagem por outra IA] | Link: https://www.kaggle.com/datasets/anseldsouza/water-pump-rul-predictive-maintenance (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC0 [triagem automática, não conferida] | Link: https://www.kaggle.com/datasets/anseldsouza/water-pump-rul-predictive-maintenance (link conferido)
 52 sensores + RUL; clássico PdM; sem curvas características
 
 ## UMI-501 · PHM 2009 Gearbox Fault Detection
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem por outra IA] | Link: https://c3.ndc.nasa.gov/dashlink/resources/997/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem automática, não conferida] | Link: https://c3.ndc.nasa.gov/dashlink/resources/997/ (link conferido)
 Benchmark clássico 560 runs; multi-componente
 
 ## UMI-502 · PHM 2026 Gear Spall Damage Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem por outra IA] | Link: https://data.phmsociety.org/phm-north-america-2026-conference-data-challenge/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Caixa de engrenagens | Licença: Aberto [triagem automática, não conferida] | Link: https://data.phmsociety.org/phm-north-america-2026-conference-data-challenge/ (link conferido)
 Challenge 2026: spall damage + imagens no treino; vida acelerada
 
 ## UMI-503 · Baker Hughes - Reciprocating Compressors / Centrifugal & Axial Compressors
@@ -1992,7 +1992,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-va
 Dados de performance de compressores de pistão
 
 ## UMI-506 · Air Compressor Dataset Repository
-Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-vazão) | Licença: Aberto [triagem por outra IA] | Link: https://iitk.ac.in/iil/datasets/ (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-vazão) | Licença: Aberto [triagem automática, não conferida] | Link: https://iitk.ac.in/iil/datasets/ (link conferido)
 Repositório; conteúdo específico a confirmar
 
 ## UMI-507 · Ingersoll Rand - pagina de produto (ex. Sierra Oil-Free)
@@ -2008,7 +2008,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Compressor (curva head-va
 Specification sheets comerciais
 
 ## UMI-510 · NASA Prognostics Data Repository - IMS Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem por outra IA] | Link: https://data.phmsociety.org/nasa/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem automática, não conferida] | Link: https://data.phmsociety.org/nasa/ (link conferido)
 Fonte do catálogo v11 (tipo: Base de dados institucional/governamental)
 
 ## UMI-511 · Bearing 6213 Norm/OR Dataset
@@ -2028,7 +2028,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Mendeley velocidade ampla
 
 ## UMI-515 · XJTU-SY Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem por outra IA] | Link: https://www.indatlas.com/benchmarks/xjtu-sy-bearing-dataset/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem automática, não conferida] | Link: https://www.indatlas.com/benchmarks/xjtu-sy-bearing-dataset/ (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-516 · Paderborn University Bearing Dataset
@@ -2036,11 +2036,11 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Corrente+vibração; danos artificiais e reais; CC BY-NC
 
 ## UMI-517 · KAIST Bearing Datasets
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY (artigo; confirmar no Mendeley) [triagem por outra IA] | Link: https://data.mendeley.com/datasets/5hcdd3tdvb/6 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY (artigo; confirmar no Mendeley) [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/5hcdd3tdvb/6 (link conferido)
 URL genérica Mendeley; ID específico a confirmar
 
 ## UMI-518 · UNSW Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem por outra IA] | Link: https://data.mendeley.com/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem automática, não conferida] | Link: https://data.mendeley.com/ (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-519 · Awesome Bearing Datasets (Curadoria)
@@ -2064,7 +2064,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Mesmo Paderborn (duplicata src_ind_023)
 
 ## UMI-524 · UNSW Bearing Dataset (Run-to-Failure)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem por outra IA] | Link: https://data.mendeley.com/datasets/h4df4mgrfb/3 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/h4df4mgrfb/3 (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-525 · Acoustic Emission Bearing Fault Dataset (Kaggle)
@@ -2092,7 +2092,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Industrial real pulp mill
 
 ## UMI-531 · UdS Bearing Dataset (Saarland University)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://doi.org/10.3390/data10050077 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.3390/data10050077 (link conferido)
 Página genérica; confirmar dataset
 
 ## UMI-532 · ZeMA Electromechanical Axis (EA) Dataset
@@ -2104,7 +2104,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Ondas guiadas (mais estrutural)
 
 ## UMI-534 · NASA FEMTO/PRONOSTIA Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto (NASA) [triagem por outra IA] | Link: https://phm-datasets.s3.amazonaws.com/NASA/10.+FEMTO+Bearing.zip (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto (NASA) [triagem automática, não conferida] | Link: https://phm-datasets.s3.amazonaws.com/NASA/10.+FEMTO+Bearing.zip (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-535 · CWRU Bearing Dataset (Zenodo - Corrected & Cleaned)
@@ -2112,7 +2112,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 CWRU versão limpa
 
 ## UMI-536 · XJTU-SY Bearing Dataset (Run-to-Failure)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem por outra IA] | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: Aberto [triagem automática, não conferida] | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-537 · Shaft Angular Misalignment Dataset
@@ -2128,7 +2128,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Órbitas de eixo
 
 ## UMI-540 · NeqSim - Reliability Data Sources
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: aberta — MIT License [triagem por outra IA] | Link: https://equinor.github.io/neqsim/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: aberta — MIT License [triagem automática, não conferida] | Link: https://equinor.github.io/neqsim/ (link conferido)
 Fontes de dados de confiabilidade (Equinor); não dataset único baixável
 
 ## UMI-541 · GIDEP (Government-Industry Data Exchange Program)
@@ -2156,23 +2156,23 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degrada
 Séries de sensores industriais com labels de eventos operacionais
 
 ## UMI-547 · Rotating Electromechanical System Dataset (Nature Sci Data)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem por outra IA] | Link: https://www.nature.com/articles/s41597-026-07224-0 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem automática, não conferida] | Link: https://www.nature.com/articles/s41597-026-07224-0 (link conferido)
 Sistema eletromecânico rotativo (Nature Sci Data)
 
 ## UMI-548 · PRONTO Heterogeneous Benchmark Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY 4.0 [triagem por outra IA] | Link: https://doi.org/10.5281/zenodo.1341583 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.1341583 (link conferido)
 URL genérica Zenodo; PRONTO é benchmark conhecido de processo
 
 ## UMI-549 · Intel Lab Data (Sensor Network)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem por outra IA] | Link: https://db.csail.mit.edu/labdata/labdata.html (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem automática, não conferida] | Link: https://db.csail.mit.edu/labdata/labdata.html (link conferido)
 Rede de sensores de laboratório Intel; não falha de equipamento industrial
 
 ## UMI-550 · Plant Fault Detection Dataset (70 Industrial Sites)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem por outra IA] | Link: https://phmsociety.org/conference/annual-conference-of-the-phm-society/ (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: Aberto [triagem automática, não conferida] | Link: https://phmsociety.org/conference/annual-conference-of-the-phm-society/ (link conferido)
 Menção PHM Society; confirmar dataset específico de 70 sites
 
 ## UMI-551 · One Year Industrial Component Degradation (Cutting Blade / Vega Shrink-wrapper)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY-SA 3.0 — declarado na página Kaggle [triagem por outra IA] | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Falha/degradação de equipamento (dados) | Licença: CC BY-SA 3.0 — declarado na página Kaggle [triagem automática, não conferida] | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation (link conferido)
 1 ano degradação componente industrial (lâmina de corte) – inIT-OWL
 
 ## UMI-552 · Industrial Equipment Maintenance Data
@@ -2204,7 +2204,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Malha de cont
 Dados reais SISO de malhas de controle óleo&gás
 
 ## UMI-559 · Tennessee Eastman Process (TEP) Simulation Dataset
-Eixo: Digital Twin & Processo | Tipo: base | Técnica: Tennessee Eastman (processo benchmark) | Licença: Aberto [triagem por outra IA] | Link: https://github.com/camaramm/tennessee-eastman-profBraatz (link conferido)
+Eixo: Digital Twin & Processo | Tipo: base | Técnica: Tennessee Eastman (processo benchmark) | Licença: Aberto [triagem automática, não conferida] | Link: https://github.com/camaramm/tennessee-eastman-profBraatz (link conferido)
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-560 · Energy Institute (Heat Exchangers)
@@ -2212,7 +2212,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) |
 Instituto de energia; publicações/normas, não dataset baixável
 
 ## UMI-561 · Heat Exchanger Fouling EIS Dataset
-Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: CC BY 4.0 (nao verificado no registro; acesso ao proprio dataset requer solicitacao) [triagem por outra IA] | Link: https://rodare.hzdr.de/record/3101 (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: CC BY 4.0 (nao verificado no registro; acesso ao proprio dataset requer solicitacao) [triagem automática, não conferida] | Link: https://rodare.hzdr.de/record/3101 (link conferido)
 Incrustação de trocador via EIS (espectroscopia de impedância)
 
 ## UMI-562 · Valve Plate Fault Prediction Dataset (Piston Pump)
@@ -2224,7 +2224,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) |
 RUL de incrustação de trocador de calor (paper PHM)
 
 ## UMI-564 · ML-Turbulence Modelling for Heat Exchangers Dataset
-Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: CC BY-NC-SA 4.0 (dados) — 'licensed by TOFFEEAM LIMITED under CC BY-NC-SA 4.0'; código sob [triagem por outra IA] | Link: https://github.com/TOffeeAM/ml-turbulence-modelling (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Trocador de calor (NTU) | Licença: CC BY-NC-SA 4.0 (dados) — 'licensed by TOFFEEAM LIMITED under CC BY-NC-SA 4.0'; código sob [triagem automática, não conferida] | Link: https://github.com/TOffeeAM/ml-turbulence-modelling (link conferido)
 Modelagem de turbulência ML para trocadores; código/dados de exemplo
 
 ## UMI-565 · Samson VDI 3805 Data Exchange
@@ -2240,7 +2240,7 @@ Eixo: Simulação de Processo | Tipo: outro | Técnica: Válvula de controle (Cv
 Fichas técnicas de válvulas Emerson
 
 ## UMI-568 · DAMADICS Actuator Benchmark (Lublin Sugar Factory)
-Eixo: Simulação de Processo | Tipo: base | Técnica: Válvula de controle (Cv/curva) | Licença: Open (benchmark) [triagem por outra IA] | Link: https://iair.mchtr.pw.edu.pl/Damadics (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Válvula de controle (Cv/curva) | Licença: Open (benchmark) [triagem automática, não conferida] | Link: https://iair.mchtr.pw.edu.pl/Damadics (link conferido)
 Benchmark clássico de atuador/válvula (açúcar Lublin); falhas reais + simuladas
 
 ## UMI-569 · SISO Viewer (GIMSCOP/UFRGS)
