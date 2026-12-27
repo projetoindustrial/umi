@@ -107,7 +107,7 @@ const ROT={auto:'Funcionam sozinhas',ferramenta:'Ferramentas',base:'Bases e data
 const MARCA={u:'Usar',v:'Ver depois',d:'Descartadas','-':'Sem marca'};
 const MK=[['u','Usar','★'],['v','Ver depois','◔'],['d','Descartar','✕']];
 /* Selo de licença (D1): rótulo, cor e símbolo. Texto sempre junto da cor. */
-const LC={verificada:['verificada na fonte','g','✓','Licença lida na fonte'],triagem:['triagem por outra IA','w','?','Licença trazida pela planilha ou por outra IA; ninguém leu o LICENSE na fonte.'],
+const LC={verificada:['verificada na fonte','g','✓','Licença lida na fonte'],triagem:['triagem automática, não conferida','w','?','Licença informada na triagem inicial; ninguém leu o LICENSE na fonte.'],
  a_confirmar:['a confirmar','w','?','Licença ainda não confirmada; ler o LICENSE ao integrar.'],restrita:['restrita','b','✕','A planilha indica restrição ou licença comercial; não foi lida na fonte.'],
  sem_fonte:['sem fonte','b','✕','A fonte não abriu quando foi conferida; a licença não pôde ser lida.'],nao_localizada:['não localizada','w','?','Licença não localizada nas buscas anteriores.'],varia:['varia','w','?','A licença varia conforme o item ou o componente.']};
 const $=s=>document.querySelector(s),ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
@@ -210,7 +210,7 @@ function sobre(){const m=$('#mp');m.innerHTML='';$('#stt').hidden=true;const w=e
   e('p','','Catálogo de consulta e triagem de ferramentas técnicas abertas, bases de dados e normas de engenharia de processos, materiais e dados industriais. Reúne '+D.length+' itens em '+new Set(D.map(o=>o.e)).size+' eixos: '+ct('ferramenta')+' ferramentas, '+ct('base')+' bases de dados, '+ct('norma')+' normas, '+ct('artigo')+' artigos, '+ct('outro')+' de outros tipos e '+ct('citado')+' referências citadas (aparecem só em “Citadas”, fora da contagem de ferramentas) e '+ct('incompleta')+' fichas incompletas (só em “Incompletas”). Não é uma plataforma: serve para chegar a uma lista curta de opções.'),
   H('Como os itens foram classificados'),
   e('p','','Eixo e tipo vêm de regras de palavras-chave aplicadas ao texto da planilha UMI, com revisão parcial. São propostas de classificação, não verificadas nas fontes.'),
-  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL foi triada por busca de outra IA. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não contam como "funciona sozinha".')]:[]),
+  ...(D.some(o=>o.g==='f')?[H('Camada de fontes de dados'),e('p','',D.filter(o=>o.g==='f').length+' itens vêm da inspeção de 1.202 fontes de dados (os que já existiam no UMI ou se repetiam não entram duas vezes). O tipo e o eixo são heurísticos; a descrição vem do conhecimento do modelo que fez a inspeção, sem abrir as páginas; parte da licença e da URL veio de uma busca automatizada. Nada foi lido na fonte: a licença desses itens é, no máximo, triagem. Eles não contam como "funciona sozinha".')]:[]),
   H('O que é "funciona sozinha"'),
   e('p','','Funciona sozinha é o item sem dependência de outro programa escrita na descrição da planilha ('+D.filter(auto).length+' de '+D.length+' itens). Isso não garante que a ferramenta rode sozinha. Na ficha você pode corrigir a marca neste aparelho.'),
   H('Selos de licença'),
