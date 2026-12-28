@@ -234,7 +234,7 @@ function chips(){const w=$('#fc'),had=w.contains(document.activeElement);w.inner
 function status(n,res){const s=$('#stt'),lab=ROT[st.t]||'Todas';if(view!=='map'||!(st.t!=='all'||nExtra()||st.q)){s.hidden=true;return}s.hidden=false;
  $('#stl').textContent=lab+' · '+n+' de '+D.length;$('#all').hidden=st.t==='all';chips();
  const f=res&&res.fix.length?'Busca com tolerância a erro de digitação: considerei '+res.fix.map(x=>'“'+x[1]+'”').join(', ')+' no lugar de '+res.fix.map(x=>'“'+x[0]+'”').join(', ')+'. ':'';
- $('#stn').textContent=f+(st.t==='auto'?'Funciona sozinha = a planilha não mostra dependência de outra ferramenta (proposta; não é confirmação).':'')}
+ $('#stn').textContent=f+(st.t==='auto'?'“Funciona sozinha” = no catálogo não aparece dependência de outra ferramenta (indicação automática — confira na fonte).':'')}
 const TIPO={ferramenta:'ferramenta',base:'base/dataset',norma:'norma/padrão',artigo:'artigo/método',outro:'outro',citado:'referência citada',incompleta:'ficha incompleta'};
 function dc(o){let d=(o.d||'').trim();if(/^Não identificado/.test(d)||/descrição não verificada/.test(d))return 'Ficha incompleta: descrição ainda não verificada.';return d.replace(/^Citado na matriz de linguagens como ([^,]+), cat\. \d+ \((?:principal|secundário)\): ?/,'Em $1: ').replace(/;[^;]*cat\. \d+ \((?:principal|secundário)\):.*$/,'')}
 function linha(o){const b=e('button','n ln'+(auto(o)?' a':''));b.type='button';b.dataset.i=o.i;const t=e('div','lt');t.append(e('b','',o.n),e('small','',(auto(o)?'funciona sozinha · ':'')+o.e+' · '+TIPO[tp(o)]));const x=dc(o);if(x)t.append(e('small','dx',x));b.append(t);badge(b,o);
@@ -256,7 +256,7 @@ function tarefas(m){const w=e('section','tkw'),g=e('div','tkg');w.append(e('h2',
   ['Preciso de uma base de dados','Filtro: bases e datasets',()=>{st.t='base';draw()},'t3'],['Verificar licença','Filtro: estado da licença de cada item',()=>{st.t='all';draw();abrirF('lc:verificada')},'t4'],
   ['Achar uma norma','Filtro: normas e padrões',()=>{st.t='norma';draw()},'t5'],['Aprender com simuladores','Abre o site Laboratórios Virtuais',()=>window.open('https://projetoindustrial.github.io/laboratorios-virtuais/','_blank','noopener'),'t6']]
  .forEach(([t,s,fn,k])=>{const b=e('button','tk');b.type='button';b.dataset.k=k;b.append(e('b','',t),e('span','',s));b.onclick=fn;g.append(b)});
- w.append(g,e('div','nt','Atalhos por tarefa. Qual receita ou filtro serve para cada tarefa é proposta, não verificada.'));m.append(w)}
+ w.append(g,e('div','nt','Atalhos por tarefa. (sugestões automáticas — confira se fazem sentido para o seu caso).'));m.append(w)}
 function vazio(m,res){const d=e('div','empty');
  if(res&&!res.r.length)d.append(e('p','','Nada encontrado para “'+st.q+'”. Tente uma palavra mais curta, outra grafia ou o ID (UMI-123).'));
  else{d.append(e('p','','Nada com esses filtros.'+(res?' A busca acha '+res.r.length+(res.r.length===1?' item':' itens')+' fora deles.':'')));const b=e('button','lk','Limpar filtros');b.type='button';b.onclick=limparTudo;d.append(b)}m.append(d)}
