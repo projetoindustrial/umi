@@ -713,7 +713,7 @@ Simulação multifísica de plasticidade cristalina (Düsseldorf Advanced Materi
 
 ## UMI-183 · CIPHER
 Eixo: Digital Twin & Processo | Tipo: ferramenta | Técnica: Candidato lateral (bloco B) | Licença: MIT (triagem LLM externa 02/11/2026; confiança MEDIA; LICENSE não lido) [triagem automática, não conferida] | Link: https://github.com/LightForm-group/matflow-cipher (link conferido)
-Verificar licença do código Fortran principal
+Licença do código principal a confirmar
 
 ## UMI-184 · DiMAT Project
 Eixo: Sem eixo (a definir) | Tipo: outro | Técnica: Candidato lateral (bloco B) | Licença: Licença por componente; não localizada como produto único (busca encerrada 02/11/2026; não [não localizada] | Link: https://dimat-project.eu/ (link conferido)
@@ -1273,7 +1273,7 @@ DLL .NET/COM que expõe o motor termodinâmico do DWSIM.
 
 ## UMI-325 · Chemical 2.0
 Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Cinética e eletroquímica | Licença: BSD-3-Clause (verificado: LICENSE lido via API do GitHub em 01/12/2026) [verificada na fonte] | Link: https://github.com/MarekMatejak/Chemical (endereço proposto por busca externa, ainda não aberto)
-Biblioteca Modelica de processos químicos e eletroquímicos (release 2025-09-06 segundo o relatório).
+Biblioteca Modelica de processos químicos e eletroquímicos (release 2025-09-06).
 
 ## UMI-326 · OpenProc
 Eixo: Simulação de Processo | Tipo: ferramenta | Técnica: Simulação dinâmica | Licença: A confirmar (só relatório) [a confirmar] | Link: — (sem página própria (proposta))
