@@ -1800,7 +1800,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Integridade |
 Fadiga (curvas S-N/vida)
 
 ## UMI-458 · DOE Gearbox Fault Diagnosis Data
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: Aberto [triagem automática, não conferida] | Link: https://data.openei.org/submissions/623 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Vibracional | Licença: CC BY 4.0 (metadado data.gov) [triagem automática, não conferida] | Link: https://data.openei.org/submissions/623 (link conferido)
 Caixa de engrenagens
 
 ## UMI-459 · causRCA Causal Discovery Root Cause
@@ -2044,7 +2044,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-519 · Awesome Bearing Datasets (Curadoria)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://github.com/VictorBauler/awesome-bearing-dataset (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: MIT (licença do repositório; pode não cobrir os dados) [triagem automática, não conferida] | Link: https://github.com/VictorBauler/awesome-bearing-dataset (link conferido)
 Índice/curadoria, não dataset próprio
 
 ## UMI-520 · XJTU-SY Bearing Datasets
