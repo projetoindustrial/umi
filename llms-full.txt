@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 557 itens em 20 eixos; licença verificada na fonte em 124. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 557 itens em 20 eixos; licença verificada na fonte em 127. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (124 itens). Dados de 05/12/2026.
+A licença só é firme se estiver "verificada na fonte" (127 itens). Dados de 05/12/2026.
 
 
 # Todos os itens
@@ -984,7 +984,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD | Licença: CON
 mais de 520 mil estruturas cristalinas experimentais (organicas, inorganicas, metal-organicas e minerais) coletadas de artigos revisados por pares, dominio publico
 
 ## UMI-252 · IR-NMR Multimodal Dataset
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR / NMR | Licença: CC BY 4.0 [triagem automática, não conferida] | Link: https://doi.org/10.5281/zenodo.16417648 (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: FTIR / NMR | Licença: CDLA Permissive 2.0 [verificada na fonte] | Link: https://doi.org/10.5281/zenodo.16417648 (link conferido)
 USPTO-Spectra — espectros IR sintéticos para 177.461 moléculas extraídas de patentes (via dinâmica molecular + DFT + ML para predição de momento dipolar), mais deslocamentos químicos de RMN de ¹H/¹³C para um…
 
 ## UMI-253 · JARVIS-DFT
@@ -1016,7 +1016,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | L
 materiais inorganicos dft estabilidade superficies
 
 ## UMI-260 · Panasonic 18650PF Li-ion Battery Data
-Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: Creative Commons Attribution 4.0 International (CC BY 4.0) [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/wykht8y7tg/1 (link conferido)
+Eixo: Verticais de processo | Tipo: base | Técnica: Baterias | Licença: CC BY 4.0 [verificada na fonte] | Link: https://data.mendeley.com/datasets/wykht8y7tg/1 (link conferido)
 Dataset de degradação de bateria Li-ion (Mendeley Data, ~182 MB)
 
 ## UMI-261 · Battery Degradation Dataset
@@ -2096,7 +2096,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Página genérica; confirmar dataset
 
 ## UMI-532 · ZeMA Electromechanical Axis (EA) Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://doi.org/10.5281/zenodo.5185953 (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY 4.0 [verificada na fonte] | Link: https://doi.org/10.5281/zenodo.5185953 (link conferido)
 ZeMA EA Zenodo
 
 ## UMI-533 · Open Guided Waves (OGW) Dataset
