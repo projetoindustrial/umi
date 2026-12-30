@@ -1,6 +1,6 @@
 # Bancada Industrial
 
-> 557 itens em 20 eixos; licença verificada na fonte em 128. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+> 557 itens em 20 eixos; licença verificada na fonte em 133. Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
 
 Observação: o app também mostra uma camada de 971 fontes de dados (inspeção heurística, não verificada); ela não consta desta versão em texto.
 
@@ -14,7 +14,7 @@ Observação: o app também mostra uma camada de 971 fontes de dados (inspeção
 - [llms-full.txt](https://projetoindustrial.github.io/umi/llms-full.txt)
 
 ## Aviso
-A licença só é firme se estiver "verificada na fonte" (128 itens). Dados de 05/12/2026.
+A licença só é firme se estiver "verificada na fonte" (133 itens). Dados de 05/12/2026.
 
 
 # Todos os itens
@@ -584,7 +584,7 @@ Eixo: Compliance e segurança | Tipo: artigo | Técnica: Safety | Licença: Dom�
 Investigações de causa-raiz dos EUA; narrativa de falha.
 
 ## UMI-151 · eMARS
-Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: Dados públicos UE [triagem automática, não conferida] | Link: https://industry.eea.europa.eu/seveso/accidents (link conferido)
+Eixo: Compliance e segurança | Tipo: base | Técnica: Safety | Licença: CC BY (EEA, salvo indicação) [verificada na fonte] | Link: https://industry.eea.europa.eu/seveso/accidents (link conferido)
 Acidentes maiores (Diretiva Seveso); SafetyFlag alinhado à UE.
 
 ## UMI-152 · MVTec AD
@@ -992,7 +992,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Materiais (DFT) | L
 propriedades computadas por DFT (eletronicas, elasticas, opticas) de materiais na infraestrutura JARVIS do NIST, com ferramentas de codigo aberto (jarvis-tools, MIT)
 
 ## UMI-254 · HTEM DB
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / UV-Vis | Licença: Aberto [triagem automática, não conferida] | Link: https://htem.nrel.gov/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD / UV-Vis | Licença: CC BY 4.0 [verificada na fonte] | Link: https://htem.nrel.gov/ (link conferido)
 Propriedades de thin films | Óxidos, nitretos, sulfetos, intermetálicos | Composição, estrutura, óptica, elétrica || Enriquecimento (PP-19, 2026-09-17): HTEM DB (NREL): base experimental de materiais de alto…
 
 ## UMI-255 · NMRShiftDB
@@ -1964,7 +1964,7 @@ Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) |
 NLN-EMP: muitas falhas + vibração/corrente; sem curvas H-Q
 
 ## UMI-499 · Centrifugal Pump Multi-Fault Vibration Dataset (Long-Tailed)
-Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: Aberto [triagem automática, não conferida] | Link: https://data.mendeley.com/datasets/63gjxpn7s6 (link conferido)
+Eixo: Simulação de Processo | Tipo: base | Técnica: Bomba (curva H-Q, NPSH) | Licença: CC BY 4.0 [verificada na fonte] | Link: https://data.mendeley.com/datasets/63gjxpn7s6 (link conferido)
 Vibração multi-fault/compound; sem hidráulica H-Q
 
 ## UMI-500 · Water Pump RUL
@@ -2032,7 +2032,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 Fonte do catálogo v11 (tipo: Catálogo/Datasheet comercial)
 
 ## UMI-516 · Paderborn University Bearing Dataset
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY-NC 4.0 (uso não comercial) [verificada na fonte] | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter (link conferido)
 Corrente+vibração; danos artificiais e reais; CC BY-NC
 
 ## UMI-517 · KAIST Bearing Datasets
@@ -2060,7 +2060,7 @@ Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/
 KAIST multi-fault motor
 
 ## UMI-523 · Paderborn University Bearing Dataset (KAt DataCenter)
-Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: varia [varia] | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download (link conferido)
+Eixo: Estado de equipamento e integridade | Tipo: base | Técnica: Degradação/RUL de rolamento | Licença: CC BY-NC 4.0 (uso não comercial) [verificada na fonte] | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download (link conferido)
 Mesmo Paderborn (duplicata src_ind_023)
 
 ## UMI-524 · UNSW Bearing Dataset (Run-to-Failure)
