@@ -392,7 +392,7 @@ Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Raman / XRD / IR | 
 Base integrada de espectros Raman, difração de raios X e química de minerais.
 
 ## UMI-103 · COD — Crystallography Open Database
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD (estruturas) | Licença: CC0 (domínio público) [triagem automática, não conferida] | Link: https://www.crystallography.net/cod/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: XRD (estruturas) | Licença: CONFIRMADO: CC0 (dominio publico) - declarado em todas as paginas oficiais do site [triagem automática, não conferida] | Link: https://www.crystallography.net/cod/ (link conferido)
 Estruturas cristalinas de compostos orgânicos, inorgânicos e organometálicos, em CIF.
 
 ## UMI-104 · ICDD Powder Diffraction File
@@ -924,11 +924,11 @@ Eixo: Economia | Tipo: ferramenta | Técnica: Software de LCA | Licença: MPL-2.
 Software open-source de LCA; API Java
 
 ## UMI-237 · Materials Project
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://materialsproject.org/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (conteúdo principal); subconjunto GNoME é CC BY-NC 4.0 (tratar à parte) [triagem automática, não conferida] | Link: https://materialsproject.org/ (link conferido)
 Base do LBNL com propriedades calculadas por DFT
 
 ## UMI-238 · OQMD
-Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CC BY 4.0 (triagem; confirmar) [triagem automática, não conferida] | Link: https://oqmd.org/ (link conferido)
+Eixo: Identificação & Bibliotecas | Tipo: base | Técnica: Estruturas e propriedades | Licença: CONFIRMADO CC-BY 4.0 pela propria pagina oqmd.org, sem ambiguidade [triagem automática, não conferida] | Link: https://oqmd.org/ (link conferido)
 Open Quantum Materials Database (Northwestern)
 
 ## UMI-239 · ICSD
